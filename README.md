@@ -1,6 +1,6 @@
 # 🥗 "අද එළවළු මිල" — Sri Lanka Daily Vegetable Price Web App
 
-[![React](https.img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)
+[![React](https://img.shields.io/badge/React-18-blue.svg)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF.svg)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC.svg)](https://tailwindcss.com/)
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas_Time--Series-47A248.svg)](https://www.mongodb.com/)
