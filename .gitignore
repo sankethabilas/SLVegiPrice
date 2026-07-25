@@ -1,11 +1,8 @@
-# Environment variables & MongoDB credentials
+# Environment Variables
 .env
 .env.local
-.env.development.local
-.env.test.local
-.env.production.local
-.env*.local
-*.env
+.env.*
+!.env.example
 
 # Logs
 logs
@@ -16,7 +13,6 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Dependencies and build outputs
 node_modules
 dist
 dist-ssr
