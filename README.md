@@ -116,8 +116,7 @@ The database `sl_vegi_price` is structured as follows:
 ### Installation
 
 ```bash
-# Clone repository
-git clone https://github.com/sankethabilas/SLVegiPrice.git
+
 
 # Navigate to project directory
 cd SLVegiPrice
@@ -129,7 +128,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
+
 
 ---
 
