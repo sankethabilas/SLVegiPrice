@@ -129,15 +129,37 @@ export function App() {
     );
   };
 
-  // Live Hourly Refresh Simulation
-  const handleRefreshData = () => {
+  // Fetch live prices from public JSON endpoint or scraper sync
+  const fetchLivePrices = async () => {
+    try {
+      const res = await fetch(`/data/prices.json?t=${Date.now()}`);
+      if (res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data) && data.length > 0) {
+          setVegetables(data);
+        }
+      }
+    } catch (e) {
+      console.log('Using default mock data', e);
+    }
+  };
+
+  React.useEffect(() => {
+    fetchLivePrices();
+  }, []);
+
+  // Live Hourly Refresh Logic
+  const handleRefreshData = async () => {
     setIsRefreshing(true);
+    await fetchLivePrices();
     setTimeout(() => {
       setIsRefreshing(false);
       const now = new Date();
-      const timeStr = `අද ප.ව. ${now.getHours() > 12 ? now.getHours() - 12 : now.getHours()}:${now.getMinutes() < 10 ? '0' : ''}${now.getMinutes()}`;
+      const hours = now.getHours() > 12 ? now.getHours() - 12 : (now.getHours() === 0 ? 12 : now.getHours());
+      const period = now.getHours() >= 12 ? 'ප.ව.' : 'පෙ.ව.';
+      const timeStr = `අද ${period} ${hours}:${now.getMinutes() < 10 ? '0' : ''}${now.getMinutes()}`;
       setLastUpdatedTime(timeStr);
-    }, 1200);
+    }, 800);
   };
 
   return (
