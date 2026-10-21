@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# Never run two syncs at the same time
+concurrency:
+  group: daily-scraper
+  cancel-in-progress: false
+
 jobs:
   scrape-and-update:
     runs-on: ubuntu-latest
@@ -42,5 +47,7 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
           git add public/data/prices.json public/data/meta.json src/data/mockData.ts
-          git diff-index --quiet HEAD || git commit -m "auto: daily vegetable price sync (6:00 AM)"
+          git diff-index --quiet HEAD || git commit -m "auto: daily vegetable price sync"
+          # Pick up any commits pushed while the scraper was running
+          git pull --rebase -X theirs origin main
           git push
