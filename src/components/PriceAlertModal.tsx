@@ -29,7 +29,7 @@ export const PriceAlertModal: React.FC<PriceAlertModalProps> = ({
 
   const [selectedVegId, setSelectedVegId] = useState<string>(initialVeg ? initialVeg.id : vegetables[0]?.id || 'carrot');
   const [targetPrice, setTargetPrice] = useState<number>(200);
-  const [marketId, setMarketId] = useState<string>('pettah');
+  const [marketId, setMarketId] = useState<string>('dambulla');
   const [channel, setChannel] = useState<'whatsapp' | 'sms' | 'email'>('whatsapp');
   const [contact, setContact] = useState<string>('');
   const [submittedSuccess, setSubmittedSuccess] = useState<boolean>(false);
