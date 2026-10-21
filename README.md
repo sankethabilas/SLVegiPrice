@@ -30,7 +30,6 @@
 - Compare produce prices side-by-side across Sri Lanka's major economic centers:
   - **Pettah (පිටකොටුව)**
   - **Dambulla (දඹුල්ල)**
-  - **Narahenpita (නාරාහේන්පිට)**
   - **Kandy (මහනුවර)**
   - **Nuwara Eliya (නුවරඑළිය)**
   - **Meegoda (මීගොඩ)**
@@ -66,7 +65,6 @@ The application aggregates official price data from primary government sources:
 1. **HARTI** — Hector Kobbekaduwa Agrarian Research and Training Institute (Daily wholesale/retail prices)
 2. **Department of Agriculture (DOA SHEP InfoHub)** — Regional district prices
 3. **Department of Census & Statistics (DCS)** — Weekly retail price index
-4. **Central Bank of Sri Lanka (CBSL)** — Daily Commodity Price Reports
 
 ---
 

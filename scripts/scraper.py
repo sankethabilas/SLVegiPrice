@@ -5,7 +5,6 @@ SLVegiPrice Daily Vegetable Price Scraper & Sync Tool
 Fetches official daily vegetable prices for Sri Lankan economic centres:
   - Dambulla: Dambulla Dedicated Economic Centre API (https://dambulladec.com)
   - Peliyagoda, Kandy, Nuwara Eliya, Meegoda and others: HARTI data via the GoviSaviya API (https://govisaviya.lk)
-  - Narahenpita (best effort, retail): CBSL Daily Price Report PDF
 Saves to MongoDB ('sl_vegi_price') if available, and updates the frontend data
 ('public/data/prices.json', 'public/data/meta.json' and 'src/data/mockData.ts').
 
@@ -14,7 +13,7 @@ published data untouched. Markets with prices older than STALE_DAYS are left out
 Randomly generated prices are only produced when explicitly requested with --source mock (local testing).
 
 Dependencies:
-    pip install requests pymongo python-dotenv pdfplumber
+    pip install requests pymongo python-dotenv
 
 Usage:
     python scripts/scraper.py [--dry-run] [--source mock|auto] [--seed]
@@ -53,8 +52,6 @@ PUBLIC_META_PATH = os.path.join(PROJECT_ROOT, "public", "data", "meta.json")
 
 # GoviSaviya public API (HARTI daily wholesale prices for many economic centres)
 GOVISAVIYA_API = "https://govisaviya.lk/api/prices/market"
-# CBSL Daily Price Report PDF (only source for Narahenpita, retail prices)
-CBSL_REPORT_URL = "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/pricerpt/price_report_{date}_e.pdf"
 BROWSER_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 }
@@ -97,22 +94,6 @@ GOVISAVIYA_ITEM_NAMES = {
     "green_chilli": ["Green Chillies"],
     "lime": ["Lime"],
     "gotukola": [],
-}
-
-# Catalog vegetable id -> regex matching the item name in the CBSL report
-CBSL_ITEM_PATTERNS = {
-    "carrot": r"^carrot",
-    "beans": r"^beans",
-    "leeks": r"^leeks",
-    "cabbage": r"^cabbage",
-    "brinjal": r"^brinjal",
-    "ladies_finger": r"^ladies",
-    "tomato": r"^tomato",
-    "potato_local": r"^potato.*(local|nuwara|n.?eliya)",
-    "big_onion": r"^big.?onion.*(local|lanka)",
-    "green_chilli": r"^green.?chill",
-    "lime": r"^lime",
-    "gotukola": r"^gotukola",
 }
 
 # Standard Vegetable Catalog (English ID -> Sinhala Name, Category)
@@ -251,7 +232,6 @@ MARKETS = [
     {"id": "veyangoda", "name_si": "වෑයන්ගොඩ", "name_en": "Veyangoda", "source_name": "HARTI via GoviSaviya", "govisaviya": "Veyangoda"},
     {"id": "keppetipola", "name_si": "කැප්පෙටිපොළ", "name_en": "Keppetipola", "source_name": "HARTI via GoviSaviya", "govisaviya": "Keppetipola"},
     {"id": "norochcholai", "name_si": "නොරොච්චෝලේ", "name_en": "Norochcholai", "source_name": "HARTI via GoviSaviya", "govisaviya": "Norochchole"},
-    {"id": "narahenpita", "name_si": "නාරාහේන්පිට", "name_en": "Narahenpita", "source_name": "CBSL (retail)"},
 ]
 MARKET_ORDER = {m["id"]: i for i, m in enumerate(MARKETS)}
 
@@ -409,103 +389,6 @@ class VegetablePriceScraper:
 
         return snapshots
 
-    def fetch_cbsl_narahenpita(self) -> List[Dict[str, Any]]:
-        """Best effort: reads Narahenpita retail prices from the CBSL Daily Price Report PDF. Never raises."""
-        try:
-            import pdfplumber
-        except ImportError:
-            logger.warning("CBSL: pdfplumber is not installed, skipping Narahenpita.")
-            return []
-
-        import io
-        today = datetime.now(SL_TZ).date()
-        for back in range(STALE_DAYS + 1):
-            day = today - timedelta(days=back)
-            url = CBSL_REPORT_URL.format(date=day.strftime("%Y%m%d"))
-            try:
-                res = requests.get(url, headers=BROWSER_HEADERS, timeout=30)
-            except Exception as err:
-                logger.warning(f"CBSL: request failed ({err}), skipping Narahenpita.")
-                return []
-            if res.status_code == 404:
-                continue
-            if res.status_code != 200 or not res.content.startswith(b"%PDF"):
-                logger.warning(f"CBSL: report not available (HTTP {res.status_code}), skipping Narahenpita.")
-                return []
-
-            try:
-                with pdfplumber.open(io.BytesIO(res.content)) as pdf:
-                    prices = self._parse_cbsl_narahenpita(pdf)
-            except Exception as err:
-                logger.warning(f"CBSL: could not parse {url}: {err}")
-                return []
-
-            if len(prices) < 3:
-                logger.warning(f"CBSL: only {len(prices)} Narahenpita prices recognised in {url}, ignoring report.")
-                return []
-
-            report_date = day.strftime("%Y-%m-%d")
-            self.market_dates["narahenpita"] = report_date
-            logger.info(f"CBSL: Narahenpita {report_date}: {len(prices)} vegetables.")
-            return [{
-                "reported_at": datetime.now(timezone.utc),
-                "meta": {
-                    "vegetable_id": v_id,
-                    "market_id": "narahenpita",
-                    "source": "CBSL (retail)"
-                },
-                "price_min": price,
-                "price_max": price,
-                "price_avg": price,
-                "price_retail_avg": price,
-                "prev_day_avg": prev or price
-            } for v_id, (price, prev) in prices.items()]
-
-        logger.warning("CBSL: no recent report found, skipping Narahenpita.")
-        return []
-
-    @staticmethod
-    def _parse_cbsl_narahenpita(pdf) -> Dict[str, tuple]:
-        """Finds the Narahenpita column in the CBSL report tables and returns {vegetable_id: (today, yesterday)}."""
-        def num(cell) -> Optional[float]:
-            try:
-                value = float(re.sub(r"[^\d.]", "", cell or ""))
-            except ValueError:
-                return None
-            return value if 10 <= value <= 5000 else None
-
-        prices = {}
-        for page in pdf.pages:
-            for table in page.extract_tables():
-                header_idx = next((i for i, row in enumerate(table) if any(c and "narahenpita" in c.lower() for c in row)), None)
-                if header_idx is None:
-                    continue
-                header = table[header_idx]
-                start = next(i for i, c in enumerate(header) if c and "narahenpita" in c.lower())
-                # A merged header cell spans the following empty (None) cells
-                end = start + 1
-                while end < len(header) and header[end] is None:
-                    end += 1
-                # Within the Narahenpita span, look for "Yesterday"/"Today" sub-columns
-                today_col, prev_col = start, None
-                for sub in table[header_idx + 1:header_idx + 3]:
-                    labels = {j: (sub[j] or "").lower() for j in range(start, min(end, len(sub)))}
-                    if any("today" in l for l in labels.values()):
-                        today_col = next(j for j, l in labels.items() if "today" in l)
-                        prev_col = next((j for j, l in labels.items() if "yesterday" in l), None)
-                        break
-
-                for row in table[header_idx + 1:]:
-                    name = (row[0] or "").strip().lower()
-                    v_id = next((k for k, p in CBSL_ITEM_PATTERNS.items() if re.search(p, name)), None)
-                    if not v_id or v_id in prices or today_col >= len(row):
-                        continue
-                    price = num(row[today_col])
-                    if price is not None:
-                        prev = num(row[prev_col]) if prev_col is not None and prev_col < len(row) else None
-                        prices[v_id] = (price, prev)
-        return prices
-
     @staticmethod
     def generate_mock_daily_snapshots() -> List[Dict[str, Any]]:
         """Generates realistic daily market price snapshots across economic centers."""
@@ -653,7 +536,7 @@ class VegetablePriceScraper:
                 "updated_at": now.isoformat(timespec="seconds"),
                 "report_date": report_date,
                 "label_si": time_str,
-                "source": "Dambulla DEC, HARTI via GoviSaviya, CBSL" if self.market_dates else "mock",
+                "source": "Dambulla DEC, HARTI via GoviSaviya" if self.market_dates else "mock",
                 "markets": self.market_dates
             }, f, ensure_ascii=False, indent=2)
         logger.info(f"Saved metadata to {PUBLIC_META_PATH}")
@@ -693,11 +576,10 @@ def main():
         logger.info("Generating MOCK daily vegetable price snapshot data (testing only)...")
         snapshots = VegetablePriceScraper.generate_mock_daily_snapshots()
     else:
-        primary = scraper.fetch_dambulla_prices() + scraper.fetch_govisaviya_prices()
-        if not primary:
+        snapshots = scraper.fetch_dambulla_prices() + scraper.fetch_govisaviya_prices()
+        if not snapshots:
             logger.error("No real price data could be fetched. Leaving published data unchanged.")
             sys.exit(1)
-        snapshots = primary + scraper.fetch_cbsl_narahenpita()
 
         summary = ", ".join(f"{m_id} {d}" for m_id, d in scraper.market_dates.items())
         logger.info(f"Markets updated: {summary}")

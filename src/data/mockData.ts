@@ -110,17 +110,6 @@ export const MARKETS: Market[] = [
     isMajorHub: false,
     latitude: 8.006,
     longitude: 79.718
-  },
-  {
-    id: 'narahenpita',
-    name_si: 'නාරාහේන්පිට ආර්ථික මධ්‍යස්ථානය',
-    name_en: 'Narahenpita Economic Centre',
-    name_ta: 'நாரஹேன்பிட்டி பொருளாதார மையம்',
-    region: 'Colombo',
-    region_si: 'කොළඹ',
-    isMajorHub: true,
-    latitude: 6.891,
-    longitude: 79.878
   }
 ];
 
@@ -1891,8 +1880,8 @@ export const INITIAL_USER_REPORTS: UserReport[] = [
     id: 'rep-1',
     vegetable_id: 'tomato',
     vegetable_name_si: 'තක්කාලි',
-    market_id: 'narahenpita',
-    market_name_si: 'නාරාහේන්පිට ආර්ථික මධ්‍යස්ථානය',
+    market_id: 'meegoda',
+    market_name_si: 'මීගොඩ ආර්ථික මධ්‍යස්ථානය',
     price: 310,
     unit: '1 kg',
     reporter_type: 'shopper',
@@ -1959,12 +1948,5 @@ export const OFFICIAL_SOURCES = [
     description_si: 'පෑලියගොඩ, මහනුවර, නුවරඑළිය, මීගොඩ, තඹුත්තේගම, බණ්ඩාරවෙල, වෑයන්ගොඩ ආදී ආර්ථික මධ්‍යස්ථානවල දෛනික තොග මිල. දත්ත GoviSaviya (govisaviya.lk) මගින් සපයයි.',
     update_frequency: 'දිනපතා',
     website: 'https://govisaviya.lk/daily-vegetable-prices'
-  },
-  {
-    name_si: 'ශ්‍රී ලංකා මහ බැංකුව (CBSL)',
-    name_en: 'Central Bank of Sri Lanka (CBSL Daily Price Report)',
-    description_si: 'නාරාහේන්පිට ඇතුළු වෙළඳපොලවල දෛනික සිල්ලර මිල වාර්තා.',
-    update_frequency: 'දිනපතා',
-    website: 'https://www.cbsl.gov.lk'
   }
 ];
