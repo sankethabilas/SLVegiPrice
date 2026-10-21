@@ -22,7 +22,7 @@ export const ReportPriceModal: React.FC<ReportPriceModalProps> = ({
   if (!isOpen) return null;
 
   const [selectedVegId, setSelectedVegId] = useState<string>(vegetables[0]?.id || 'carrot');
-  const [marketId, setMarketId] = useState<string>('pettah');
+  const [marketId, setMarketId] = useState<string>('dambulla');
   const [price, setPrice] = useState<number>(250);
   const [reporterType, setReporterType] = useState<'shopper' | 'vendor' | 'farmer'>('shopper');
   const [reporterName, setReporterName] = useState<string>('');

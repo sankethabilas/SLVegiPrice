@@ -39,8 +39,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
     'HARTI': 'හෙක්ටර් කොබ්බෑකඩුව කෘෂිකාර්මික පර්යේෂණ හා පුහුණු කිරීමේ ආයතනය (Official Wholesale Data)',
     'HARTI / DCS': 'HARTI සහ ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුවේ ඒකාබද්ධ දත්ත',
     'DCS': 'ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව (Department of Census & Statistics)',
-    'DOA SHEP': 'කෘෂිකර්ම දෙපාර්තමේන්තුවේ SHEP InfoHub දත්ත මූලාශ්‍රය',
-    'CBSL': 'ශ්‍රී ලංකා මහ බැංකුවේ දෛනික මිල වාර්තාව (Central Bank Daily Report)'
+    'DOA SHEP': 'කෘෂිකර්ම දෙපාර්තමේන්තුවේ SHEP InfoHub දත්ත මූලාශ්‍රය'
   };
 
   const handleShareWhatsApp = (veg: Vegetable, priceAvg: number, priceMin: number, priceMax: number) => {
