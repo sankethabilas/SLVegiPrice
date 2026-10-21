@@ -2,14 +2,18 @@
 """
 SLVegiPrice Daily Vegetable Price Scraper & Sync Tool
 =====================================================
-Scrapes daily vegetable market price data (HARTI / CBSL / DOA) for Sri Lankan economic centers,
-saves to MongoDB ('sl_vegi_price') if available, and updates local frontend data ('src/data/mockData.ts').
+Fetches official daily wholesale vegetable prices from the Dambulla Dedicated Economic Centre
+(https://dambulladec.com), saves to MongoDB ('sl_vegi_price') if available, and updates the frontend
+data ('public/data/prices.json', 'public/data/meta.json' and 'src/data/mockData.ts').
+
+If no real prices can be fetched, the script exits with an error and leaves the published data untouched.
+Randomly generated prices are only produced when explicitly requested with --source mock (local testing).
 
 Dependencies:
-    pip install requests beautifulsoup4 pymongo python-dotenv
+    pip install requests pymongo python-dotenv
 
 Usage:
-    python scripts/scraper.py [--dry-run] [--source harti|mock|auto] [--seed] [--update-frontend]
+    python scripts/scraper.py [--dry-run] [--source dambulla|mock|auto] [--seed]
 """
 
 import os
@@ -21,7 +25,6 @@ from datetime import datetime, timezone, timedelta
 import argparse
 from typing import List, Dict, Any, Optional
 import requests
-from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
 # Load environment variables
@@ -42,6 +45,29 @@ DB_NAME = os.getenv("MONGODB_DB_NAME", "sl_vegi_price")
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MOCK_DATA_PATH = os.path.join(PROJECT_ROOT, "src", "data", "mockData.ts")
 PUBLIC_JSON_PATH = os.path.join(PROJECT_ROOT, "public", "data", "prices.json")
+PUBLIC_META_PATH = os.path.join(PROJECT_ROOT, "public", "data", "meta.json")
+
+# Dambulla Dedicated Economic Centre public price API
+DAMBULLA_API = "https://api.dambulladec.com/api/prices"
+SL_TZ = timezone(timedelta(hours=5, minutes=30))
+# Only wholesale prices are published; retail is shown as an estimate ("Estimated Retail" column)
+RETAIL_MARKUP = 1.25
+
+# Catalog vegetable id -> product name used by the Dambulla DEC API
+DAMBULLA_PRODUCT_NAMES = {
+    "carrot": "Nuwaraeliya Carrot",
+    "beans": "Beans",
+    "leeks": "Leeks",
+    "cabbage": "Cabbage",
+    "brinjal": "Brinjal",
+    "ladies_finger": "Lady's Fingers",
+    "tomato": "Tomato",
+    "potato_local": "Potatoes - Nuwaraeliya",
+    "big_onion": "Big Onion Lanka",
+    "green_chilli": "Green Chili",
+    "lime": "Lime",
+    "gotukola": "Gotukola",
+}
 
 # Standard Vegetable Catalog (English ID -> Sinhala Name, Category)
 VEGETABLE_CATALOG = [
@@ -179,6 +205,8 @@ class VegetablePriceScraper:
     def __init__(self, dry_run: bool = False):
         self.dry_run = dry_run
         self.db = None
+        self.histories: Dict[str, List[Dict[str, Any]]] = {}
+        self.report_date: Optional[str] = None
         if not self.dry_run:
             try:
                 from pymongo import MongoClient
@@ -190,55 +218,74 @@ class VegetablePriceScraper:
                 logger.warning(f"Could not connect to MongoDB ({e}). Proceeding with frontend sync mode.")
                 self.dry_run = True
 
-    def fetch_harti_prices(self) -> List[Dict[str, Any]]:
-        """Scrapes HARTI daily market information table."""
-        url = "http://www.harti.gov.lk/index.php/en/market-information/daily-price-information"
-        headers = {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        }
+    def fetch_dambulla_prices(self) -> List[Dict[str, Any]]:
+        """Fetches the latest official daily prices from the Dambulla Dedicated Economic Centre API."""
+        today = datetime.now(SL_TZ).strftime("%Y-%m-%d")
         snapshots = []
-        logger.info(f"Fetching live price report from HARTI: {url}")
-        
+        self.histories = {}
+        self.report_date = None
+
         try:
-            res = requests.get(url, headers=headers, timeout=8)
-            if res.status_code == 200:
-                soup = BeautifulSoup(res.content, "html.parser")
-                tables = soup.find_all("table")
-                logger.info(f"Found {len(tables)} tables on HARTI page.")
-                
-                for table in tables:
-                    rows = table.find_all("tr")
-                    for row in rows:
-                        cols = [ele.text.strip() for ele in row.find_all(["td", "th"])]
-                        if len(cols) >= 4:
-                            item_name = cols[0].lower()
-                            veg = next((v for v in VEGETABLE_CATALOG if v["name_en"].lower() in item_name or v["name_si"] in item_name), None)
-                            if veg:
-                                try:
-                                    p_min = float(re.sub(r"[^\d.]", "", cols[1]))
-                                    p_max = float(re.sub(r"[^\d.]", "", cols[2]))
-                                    p_avg = (p_min + p_max) / 2
-                                    p_retail = float(re.sub(r"[^\d.]", "", cols[3])) if len(cols) > 3 else p_avg * 1.30
-                                    
-                                    snapshots.append({
-                                        "reported_at": datetime.now(timezone.utc),
-                                        "meta": {
-                                            "vegetable_id": veg["id"],
-                                            "market_id": "dambulla",
-                                            "source": "HARTI"
-                                        },
-                                        "price_min": p_min,
-                                        "price_max": p_max,
-                                        "price_avg": round(p_avg, 2),
-                                        "price_retail_avg": round(p_retail, 2)
-                                    })
-                                except ValueError:
-                                    continue
-            else:
-                logger.warning(f"HARTI response HTTP status {res.status_code}")
+            res = requests.get(f"{DAMBULLA_API}/latest-date", params={"notAfter": today}, timeout=20)
+            res.raise_for_status()
+            report_date = res.json()["date"]
+            logger.info(f"Latest Dambulla DEC price date: {report_date}")
+
+            products = {}
+            page = 1
+            while True:
+                res = requests.get(f"{DAMBULLA_API}/by-date/{report_date}", params={"page": page, "limit": 100}, timeout=20)
+                res.raise_for_status()
+                body = res.json()
+                for row in body["data"]:
+                    products[row["product"]["name"].strip().lower()] = row
+                if page >= body["pagination"]["totalPages"]:
+                    break
+                page += 1
+            logger.info(f"Fetched {len(products)} Dambulla DEC products for {report_date}.")
         except Exception as err:
-            logger.error(f"Error scraping HARTI: {err}")
-            
+            logger.error(f"Error fetching Dambulla DEC prices: {err}")
+            return []
+
+        for v in VEGETABLE_CATALOG:
+            row = products.get(DAMBULLA_PRODUCT_NAMES[v["id"]].lower())
+            if not row:
+                logger.warning(f"No Dambulla DEC price for {v['name_en']} on {report_date}")
+                continue
+
+            p_min = float(row["min_price"])
+            p_max = float(row["max_price"])
+            p_avg = round((p_min + p_max) / 2, 2)
+
+            # Real daily history for the trend chart and day-over-day change
+            history = []
+            try:
+                res = requests.get(f"{DAMBULLA_API}/product/{row['product']['id']}/history", params={"range": "1m", "maxPoints": 500}, timeout=20)
+                res.raise_for_status()
+                history = [
+                    {"date": h["date"], "price": round((h["min_price"] + h["max_price"]) / 2)}
+                    for h in res.json()["data"] if h["date"] <= report_date
+                ][-7:]
+            except Exception as err:
+                logger.warning(f"Could not fetch price history for {v['name_en']}: {err}")
+            self.histories[v["id"]] = history
+
+            prev_avg = history[-2]["price"] if len(history) >= 2 else p_avg
+            snapshots.append({
+                "reported_at": datetime.now(timezone.utc),
+                "meta": {
+                    "vegetable_id": v["id"],
+                    "market_id": "dambulla",
+                    "source": "Dambulla DEC"
+                },
+                "price_min": p_min,
+                "price_max": p_max,
+                "price_avg": p_avg,
+                "price_retail_avg": round(p_avg * RETAIL_MARKUP, 2),
+                "prev_day_avg": prev_avg
+            })
+
+        self.report_date = report_date
         return snapshots
 
     @staticmethod
@@ -299,10 +346,17 @@ class VegetablePriceScraper:
         Updates src/data/mockData.ts directly with today's real scraped/generated prices!
         """
         logger.info(f"Updating frontend file: {MOCK_DATA_PATH}...")
-        now = datetime.now()
+        now = datetime.now(SL_TZ)
         months_si = ["ජනවාරි", "පෙබරවාරි", "මාර්තු", "අප්‍රේල්", "මැයි", "ජූනි", "ජූලි", "අගෝස්තු", "සැප්තැම්බර්", "ඔක්තෝබර්", "නොවැම්බර්", "දෙසැම්බර්"]
+        today_str = now.strftime("%Y-%m-%d")
         today_si = f"අද ({months_si[now.month - 1]} {now.day})"
-        time_str = f"පෙ.ව. {now.strftime('%I:%M')}" if now.hour < 12 else f"ප.ව. {now.strftime('%I:%M')}"
+
+        def date_si(d_str: str) -> str:
+            d = datetime.strptime(d_str, "%Y-%m-%d")
+            return today_si if d_str == today_str else f"{months_si[d.month - 1]} {d.day}"
+
+        report_date = self.report_date or today_str
+        time_str = date_si(report_date)
 
         # Group snapshots by vegetable_id
         veg_map = {}
@@ -334,9 +388,16 @@ class VegetablePriceScraper:
         for v in VEGETABLE_CATALOG:
             v_id = v["id"]
             prices = veg_map.get(v_id, [])
-            
-            # Build 7-day trend history ending today
-            latest_price = prices[0]["price_avg"] if prices else 250
+            if not prices:
+                continue
+
+            if self.histories.get(v_id):
+                history = [{**h, "date_si": date_si(h["date"])} for h in self.histories[v_id]]
+                full_vegetables.append({**v, "prices": prices, "history": history})
+                continue
+
+            # Mock mode: build 7-day trend history ending today
+            latest_price = prices[0]["price_avg"]
             history = []
             for i in range(6, -1, -1):
                 d = now - timedelta(days=i)
@@ -365,6 +426,15 @@ class VegetablePriceScraper:
             json.dump(full_vegetables, f, ensure_ascii=False, indent=2)
         logger.info(f"Saved JSON bundle to {PUBLIC_JSON_PATH}")
 
+        with open(PUBLIC_META_PATH, "w", encoding="utf-8") as f:
+            json.dump({
+                "updated_at": now.isoformat(timespec="seconds"),
+                "report_date": report_date,
+                "label_si": time_str,
+                "source": "Dambulla DEC" if self.report_date else "mock"
+            }, f, ensure_ascii=False, indent=2)
+        logger.info(f"Saved metadata to {PUBLIC_META_PATH}")
+
         # Update src/data/mockData.ts content
         try:
             with open(MOCK_DATA_PATH, "r", encoding="utf-8") as f:
@@ -389,19 +459,22 @@ class VegetablePriceScraper:
 def main():
     parser = argparse.ArgumentParser(description="SLVegiPrice Daily Vegetable Price Scraper")
     parser.add_argument("--dry-run", action="store_true", help="Run without inserting into MongoDB")
-    parser.add_argument("--source", choices=["harti", "mock", "auto"], default="auto", help="Data source option")
+    parser.add_argument("--source", choices=["dambulla", "mock", "auto"], default="auto", help="Data source option")
     parser.add_argument("--seed", action="store_true", help="Seed static vegetables and markets metadata")
     args = parser.parse_args()
 
     scraper = VegetablePriceScraper(dry_run=args.dry_run)
 
     snapshots = []
-    if args.source in ["harti", "auto"]:
-        snapshots = scraper.fetch_harti_prices()
-    
-    if not snapshots or args.source == "mock":
-        logger.info("Generating daily vegetable price snapshot data for today...")
+    if args.source == "mock":
+        logger.info("Generating MOCK daily vegetable price snapshot data (testing only)...")
         snapshots = VegetablePriceScraper.generate_mock_daily_snapshots()
+    else:
+        snapshots = scraper.fetch_dambulla_prices()
+
+    if not snapshots:
+        logger.error("No real price data could be fetched. Leaving published data unchanged.")
+        sys.exit(1)
 
     logger.info(f"Processed {len(snapshots)} daily price snapshots.")
     

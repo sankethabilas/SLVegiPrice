@@ -132,11 +132,20 @@ export function App() {
   // Fetch live prices from public JSON endpoint or scraper sync
   const fetchLivePrices = async () => {
     try {
-      const res = await fetch(`/data/prices.json?t=${Date.now()}`);
+      const [res, metaRes] = await Promise.all([
+        fetch(`/data/prices.json?t=${Date.now()}`),
+        fetch(`/data/meta.json?t=${Date.now()}`)
+      ]);
       if (res.ok) {
         const data = await res.json();
         if (Array.isArray(data) && data.length > 0) {
           setVegetables(data);
+        }
+      }
+      if (metaRes.ok) {
+        const meta = await metaRes.json();
+        if (meta?.label_si) {
+          setLastUpdatedTime(meta.label_si);
         }
       }
     } catch (e) {
@@ -152,14 +161,7 @@ export function App() {
   const handleRefreshData = async () => {
     setIsRefreshing(true);
     await fetchLivePrices();
-    setTimeout(() => {
-      setIsRefreshing(false);
-      const now = new Date();
-      const hours = now.getHours() > 12 ? now.getHours() - 12 : (now.getHours() === 0 ? 12 : now.getHours());
-      const period = now.getHours() >= 12 ? 'ප.ව.' : 'පෙ.ව.';
-      const timeStr = `අද ${period} ${hours}:${now.getMinutes() < 10 ? '0' : ''}${now.getMinutes()}`;
-      setLastUpdatedTime(timeStr);
-    }, 800);
+    setTimeout(() => setIsRefreshing(false), 800);
   };
 
   return (

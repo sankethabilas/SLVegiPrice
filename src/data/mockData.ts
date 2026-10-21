@@ -112,97 +112,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "නුවරඑළිය සහ කැප්පෙටිපොළ ප්‍රදේශවලින් ප්‍රධාන වශයෙන් සපයනු ලැබේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 210.0,
-        "price_max": 260.0,
-        "price_avg": 235.0,
-        "price_retail_avg": 284.68,
-        "prev_day_avg": 246.37,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 220.0,
-        "price_max": 270.0,
-        "price_avg": 245.0,
-        "price_retail_avg": 304.7,
-        "prev_day_avg": 236.66,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 230.0,
-        "price_max": 280.0,
-        "price_avg": 255.0,
-        "price_retail_avg": 306.35,
-        "prev_day_avg": 247.85,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
         "price_min": 240.0,
-        "price_max": 290.0,
-        "price_avg": 265.0,
-        "price_retail_avg": 337.34,
-        "prev_day_avg": 266.77,
+        "price_max": 250.0,
+        "price_avg": 245.0,
+        "price_retail_avg": 306.25,
+        "prev_day_avg": 235,
         "unit": "kg",
         "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 218
+        "date": "2026-10-15",
+        "price": 250,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 249
+        "date": "2026-10-16",
+        "price": 225,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 224
+        "date": "2026-10-17",
+        "price": 210,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 243
+        "date": "2026-10-18",
+        "price": 230,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 229
+        "date": "2026-10-19",
+        "price": 210,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 238
+        "date": "2026-10-20",
+        "price": 235,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 235
+        "date": "2026-10-21",
+        "price": 245,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -217,97 +175,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "බණ්ඩාරවෙල, වැලිමඩ සහ මහනුවර ප්‍රදේශවලින් පැමිණේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 290.0,
-        "price_max": 350.0,
-        "price_avg": 320.0,
-        "price_retail_avg": 421.46,
-        "prev_day_avg": 339.04,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 280.0,
-        "price_max": 340.0,
-        "price_avg": 310.0,
-        "price_retail_avg": 374.86,
-        "prev_day_avg": 297.45,
+        "price_min": 350.0,
+        "price_max": 420.0,
+        "price_avg": 385.0,
+        "price_retail_avg": 481.25,
+        "prev_day_avg": 375,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 290.0,
-        "price_max": 360.0,
-        "price_avg": 325.0,
-        "price_retail_avg": 424.26,
-        "prev_day_avg": 339.69,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 260.0,
-        "price_max": 320.0,
-        "price_avg": 290.0,
-        "price_retail_avg": 378.25,
-        "prev_day_avg": 309.37,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 297
+        "date": "2026-10-15",
+        "price": 325,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 339
+        "date": "2026-10-16",
+        "price": 335,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 305
+        "date": "2026-10-17",
+        "price": 365,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 332
+        "date": "2026-10-18",
+        "price": 285,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 312
+        "date": "2026-10-19",
+        "price": 400,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 324
+        "date": "2026-10-20",
+        "price": 375,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 320
+        "date": "2026-10-21",
+        "price": 385,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -322,97 +238,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "නුවරඑළිය එළවළු ප්‍රධාන වශයෙන් අඩංගු වේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 170.0,
-        "price_max": 200.0,
-        "price_avg": 185.0,
-        "price_retail_avg": 225.51,
-        "prev_day_avg": 190.92,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 200.0,
-        "price_max": 240.0,
-        "price_avg": 220.0,
-        "price_retail_avg": 273.1,
-        "prev_day_avg": 223.36,
+        "price_min": 130.0,
+        "price_max": 150.0,
+        "price_avg": 140.0,
+        "price_retail_avg": 175.0,
+        "prev_day_avg": 125,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 170.0,
-        "price_max": 210.0,
-        "price_avg": 190.0,
-        "price_retail_avg": 253.93,
-        "prev_day_avg": 193.73,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 190.0,
-        "price_max": 230.0,
-        "price_avg": 210.0,
-        "price_retail_avg": 266.46,
-        "prev_day_avg": 214.27,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 172
+        "date": "2026-10-15",
+        "price": 95,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 196
+        "date": "2026-10-16",
+        "price": 65,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 176
+        "date": "2026-10-17",
+        "price": 110,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 192
+        "date": "2026-10-18",
+        "price": 125,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 181
+        "date": "2026-10-19",
+        "price": 110,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 187
+        "date": "2026-10-20",
+        "price": 125,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 185
+        "date": "2026-10-21",
+        "price": 140,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -427,97 +301,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "නුවරඑළිය සහ බණ්ඩාරවෙලින් මධ්‍යම වෙළඳපොල වෙත යවනු ලැබේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 140.0,
-        "price_max": 190.0,
-        "price_avg": 165.0,
-        "price_retail_avg": 216.54,
-        "prev_day_avg": 177.18,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 140.0,
-        "price_max": 190.0,
-        "price_avg": 165.0,
-        "price_retail_avg": 200.79,
-        "prev_day_avg": 175.21,
+        "price_min": 280.0,
+        "price_max": 300.0,
+        "price_avg": 290.0,
+        "price_retail_avg": 362.5,
+        "prev_day_avg": 360,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 140.0,
-        "price_max": 190.0,
-        "price_avg": 165.0,
-        "price_retail_avg": 215.21,
-        "prev_day_avg": 154.13,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 150.0,
-        "price_max": 200.0,
-        "price_avg": 175.0,
-        "price_retail_avg": 221.08,
-        "prev_day_avg": 186.23,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 153
+        "date": "2026-10-15",
+        "price": 255,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 175
+        "date": "2026-10-16",
+        "price": 310,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 157
+        "date": "2026-10-17",
+        "price": 325,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 171
+        "date": "2026-10-18",
+        "price": 340,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 161
+        "date": "2026-10-19",
+        "price": 355,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 167
+        "date": "2026-10-20",
+        "price": 360,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 165
+        "date": "2026-10-21",
+        "price": 290,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -532,97 +364,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "අනුරාධපුරය, කුරුණෑගල සහ මොණරාගල ප්‍රදේශවලින් නිෂ්පාදනය කෙරේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 170.0,
-        "price_max": 230.0,
-        "price_avg": 200.0,
-        "price_retail_avg": 242.22,
-        "prev_day_avg": 211.28,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 170.0,
-        "price_max": 230.0,
-        "price_avg": 200.0,
-        "price_retail_avg": 254.59,
-        "prev_day_avg": 192.02,
+        "price_min": 220.0,
+        "price_max": 350.0,
+        "price_avg": 285.0,
+        "price_retail_avg": 356.25,
+        "prev_day_avg": 285,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 180.0,
-        "price_max": 240.0,
-        "price_avg": 210.0,
-        "price_retail_avg": 257.11,
-        "prev_day_avg": 204.95,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 160.0,
-        "price_max": 220.0,
-        "price_avg": 190.0,
-        "price_retail_avg": 252.04,
-        "prev_day_avg": 203.08,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 186
+        "date": "2026-10-15",
+        "price": 275,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 212
+        "date": "2026-10-16",
+        "price": 285,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 190
+        "date": "2026-10-17",
+        "price": 335,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 207
+        "date": "2026-10-18",
+        "price": 315,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 195
+        "date": "2026-10-19",
+        "price": 300,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 202
+        "date": "2026-10-20",
+        "price": 285,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 200
+        "date": "2026-10-21",
+        "price": 285,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -637,97 +427,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "පහතරට වගා ප්‍රදේශවලින් ඉතා නැවුම්ව දිනපතා සැපයේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 150.0,
-        "price_max": 200.0,
-        "price_avg": 175.0,
-        "price_retail_avg": 221.35,
-        "prev_day_avg": 177.98,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 140.0,
-        "price_max": 180.0,
-        "price_avg": 160.0,
-        "price_retail_avg": 213.3,
-        "prev_day_avg": 170.73,
+        "price_min": 100.0,
+        "price_max": 130.0,
+        "price_avg": 115.0,
+        "price_retail_avg": 143.75,
+        "prev_day_avg": 145,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 130.0,
-        "price_max": 170.0,
-        "price_avg": 150.0,
-        "price_retail_avg": 187.59,
-        "prev_day_avg": 148.65,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 150.0,
-        "price_max": 190.0,
-        "price_avg": 170.0,
-        "price_retail_avg": 209.88,
-        "prev_day_avg": 178.42,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 162
+        "date": "2026-10-15",
+        "price": 115,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 186
+        "date": "2026-10-16",
+        "price": 115,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 167
+        "date": "2026-10-17",
+        "price": 115,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 181
+        "date": "2026-10-18",
+        "price": 210,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 171
+        "date": "2026-10-19",
+        "price": 120,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 177
+        "date": "2026-10-20",
+        "price": 145,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 175
+        "date": "2026-10-21",
+        "price": 115,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -742,97 +490,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "සූරියවැව, කප්පෙටිපොල සහ සූරියකන්ද ප්‍රදේශවලින් ලැබේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 190.0,
-        "price_max": 250.0,
-        "price_avg": 220.0,
-        "price_retail_avg": 270.42,
-        "prev_day_avg": 221.75,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 210.0,
-        "price_max": 270.0,
-        "price_avg": 240.0,
-        "price_retail_avg": 312.77,
-        "prev_day_avg": 226.75,
+        "price_min": 480.0,
+        "price_max": 550.0,
+        "price_avg": 515.0,
+        "price_retail_avg": 643.75,
+        "prev_day_avg": 490,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 220.0,
-        "price_max": 280.0,
-        "price_avg": 250.0,
-        "price_retail_avg": 334.57,
-        "prev_day_avg": 243.71,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 190.0,
-        "price_max": 250.0,
-        "price_avg": 220.0,
-        "price_retail_avg": 270.82,
-        "prev_day_avg": 224.41,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 204
+        "date": "2026-10-15",
+        "price": 435,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 233
+        "date": "2026-10-16",
+        "price": 375,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 209
+        "date": "2026-10-17",
+        "price": 525,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 228
+        "date": "2026-10-18",
+        "price": 475,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 215
+        "date": "2026-10-19",
+        "price": 525,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 223
+        "date": "2026-10-20",
+        "price": 490,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 220
+        "date": "2026-10-21",
+        "price": 515,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -847,97 +553,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "නුවරඑළිය සහ වැලිමඩ අර්තාපල් අස්වැන්න.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 300.0,
-        "price_max": 360.0,
-        "price_avg": 330.0,
-        "price_retail_avg": 426.27,
-        "prev_day_avg": 335.42,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 260.0,
-        "price_max": 310.0,
-        "price_avg": 285.0,
-        "price_retail_avg": 344.3,
-        "prev_day_avg": 274.63,
+        "price_min": 200.0,
+        "price_max": 210.0,
+        "price_avg": 205.0,
+        "price_retail_avg": 256.25,
+        "prev_day_avg": 225,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 270.0,
-        "price_max": 320.0,
-        "price_avg": 295.0,
-        "price_retail_avg": 375.97,
-        "prev_day_avg": 306.14,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 260.0,
-        "price_max": 310.0,
-        "price_avg": 285.0,
-        "price_retail_avg": 343.3,
-        "prev_day_avg": 298.08,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 306
+        "date": "2026-10-15",
+        "price": 215,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 350
+        "date": "2026-10-16",
+        "price": 205,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 314
+        "date": "2026-10-17",
+        "price": 175,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 342
+        "date": "2026-10-18",
+        "price": 182,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 322
+        "date": "2026-10-19",
+        "price": 245,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 334
+        "date": "2026-10-20",
+        "price": 225,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 330
+        "date": "2026-10-21",
+        "price": 205,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -952,97 +616,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "දඹුල්ල සහ ඉන්දියාවෙන්/පාකිස්තානයෙන් ආනයනික ළූණු.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 230.0,
-        "price_max": 280.0,
-        "price_avg": 255.0,
-        "price_retail_avg": 306.64,
-        "prev_day_avg": 240.24,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 230.0,
-        "price_max": 280.0,
-        "price_avg": 255.0,
-        "price_retail_avg": 341.7,
-        "prev_day_avg": 259.96,
+        "price_min": 380.0,
+        "price_max": 400.0,
+        "price_avg": 390.0,
+        "price_retail_avg": 487.5,
+        "prev_day_avg": 245,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 230.0,
-        "price_max": 280.0,
-        "price_avg": 255.0,
-        "price_retail_avg": 325.82,
-        "prev_day_avg": 247.35,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 230.0,
-        "price_max": 280.0,
-        "price_avg": 255.0,
-        "price_retail_avg": 318.34,
-        "prev_day_avg": 262.87,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 237
+        "date": "2026-10-15",
+        "price": 250,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 270
+        "date": "2026-10-16",
+        "price": 255,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 243
+        "date": "2026-10-17",
+        "price": 238,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 264
+        "date": "2026-10-18",
+        "price": 238,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 249
+        "date": "2026-10-19",
+        "price": 245,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 258
+        "date": "2026-10-20",
+        "price": 245,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 255
+        "date": "2026-10-21",
+        "price": 390,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -1057,97 +679,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "පුත්තලම, තඹුත්තේගම සහ යාපනයෙන් පැමිණෙන උසස් මිරිස්.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 530.0,
-        "price_max": 650.0,
-        "price_avg": 590.0,
-        "price_retail_avg": 715.88,
-        "prev_day_avg": 628.54,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 540.0,
-        "price_max": 650.0,
-        "price_avg": 595.0,
-        "price_retail_avg": 742.07,
-        "prev_day_avg": 594.2,
+        "price_min": 180.0,
+        "price_max": 200.0,
+        "price_avg": 190.0,
+        "price_retail_avg": 237.5,
+        "prev_day_avg": 200,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 510.0,
-        "price_max": 630.0,
-        "price_avg": 570.0,
-        "price_retail_avg": 701.85,
-        "prev_day_avg": 596.5,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 530.0,
-        "price_max": 650.0,
-        "price_avg": 590.0,
-        "price_retail_avg": 709.92,
-        "prev_day_avg": 588.14,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 548
+        "date": "2026-10-15",
+        "price": 260,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 625
+        "date": "2026-10-16",
+        "price": 275,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 562
+        "date": "2026-10-17",
+        "price": 285,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 611
+        "date": "2026-10-18",
+        "price": 275,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 576
+        "date": "2026-10-19",
+        "price": 225,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 597
+        "date": "2026-10-20",
+        "price": 200,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 590
+        "date": "2026-10-21",
+        "price": 190,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -1162,97 +742,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "මොණරාගල, බිබිල සහ හම්බන්තොටින් සැපයේ.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 400.0,
-        "price_max": 500.0,
-        "price_avg": 450.0,
-        "price_retail_avg": 593.84,
-        "prev_day_avg": 424.17,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 420.0,
-        "price_max": 520.0,
-        "price_avg": 470.0,
-        "price_retail_avg": 617.83,
-        "prev_day_avg": 507.47,
+        "price_min": 1000.0,
+        "price_max": 1500.0,
+        "price_avg": 1250.0,
+        "price_retail_avg": 1562.5,
+        "prev_day_avg": 1300,
         "unit": "kg",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 440.0,
-        "price_max": 550.0,
-        "price_avg": 495.0,
-        "price_retail_avg": 631.14,
-        "prev_day_avg": 498.63,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 390.0,
-        "price_max": 480.0,
-        "price_avg": 435.0,
-        "price_retail_avg": 549.7,
-        "prev_day_avg": 409.1,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 418
+        "date": "2026-10-15",
+        "price": 1350,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 477
+        "date": "2026-10-16",
+        "price": 1225,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 428
+        "date": "2026-10-17",
+        "price": 1050,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 466
+        "date": "2026-10-18",
+        "price": 1300,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 439
+        "date": "2026-10-19",
+        "price": 1250,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 455
+        "date": "2026-10-20",
+        "price": 1300,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 450
+        "date": "2026-10-21",
+        "price": 1250,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   },
@@ -1267,97 +805,55 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_si": "ගම්පහ සහ කළුතර ප්‍රදේශවල නැවුම් පළා.",
     "prices": [
       {
-        "market_id": "pettah",
-        "market_name_si": "පිටකොටුව",
-        "market_name_en": "Pettah",
-        "price_min": 60.0,
-        "price_max": 90.0,
-        "price_avg": 75.0,
-        "price_retail_avg": 90.71,
-        "prev_day_avg": 79.74,
-        "unit": "මිටිය",
-        "source": "official",
-        "source_name": "HARTI / DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 60.0,
-        "price_max": 90.0,
-        "price_avg": 75.0,
-        "price_retail_avg": 94.65,
-        "prev_day_avg": 73.83,
+        "price_min": 20.0,
+        "price_max": 25.0,
+        "price_avg": 22.5,
+        "price_retail_avg": 28.12,
+        "prev_day_avg": 28,
         "unit": "මිටිය",
         "source": "official",
-        "source_name": "HARTI",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "narahenpita",
-        "market_name_si": "නාරාහේන්පිට",
-        "market_name_en": "Narahenpita",
-        "price_min": 60.0,
-        "price_max": 80.0,
-        "price_avg": 70.0,
-        "price_retail_avg": 84.74,
-        "prev_day_avg": 66.04,
-        "unit": "මිටිය",
-        "source": "official",
-        "source_name": "DCS",
-        "reported_at": "ප.ව. 04:10"
-      },
-      {
-        "market_id": "kandy",
-        "market_name_si": "මහනුවර",
-        "market_name_en": "Kandy",
-        "price_min": 60.0,
-        "price_max": 80.0,
-        "price_avg": 70.0,
-        "price_retail_avg": 93.09,
-        "prev_day_avg": 74.24,
-        "unit": "මිටිය",
-        "source": "official",
-        "source_name": "DOA SHEP",
-        "reported_at": "ප.ව. 04:10"
+        "source_name": "Dambulla DEC",
+        "reported_at": "ඔක්තෝබර් 21"
       }
     ],
     "history": [
       {
-        "date": "2026-08-07",
-        "date_si": "අගෝස්තු 7",
-        "price": 70
+        "date": "2026-10-15",
+        "price": 28,
+        "date_si": "ඔක්තෝබර් 15"
       },
       {
-        "date": "2026-08-08",
-        "date_si": "අගෝස්තු 8",
-        "price": 80
+        "date": "2026-10-16",
+        "price": 28,
+        "date_si": "ඔක්තෝබර් 16"
       },
       {
-        "date": "2026-08-09",
-        "date_si": "අගෝස්තු 9",
-        "price": 71
+        "date": "2026-10-17",
+        "price": 28,
+        "date_si": "ඔක්තෝබර් 17"
       },
       {
-        "date": "2026-08-10",
-        "date_si": "අගෝස්තු 10",
-        "price": 78
+        "date": "2026-10-18",
+        "price": 28,
+        "date_si": "ඔක්තෝබර් 18"
       },
       {
-        "date": "2026-08-11",
-        "date_si": "අගෝස්තු 11",
-        "price": 73
+        "date": "2026-10-19",
+        "price": 28,
+        "date_si": "ඔක්තෝබර් 19"
       },
       {
-        "date": "2026-08-12",
-        "date_si": "අගෝස්තු 12",
-        "price": 76
+        "date": "2026-10-20",
+        "price": 28,
+        "date_si": "ඔක්තෝබර් 20"
       },
       {
-        "date": "2026-08-13",
-        "date_si": "අද (අගෝස්තු 13)",
-        "price": 75
+        "date": "2026-10-21",
+        "price": 22,
+        "date_si": "ඔක්තෝබර් 21"
       }
     ]
   }
