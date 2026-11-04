@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-04T01:13:26+05:30",
-  "report_date": "2026-11-02",
-  "label_si": "නොවැම්බර් 2",
+  "updated_at": "2026-11-04T12:14:39+05:30",
+  "report_date": "2026-11-04",
+  "label_si": "අද (නොවැම්බර් 4)",
   "source": "Dambulla DEC, HARTI via GoviSaviya",
   "markets": {
-    "dambulla": "2026-11-02",
+    "dambulla": "2026-11-04",
     "peliyagoda": "2026-11-03",
     "kandy": "2026-11-03",
     "nuwaraeliya": "2026-11-03",
