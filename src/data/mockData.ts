@@ -138,42 +138,42 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
         "price_min": 500.0,
-        "price_max": 650.0,
-        "price_avg": 575.0,
-        "price_retail_avg": 718.75,
-        "prev_day_avg": 650,
+        "price_max": 550.0,
+        "price_avg": 525.0,
+        "price_retail_avg": 656.25,
+        "prev_day_avg": 500,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 600.0,
-        "price_max": 650.0,
-        "price_avg": 625.0,
-        "price_retail_avg": 781.25,
-        "prev_day_avg": 565.0,
+        "price_min": 550.0,
+        "price_max": 600.0,
+        "price_avg": 575.0,
+        "price_retail_avg": 718.75,
+        "prev_day_avg": 625.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
-        "price_min": 620.0,
+        "price_min": 600.0,
         "price_max": 650.0,
-        "price_avg": 635.0,
-        "price_retail_avg": 793.75,
-        "prev_day_avg": 640.0,
+        "price_avg": 625.0,
+        "price_retail_avg": 781.25,
+        "prev_day_avg": 635.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "nuwaraeliya",
@@ -184,6 +184,20 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_avg": 610.0,
         "price_retail_avg": 762.5,
         "prev_day_avg": 610.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 600.0,
+        "price_max": 660.0,
+        "price_avg": 630.0,
+        "price_retail_avg": 787.5,
+        "prev_day_avg": 660.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -207,11 +221,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "bandarawela",
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
-        "price_min": 570.0,
-        "price_max": 620.0,
-        "price_avg": 595.0,
-        "price_retail_avg": 743.75,
-        "prev_day_avg": 575.0,
+        "price_min": 550.0,
+        "price_max": 600.0,
+        "price_avg": 575.0,
+        "price_retail_avg": 718.75,
+        "prev_day_avg": 595.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 600.0,
+        "price_max": 640.0,
+        "price_avg": 620.0,
+        "price_retail_avg": 775.0,
+        "prev_day_avg": 660.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -222,27 +250,17 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "කැප්පෙටිපොළ",
         "market_name_en": "Keppetipola",
         "price_min": 500.0,
-        "price_max": 600.0,
-        "price_avg": 550.0,
-        "price_retail_avg": 687.5,
-        "prev_day_avg": 575.0,
+        "price_max": 550.0,
+        "price_avg": 525.0,
+        "price_retail_avg": 656.25,
+        "prev_day_avg": 550.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 475,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 440,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 415,
@@ -267,6 +285,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 575,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 500,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 525,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -284,15 +312,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 350.0,
+        "price_min": 490.0,
         "price_max": 500.0,
-        "price_avg": 425.0,
-        "price_retail_avg": 531.25,
-        "prev_day_avg": 475,
+        "price_avg": 495.0,
+        "price_retail_avg": 618.75,
+        "prev_day_avg": 415,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
@@ -302,11 +330,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 500.0,
         "price_avg": 450.0,
         "price_retail_avg": 562.5,
-        "prev_day_avg": 500.0,
+        "prev_day_avg": 450.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
@@ -316,11 +344,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 450.0,
         "price_avg": 425.0,
         "price_retail_avg": 531.25,
-        "prev_day_avg": 475.0,
+        "prev_day_avg": 425.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "nuwaraeliya",
@@ -330,7 +358,21 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 400.0,
         "price_avg": 380.0,
         "price_retail_avg": 475.0,
-        "prev_day_avg": 435.0,
+        "prev_day_avg": 380.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 400.0,
+        "price_max": 450.0,
+        "price_avg": 425.0,
+        "price_retail_avg": 531.25,
+        "prev_day_avg": 535.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -354,11 +396,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "bandarawela",
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
-        "price_min": 400.0,
-        "price_max": 430.0,
-        "price_avg": 415.0,
-        "price_retail_avg": 518.75,
-        "prev_day_avg": 440.0,
+        "price_min": 360.0,
+        "price_max": 400.0,
+        "price_avg": 380.0,
+        "price_retail_avg": 475.0,
+        "prev_day_avg": 415.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 430.0,
+        "price_max": 460.0,
+        "price_avg": 445.0,
+        "price_retail_avg": 556.25,
+        "prev_day_avg": 510.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -368,28 +424,18 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "keppetipola",
         "market_name_si": "කැප්පෙටිපොළ",
         "market_name_en": "Keppetipola",
-        "price_min": 350.0,
-        "price_max": 400.0,
-        "price_avg": 375.0,
-        "price_retail_avg": 468.75,
-        "prev_day_avg": 425.0,
+        "price_min": 250.0,
+        "price_max": 350.0,
+        "price_avg": 300.0,
+        "price_retail_avg": 375.0,
+        "prev_day_avg": 375.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 375,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 475,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 450,
@@ -414,6 +460,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 425,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 415,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 495,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -432,42 +488,42 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
         "price_min": 300.0,
-        "price_max": 350.0,
-        "price_avg": 325.0,
-        "price_retail_avg": 406.25,
-        "prev_day_avg": 365,
+        "price_max": 330.0,
+        "price_avg": 315.0,
+        "price_retail_avg": 393.75,
+        "prev_day_avg": 295,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 320.0,
-        "price_max": 350.0,
-        "price_avg": 335.0,
-        "price_retail_avg": 418.75,
-        "prev_day_avg": 235.0,
+        "price_min": 280.0,
+        "price_max": 300.0,
+        "price_avg": 290.0,
+        "price_retail_avg": 362.5,
+        "prev_day_avg": 335.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
         "price_min": 300.0,
-        "price_max": 320.0,
-        "price_avg": 310.0,
-        "price_retail_avg": 387.5,
-        "prev_day_avg": 340.0,
+        "price_max": 330.0,
+        "price_avg": 315.0,
+        "price_retail_avg": 393.75,
+        "prev_day_avg": 310.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "nuwaraeliya",
@@ -478,6 +534,20 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_avg": 290.0,
         "price_retail_avg": 362.5,
         "prev_day_avg": 290.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 310.0,
+        "price_max": 350.0,
+        "price_avg": 330.0,
+        "price_retail_avg": 412.5,
+        "prev_day_avg": 335.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -502,10 +572,24 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
         "price_min": 290.0,
-        "price_max": 320.0,
-        "price_avg": 305.0,
-        "price_retail_avg": 381.25,
-        "prev_day_avg": 290.0,
+        "price_max": 300.0,
+        "price_avg": 295.0,
+        "price_retail_avg": 368.75,
+        "prev_day_avg": 305.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 320.0,
+        "price_max": 340.0,
+        "price_avg": 330.0,
+        "price_retail_avg": 412.5,
+        "prev_day_avg": 350.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -523,20 +607,10 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 235,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 245,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 245,
@@ -561,6 +635,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 325,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 295,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 315,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -582,25 +666,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 500.0,
         "price_avg": 450.0,
         "price_retail_avg": 562.5,
-        "prev_day_avg": 525,
+        "prev_day_avg": 450,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 500.0,
-        "price_max": 550.0,
-        "price_avg": 525.0,
-        "price_retail_avg": 656.25,
-        "prev_day_avg": 475.0,
+        "price_min": 450.0,
+        "price_max": 500.0,
+        "price_avg": 475.0,
+        "price_retail_avg": 593.75,
+        "prev_day_avg": 525.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
@@ -610,11 +694,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 550.0,
         "price_avg": 545.0,
         "price_retail_avg": 681.25,
-        "prev_day_avg": 555.0,
+        "prev_day_avg": 545.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "nuwaraeliya",
@@ -624,7 +708,21 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 450.0,
         "price_avg": 440.0,
         "price_retail_avg": 550.0,
-        "prev_day_avg": 570.0,
+        "prev_day_avg": 440.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 450.0,
+        "price_max": 500.0,
+        "price_avg": 475.0,
+        "price_retail_avg": 593.75,
+        "prev_day_avg": 650.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -645,31 +743,35 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "reported_at": "නොවැම්බර් 25"
       },
       {
-        "market_id": "keppetipola",
-        "market_name_si": "කැප්පෙටිපොළ",
-        "market_name_en": "Keppetipola",
-        "price_min": 400.0,
-        "price_max": 450.0,
-        "price_avg": 425.0,
-        "price_retail_avg": 531.25,
-        "prev_day_avg": 475.0,
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 480.0,
+        "price_max": 520.0,
+        "price_avg": 500.0,
+        "price_retail_avg": 625.0,
+        "prev_day_avg": 635.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
         "reported_at": "නොවැම්බර් 25"
+      },
+      {
+        "market_id": "keppetipola",
+        "market_name_si": "කැප්පෙටිපොළ",
+        "market_name_en": "Keppetipola",
+        "price_min": 350.0,
+        "price_max": 450.0,
+        "price_avg": 400.0,
+        "price_retail_avg": 500.0,
+        "prev_day_avg": 425.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 575,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 565,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 550,
@@ -694,6 +796,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 450,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 450,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 450,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -711,39 +823,53 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 280.0,
-        "price_max": 310.0,
-        "price_avg": 295.0,
-        "price_retail_avg": 368.75,
-        "prev_day_avg": 400,
+        "price_min": 200.0,
+        "price_max": 250.0,
+        "price_avg": 225.0,
+        "price_retail_avg": 281.25,
+        "prev_day_avg": 300,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 250.0,
-        "price_max": 350.0,
-        "price_avg": 300.0,
-        "price_retail_avg": 375.0,
-        "prev_day_avg": 375.0,
+        "price_min": 300.0,
+        "price_max": 400.0,
+        "price_avg": 350.0,
+        "price_retail_avg": 437.5,
+        "prev_day_avg": 300.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
         "price_min": 250.0,
-        "price_max": 300.0,
-        "price_avg": 275.0,
-        "price_retail_avg": 343.75,
+        "price_max": 280.0,
+        "price_avg": 265.0,
+        "price_retail_avg": 331.25,
         "prev_day_avg": 275.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 350.0,
+        "price_max": 430.0,
+        "price_avg": 390.0,
+        "price_retail_avg": 487.5,
+        "prev_day_avg": 405.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -767,11 +893,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "bandarawela",
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
+        "price_min": 270.0,
+        "price_max": 320.0,
+        "price_avg": 295.0,
+        "price_retail_avg": 368.75,
+        "prev_day_avg": 335.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
         "price_min": 320.0,
-        "price_max": 350.0,
-        "price_avg": 335.0,
-        "price_retail_avg": 418.75,
-        "prev_day_avg": 340.0,
+        "price_max": 380.0,
+        "price_avg": 350.0,
+        "price_retail_avg": 437.5,
+        "prev_day_avg": 435.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -781,28 +921,18 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "keppetipola",
         "market_name_si": "කැප්පෙටිපොළ",
         "market_name_en": "Keppetipola",
-        "price_min": 270.0,
-        "price_max": 350.0,
-        "price_avg": 310.0,
-        "price_retail_avg": 387.5,
-        "prev_day_avg": 275.0,
+        "price_min": 250.0,
+        "price_max": 300.0,
+        "price_avg": 275.0,
+        "price_retail_avg": 343.75,
+        "prev_day_avg": 310.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 375,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 425,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 400,
@@ -827,6 +957,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 295,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 300,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 225,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -844,39 +984,53 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 60.0,
-        "price_max": 80.0,
-        "price_avg": 70.0,
-        "price_retail_avg": 87.5,
-        "prev_day_avg": 90,
+        "price_min": 50.0,
+        "price_max": 60.0,
+        "price_avg": 55.0,
+        "price_retail_avg": 68.75,
+        "prev_day_avg": 55,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 100.0,
-        "price_max": 150.0,
-        "price_avg": 125.0,
-        "price_retail_avg": 156.25,
+        "price_min": 80.0,
+        "price_max": 120.0,
+        "price_avg": 100.0,
+        "price_retail_avg": 125.0,
         "prev_day_avg": 125.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
-        "price_min": 100.0,
-        "price_max": 120.0,
-        "price_avg": 110.0,
-        "price_retail_avg": 137.5,
-        "prev_day_avg": 130.0,
+        "price_min": 80.0,
+        "price_max": 100.0,
+        "price_avg": 90.0,
+        "price_retail_avg": 112.5,
+        "prev_day_avg": 110.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 130.0,
+        "price_max": 160.0,
+        "price_avg": 145.0,
+        "price_retail_avg": 181.25,
+        "prev_day_avg": 150.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -900,11 +1054,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "bandarawela",
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
-        "price_min": 140.0,
-        "price_max": 150.0,
-        "price_avg": 145.0,
-        "price_retail_avg": 181.25,
+        "price_min": 120.0,
+        "price_max": 140.0,
+        "price_avg": 130.0,
+        "price_retail_avg": 162.5,
         "prev_day_avg": 145.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 120.0,
+        "price_max": 150.0,
+        "price_avg": 135.0,
+        "price_retail_avg": 168.75,
+        "prev_day_avg": 160.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -912,16 +1080,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 140,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 95,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 110,
@@ -946,6 +1104,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 70,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 55,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 55,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -963,53 +1131,67 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 480.0,
-        "price_max": 530.0,
-        "price_avg": 505.0,
-        "price_retail_avg": 631.25,
-        "prev_day_avg": 400,
+        "price_min": 400.0,
+        "price_max": 450.0,
+        "price_avg": 425.0,
+        "price_retail_avg": 531.25,
+        "prev_day_avg": 425,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 500.0,
-        "price_max": 550.0,
-        "price_avg": 525.0,
-        "price_retail_avg": 656.25,
+        "price_min": 400.0,
+        "price_max": 500.0,
+        "price_avg": 450.0,
+        "price_retail_avg": 562.5,
         "prev_day_avg": 525.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
         "price_min": 500.0,
-        "price_max": 550.0,
-        "price_avg": 525.0,
-        "price_retail_avg": 656.25,
-        "prev_day_avg": 575.0,
+        "price_max": 530.0,
+        "price_avg": 515.0,
+        "price_retail_avg": 643.75,
+        "prev_day_avg": 525.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "nuwaraeliya",
         "market_name_si": "නුවරඑළිය",
         "market_name_en": "Nuwara Eliya",
-        "price_min": 420.0,
-        "price_max": 450.0,
-        "price_avg": 435.0,
-        "price_retail_avg": 543.75,
+        "price_min": 480.0,
+        "price_max": 520.0,
+        "price_avg": 500.0,
+        "price_retail_avg": 625.0,
         "prev_day_avg": 435.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 500.0,
+        "price_max": 580.0,
+        "price_avg": 540.0,
+        "price_retail_avg": 675.0,
+        "prev_day_avg": 535.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1033,11 +1215,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "bandarawela",
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
-        "price_min": 430.0,
-        "price_max": 450.0,
-        "price_avg": 440.0,
-        "price_retail_avg": 550.0,
-        "prev_day_avg": 425.0,
+        "price_min": 380.0,
+        "price_max": 420.0,
+        "price_avg": 400.0,
+        "price_retail_avg": 500.0,
+        "prev_day_avg": 440.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 500.0,
+        "price_max": 550.0,
+        "price_avg": 525.0,
+        "price_retail_avg": 656.25,
+        "prev_day_avg": 525.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1047,28 +1243,18 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "keppetipola",
         "market_name_si": "කැප්පෙටිපොළ",
         "market_name_en": "Keppetipola",
-        "price_min": 450.0,
-        "price_max": 500.0,
-        "price_avg": 475.0,
-        "price_retail_avg": 593.75,
-        "prev_day_avg": 450.0,
+        "price_min": 400.0,
+        "price_max": 480.0,
+        "price_avg": 440.0,
+        "price_retail_avg": 550.0,
+        "prev_day_avg": 475.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 575,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 525,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 525,
@@ -1093,6 +1279,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 505,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 425,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 425,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -1110,29 +1306,29 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 280.0,
-        "price_max": 300.0,
-        "price_avg": 290.0,
-        "price_retail_avg": 362.5,
+        "price_min": 340.0,
+        "price_max": 350.0,
+        "price_avg": 345.0,
+        "price_retail_avg": 431.25,
         "prev_day_avg": 310,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
-        "price_min": 350.0,
-        "price_max": 390.0,
-        "price_avg": 370.0,
-        "price_retail_avg": 462.5,
+        "price_min": 370.0,
+        "price_max": 400.0,
+        "price_avg": 385.0,
+        "price_retail_avg": 481.25,
         "prev_day_avg": 370.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
@@ -1142,11 +1338,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 350.0,
         "price_avg": 345.0,
         "price_retail_avg": 431.25,
-        "prev_day_avg": 315.0,
+        "prev_day_avg": 345.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "nuwaraeliya",
@@ -1156,7 +1352,21 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 320.0,
         "price_avg": 315.0,
         "price_retail_avg": 393.75,
-        "prev_day_avg": 295.0,
+        "prev_day_avg": 315.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 350.0,
+        "price_max": 360.0,
+        "price_avg": 355.0,
+        "price_retail_avg": 443.75,
+        "prev_day_avg": 315.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1166,11 +1376,25 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "bandarawela",
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
-        "price_min": 290.0,
-        "price_max": 310.0,
-        "price_avg": 300.0,
-        "price_retail_avg": 375.0,
+        "price_min": 300.0,
+        "price_max": 320.0,
+        "price_avg": 310.0,
+        "price_retail_avg": 387.5,
         "prev_day_avg": 300.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 350.0,
+        "price_max": 370.0,
+        "price_avg": 360.0,
+        "price_retail_avg": 450.0,
+        "prev_day_avg": 315.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1180,28 +1404,18 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "keppetipola",
         "market_name_si": "කැප්පෙටිපොළ",
         "market_name_en": "Keppetipola",
-        "price_min": 300.0,
+        "price_min": 280.0,
         "price_max": 320.0,
-        "price_avg": 310.0,
-        "price_retail_avg": 387.5,
-        "prev_day_avg": 285.0,
+        "price_avg": 300.0,
+        "price_retail_avg": 375.0,
+        "prev_day_avg": 310.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 255,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 268,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 255,
@@ -1226,6 +1440,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 290,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 310,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 345,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -1243,42 +1467,32 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 280.0,
-        "price_max": 290.0,
-        "price_avg": 285.0,
-        "price_retail_avg": 356.25,
+        "price_min": 290.0,
+        "price_max": 300.0,
+        "price_avg": 295.0,
+        "price_retail_avg": 368.75,
         "prev_day_avg": 295,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "keppetipola",
         "market_name_si": "කැප්පෙටිපොළ",
         "market_name_en": "Keppetipola",
-        "price_min": 260.0,
+        "price_min": 280.0,
         "price_max": 320.0,
-        "price_avg": 290.0,
-        "price_retail_avg": 362.5,
+        "price_avg": 300.0,
+        "price_retail_avg": 375.0,
         "prev_day_avg": 290.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 275,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 280,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 295,
@@ -1303,6 +1517,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 285,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 295,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 295,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -1320,15 +1544,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 380.0,
-        "price_max": 450.0,
-        "price_avg": 415.0,
-        "price_retail_avg": 518.75,
-        "prev_day_avg": 325,
+        "price_min": 390.0,
+        "price_max": 400.0,
+        "price_avg": 395.0,
+        "price_retail_avg": 493.75,
+        "prev_day_avg": 415,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
@@ -1342,17 +1566,31 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
-        "price_min": 500.0,
+        "price_min": 450.0,
+        "price_max": 500.0,
+        "price_avg": 475.0,
+        "price_retail_avg": 593.75,
+        "prev_day_avg": 525.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 480.0,
         "price_max": 550.0,
-        "price_avg": 525.0,
-        "price_retail_avg": 656.25,
-        "prev_day_avg": 375.0,
+        "price_avg": 515.0,
+        "price_retail_avg": 643.75,
+        "prev_day_avg": 425.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1377,10 +1615,24 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "බණ්ඩාරවෙල",
         "market_name_en": "Bandarawela",
         "price_min": 500.0,
-        "price_max": 550.0,
-        "price_avg": 525.0,
-        "price_retail_avg": 656.25,
-        "prev_day_avg": 410.0,
+        "price_max": 530.0,
+        "price_avg": 515.0,
+        "price_retail_avg": 643.75,
+        "prev_day_avg": 525.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 460.0,
+        "price_max": 520.0,
+        "price_avg": 490.0,
+        "price_retail_avg": 612.5,
+        "prev_day_avg": 415.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1394,24 +1646,14 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 550.0,
         "price_avg": 525.0,
         "price_retail_avg": 656.25,
-        "prev_day_avg": 475.0,
+        "prev_day_avg": 525.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 290,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 275,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 325,
@@ -1436,6 +1678,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 415,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 415,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 395,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -1453,15 +1705,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 850.0,
-        "price_max": 900.0,
-        "price_avg": 875.0,
-        "price_retail_avg": 1093.75,
+        "price_min": 740.0,
+        "price_max": 750.0,
+        "price_avg": 745.0,
+        "price_retail_avg": 931.25,
         "prev_day_avg": 850,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "peliyagoda",
@@ -1471,21 +1723,35 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 1200.0,
         "price_avg": 1150.0,
         "price_retail_avg": 1437.5,
-        "prev_day_avg": 1050.0,
+        "prev_day_avg": 1150.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "නොවැම්බර් 25"
+        "reported_at": "නොවැම්බර් 26"
       },
       {
         "market_id": "kandy",
         "market_name_si": "මහනුවර",
         "market_name_en": "Kandy",
-        "price_min": 900.0,
-        "price_max": 1000.0,
-        "price_avg": 950.0,
-        "price_retail_avg": 1187.5,
+        "price_min": 1000.0,
+        "price_max": 1100.0,
+        "price_avg": 1050.0,
+        "price_retail_avg": 1312.5,
         "prev_day_avg": 950.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "meegoda",
+        "market_name_si": "මීගොඩ",
+        "market_name_en": "Meegoda",
+        "price_min": 1100.0,
+        "price_max": 1200.0,
+        "price_avg": 1150.0,
+        "price_retail_avg": 1437.5,
+        "prev_day_avg": 1075.0,
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
@@ -1517,20 +1783,24 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
+        "reported_at": "නොවැම්බර් 26"
+      },
+      {
+        "market_id": "veyangoda",
+        "market_name_si": "වෑයන්ගොඩ",
+        "market_name_en": "Veyangoda",
+        "price_min": 1100.0,
+        "price_max": 1200.0,
+        "price_avg": 1150.0,
+        "price_retail_avg": 1437.5,
+        "prev_day_avg": 1150.0,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "HARTI via GoviSaviya",
         "reported_at": "නොවැම්බර් 25"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 1125,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 1125,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 1150,
@@ -1555,6 +1825,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 875,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 850,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 745,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   },
@@ -1573,27 +1853,17 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
         "price_min": 30.0,
-        "price_max": 35.0,
-        "price_avg": 32.5,
-        "price_retail_avg": 40.62,
-        "prev_day_avg": 32,
+        "price_max": 40.0,
+        "price_avg": 35.0,
+        "price_retail_avg": 43.75,
+        "prev_day_avg": 38,
         "unit": "මිටිය",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "නොවැම්බර් 23"
+        "reported_at": "නොවැම්බර් 26"
       }
     ],
     "history": [
-      {
-        "date": "2026-11-14",
-        "price": 38,
-        "date_si": "නොවැම්බර් 14"
-      },
-      {
-        "date": "2026-11-16",
-        "price": 32,
-        "date_si": "නොවැම්බර් 16"
-      },
       {
         "date": "2026-11-17",
         "price": 38,
@@ -1618,6 +1888,16 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-11-23",
         "price": 32,
         "date_si": "නොවැම්බර් 23"
+      },
+      {
+        "date": "2026-11-25",
+        "price": 38,
+        "date_si": "නොවැම්බර් 25"
+      },
+      {
+        "date": "2026-11-26",
+        "price": 35,
+        "date_si": "නොවැම්බර් 26"
       }
     ]
   }
