@@ -1,53 +1,53 @@
 import React, { useState } from 'react';
 import { Language, Market } from '../types';
 import { MARKETS } from '../data/mockData';
-import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, ShieldCheck, Database, SlidersHorizontal } from 'lucide-react';
+import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, Database, CloudRain, Tag } from 'lucide-react';
 import { t } from '../utils/translations';
 
+export type AppView = 'prices' | 'weather';
+
 interface HeaderProps {
+  view: AppView;
+  setView: (view: AppView) => void;
   language: Language;
   setLanguage: (lang: Language) => void;
   selectedMarketId: string;
   setSelectedMarketId: (marketId: string) => void;
+  // Markets with published prices (from meta.json); null until it has loaded
+  availableMarketIds: string[] | null;
   shoppingListCount: number;
-  activeAlertsCount: number;
   onOpenShoppingList: () => void;
-  onOpenAlerts: () => void;
   onOpenAbout: () => void;
-  onOpenReportModal: () => void;
   onRefreshData: () => void;
   isRefreshing: boolean;
   lastUpdatedTime: string;
   isAccessibilityMode: boolean;
   setIsAccessibilityMode: (val: boolean) => void;
-  officialOnlyFilter: boolean;
-  setOfficialOnlyFilter: (val: boolean) => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
+  view,
+  setView,
   language,
   setLanguage,
   selectedMarketId,
   setSelectedMarketId,
+  availableMarketIds,
   shoppingListCount,
-  activeAlertsCount,
   onOpenShoppingList,
-  onOpenAlerts,
   onOpenAbout,
-  onOpenReportModal,
   onRefreshData,
   isRefreshing,
   lastUpdatedTime,
   isAccessibilityMode,
-  setIsAccessibilityMode,
-  officialOnlyFilter,
-  setOfficialOnlyFilter
+  setIsAccessibilityMode
 }) => {
   const [isMarketDropdownOpen, setIsMarketDropdownOpen] = useState(false);
   const selectedMarket = MARKETS.find(m => m.id === selectedMarketId);
+  const markets = availableMarketIds ? MARKETS.filter(m => availableMarketIds.includes(m.id)) : MARKETS;
 
   return (
-    <header className="bg-emerald-950 text-white shadow-xl sticky top-0 z-40 border-b border-emerald-800/80 font-sinhala">
+    <header className="pt-[env(safe-area-inset-top)] bg-emerald-950 text-white shadow-xl sticky top-0 z-40 border-b border-emerald-800/80 font-sinhala">
       
       {/* Top Banner: Status + Refresh */}
       <div className="bg-emerald-900/90 text-emerald-200 text-xs py-1.5 px-4 flex flex-wrap justify-between items-center border-b border-emerald-800 gap-2">
@@ -79,17 +79,6 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Eye className="w-3 h-3" />
             <span>{isAccessibilityMode ? 'ලොකු අකුරු (ලෙස)' : 'සාමාන්‍ය අකුරු'}</span>
-          </button>
-
-          {/* Official-only filter toggle */}
-          <button
-            onClick={() => setOfficialOnlyFilter(!officialOnlyFilter)}
-            className={`px-2 py-0.5 rounded-md text-[11px] font-bold border transition-colors flex items-center gap-1 ${
-              officialOnlyFilter ? 'bg-amber-500 text-emerald-950 border-amber-400' : 'bg-emerald-800/70 text-emerald-200 border-emerald-700'
-            }`}
-          >
-            <ShieldCheck className="w-3 h-3" />
-            <span>{officialOnlyFilter ? 'නිල දත්ත පමණි' : 'සියලු දත්ත'}</span>
           </button>
 
           {/* Refresh button */}
@@ -127,8 +116,8 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
         </div>
 
-        {/* Market Switcher Dropdown */}
-        <div className="relative">
+        {/* Market Switcher Dropdown (prices only) */}
+        <div className={`relative ${view === 'weather' ? 'invisible' : ''}`}>
           <button
             onClick={() => setIsMarketDropdownOpen(!isMarketDropdownOpen)}
             className="bg-emerald-900/90 hover:bg-emerald-800 text-white text-xs font-bold px-3 py-2 rounded-xl border border-emerald-700/80 flex items-center gap-2 shadow-inner transition-colors"
@@ -153,7 +142,7 @@ export const Header: React.FC<HeaderProps> = ({
               >
                 {t('all_markets', language)}
               </button>
-              {MARKETS.map((market) => (
+              {markets.map((market) => (
                 <button
                   key={market.id}
                   onClick={() => { setSelectedMarketId(market.id); setIsMarketDropdownOpen(false); }}
@@ -194,27 +183,26 @@ export const Header: React.FC<HeaderProps> = ({
           </div>
 
           {/* Report Price Spot Button */}
+          {/* Crowdsourced reports are not live yet (plan Phase 4) */}
           <button
-            onClick={onOpenReportModal}
-            className="bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-emerald-950 text-xs font-black px-3 py-2 rounded-xl shadow-md transition-all flex items-center gap-1.5"
-            title="සජීවී මිල වාර්තා කරන්න"
+            disabled
+            className="bg-amber-400/40 text-emerald-950/70 text-xs font-black px-3 py-2 rounded-xl flex items-center gap-1.5 cursor-not-allowed"
+            title={`${t('nav_report', language)} (${t('coming_soon', language)})`}
           >
             <Sparkles className="w-3.5 h-3.5" />
             <span className="hidden sm:inline font-sinhala">{t('nav_report', language)}</span>
+            <span className="hidden sm:inline text-[9px] bg-emerald-950/20 px-1.5 py-0.5 rounded-full">{t('coming_soon', language)}</span>
           </button>
 
           {/* Price Alerts Bell Button */}
+          {/* Price alerts are not live yet (plan Phase 4) */}
           <button
-            onClick={onOpenAlerts}
-            className="p-2 bg-emerald-900/90 hover:bg-emerald-800 text-emerald-200 hover:text-white rounded-xl border border-emerald-700/80 relative transition-colors"
-            title={t('alerts_title', language)}
+            disabled
+            className="p-2 bg-emerald-900/50 text-emerald-200/50 rounded-xl border border-emerald-700/50 cursor-not-allowed"
+            title={`${t('alerts_title', language)} (${t('coming_soon', language)})`}
+            aria-label={`${t('alerts_title', language)} (${t('coming_soon', language)})`}
           >
             <Bell className="w-4 h-4" />
-            {activeAlertsCount > 0 && (
-              <span className="absolute -top-1 -right-1 bg-amber-400 text-emerald-950 font-black text-[10px] w-4 h-4 rounded-full flex items-center justify-center">
-                {activeAlertsCount}
-              </span>
-            )}
           </button>
 
           {/* Shopping List Button */}
@@ -233,6 +221,29 @@ export const Header: React.FC<HeaderProps> = ({
 
         </div>
 
+      </div>
+
+      {/* Prices | Weather switch */}
+      <div className="max-w-7xl mx-auto px-4 pb-3">
+        <div className="grid grid-cols-2 sm:inline-grid gap-1 bg-emerald-900/80 p-1 rounded-2xl border border-emerald-700/80" role="tablist">
+          {([
+            { id: 'prices', icon: Tag, label: t('nav_prices', language) },
+            { id: 'weather', icon: CloudRain, label: t('nav_weather', language) }
+          ] as const).map(({ id, icon: Icon, label }) => (
+            <button
+              key={id}
+              role="tab"
+              aria-selected={view === id}
+              onClick={() => setView(id)}
+              className={`flex items-center justify-center gap-2 px-5 py-2 rounded-xl text-sm font-black transition-all ${
+                view === id ? 'bg-amber-400 text-emerald-950 shadow-md' : 'text-emerald-200 hover:text-white'
+              }`}
+            >
+              <Icon className="w-4 h-4" />
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
 
     </header>

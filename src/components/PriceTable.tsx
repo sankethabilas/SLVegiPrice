@@ -1,20 +1,18 @@
 import React, { useState } from 'react';
 import { Vegetable, Language } from '../types';
-import { MARKETS } from '../data/mockData';
-import { formatPrice, formatPercentChange, getPercentChangeColor } from '../utils/formatters';
-import { TrendingUp, TrendingDown, ArrowRightLeft, LineChart, ShoppingBag, Bell, Share2, Info, Check, ShieldCheck, Calendar, Sparkles } from 'lucide-react';
+import { formatPrice, formatPercentChange, getDisplayPrice } from '../utils/formatters';
+import { TrendingUp, TrendingDown, ArrowRightLeft, LineChart, ShoppingBag, Share2, Info, Check, ShieldCheck, Sparkles } from 'lucide-react';
 import { t } from '../utils/translations';
+import { getShareLink, shareText } from '../utils/native';
 
 interface PriceTableProps {
   vegetables: Vegetable[];
   selectedMarketId: string;
   language: Language;
   onAddToShoppingList: (veg: Vegetable) => void;
-  onSetAlert: (veg: Vegetable) => void;
   onSelectTrend: (veg: Vegetable) => void;
   onSelectCompare: (veg: Vegetable) => void;
   shoppingListIds: string[];
-  officialOnlyFilter?: boolean;
 }
 
 export const PriceTable: React.FC<PriceTableProps> = ({
@@ -22,11 +20,9 @@ export const PriceTable: React.FC<PriceTableProps> = ({
   selectedMarketId,
   language,
   onAddToShoppingList,
-  onSetAlert,
   onSelectTrend,
   onSelectCompare,
-  shoppingListIds,
-  officialOnlyFilter = false
+  shoppingListIds
 }) => {
   const [viewMode, setViewMode] = useState<'table' | 'card'>('card');
   const [copiedShareId, setCopiedShareId] = useState<string | null>(null);
@@ -36,17 +32,16 @@ export const PriceTable: React.FC<PriceTableProps> = ({
 
   // Source tooltips dictionary
   const sourceTooltips: Record<string, string> = {
-    'HARTI': 'හෙක්ටර් කොබ්බෑකඩුව කෘෂිකාර්මික පර්යේෂණ හා පුහුණු කිරීමේ ආයතනය (Official Wholesale Data)',
-    'HARTI / DCS': 'HARTI සහ ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුවේ ඒකාබද්ධ දත්ත',
-    'DCS': 'ජනලේඛන හා සංඛ්‍යාලේඛන දෙපාර්තමේන්තුව (Department of Census & Statistics)',
-    'DOA SHEP': 'කෘෂිකර්ම දෙපාර්තමේන්තුවේ SHEP InfoHub දත්ත මූලාශ්‍රය'
+    'Dambulla DEC': 'දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානයේ නිල දෛනික තොග මිල (Dambulla Dedicated Economic Centre)',
+    'HARTI via GoviSaviya': 'හෙක්ටර් කොබ්බෑකඩුව කෘෂිකාර්මික පර්යේෂණ හා පුහුණු කිරීමේ ආයතනයේ (HARTI) දෛනික තොග මිල, GoviSaviya හරහා'
   };
 
-  const handleShareWhatsApp = (veg: Vegetable, priceAvg: number, priceMin: number, priceMax: number) => {
-    const text = `🥗 *අද එළවළු මිල - ${veg.name_si} (${veg.name_en})*\n📍 වෙළඳපොල: ${selectedMarketId === 'all' ? 'සියලු වෙළඳපොලවල්' : selectedMarketId}\n💰 සාමාන්‍ය තොග මිල: රු. ${priceAvg} / kg (පරාසය: රු. ${priceMin} - ${priceMax})\n📅 දත්ත: අද සජීවීව\n👉 වැඩිදුර බලන්න: http://localhost:3000/`;
-    
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(text);
+  const handleShareWhatsApp = async (veg: Vegetable, priceAvg: number, priceMin: number, priceMax: number) => {
+    const marketName = veg.prices.find(p => p.market_id === selectedMarketId)?.market_name_si ?? t('all_markets', 'si');
+    const link = getShareLink();
+    const text = `🥗 *අද එළවළු මිල - ${veg.name_si} (${veg.name_en})*\n📍 වෙළඳපොල: ${marketName}\n💰 සාමාන්‍ය තොග මිල: රු. ${priceAvg} / kg (පරාසය: රු. ${priceMin} - ${priceMax})${link ? `\n👉 වැඩිදුර බලන්න: ${link}` : ''}`;
+
+    if (await shareText(text) === 'copied') {
       setCopiedShareId(veg.id);
       setTimeout(() => setCopiedShareId(null), 2000);
     }
@@ -62,11 +57,6 @@ export const PriceTable: React.FC<PriceTableProps> = ({
             <h3 className="text-xl font-black text-slate-900 dark:text-white">
               {t('table_title', language)}
             </h3>
-            {officialOnlyFilter && (
-              <span className="bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-amber-300">
-                නිල දත්ත පමණි
-              </span>
-            )}
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
             {t('table_subtitle', language)}
@@ -102,9 +92,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
       {viewMode === 'card' ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {vegetables.map((veg) => {
-            const priceRecord = selectedMarketId === 'all'
-              ? veg.prices[0]
-              : (veg.prices.find(p => p.market_id === selectedMarketId) || veg.prices[0]);
+            const priceRecord = getDisplayPrice(veg, selectedMarketId, language);
 
             if (!priceRecord) return null;
 
@@ -170,7 +158,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
                     </div>
 
                     <div className="flex justify-between items-center text-xs text-slate-500">
-                      <span>සපයා ඇති සල්ලර මිල:</span>
+                      <span>ඇස්තමේන්තුගත සල්ලර මිල (Est.):</span>
                       <span className="font-bold text-slate-800 dark:text-slate-200 font-sans">
                         {formatPrice(priceRecord.price_retail_avg, language)}
                       </span>
@@ -262,7 +250,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
                 <th className="py-3 px-3">වෙළඳපොල</th>
                 <th className="py-3 px-3">තොග පරාසය (Min-Max)</th>
                 <th className="py-3 px-3">සාමාන්‍ය තොග මිල</th>
-                <th className="py-3 px-3">සල්ලර මිල</th>
+                <th className="py-3 px-3">ඇස්තමේන්තුගත සල්ලර මිල</th>
                 <th className="py-3 px-3">24h වෙනස</th>
                 <th className="py-3 px-3">මූලාශ්‍රය</th>
                 <th className="py-3 px-3 text-right">ක්‍රියාකාරකම්</th>
@@ -270,9 +258,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
             </thead>
             <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-xs">
               {vegetables.map((veg) => {
-                const priceRecord = selectedMarketId === 'all'
-                  ? veg.prices[0]
-                  : (veg.prices.find(p => p.market_id === selectedMarketId) || veg.prices[0]);
+                const priceRecord = getDisplayPrice(veg, selectedMarketId, language);
 
                 if (!priceRecord) return null;
 

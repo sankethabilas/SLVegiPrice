@@ -1,6 +1,6 @@
 import React from 'react';
 import { Vegetable, Language } from '../types';
-import { calculateChangePercentage, formatPrice } from '../utils/formatters';
+import { calculateChangePercentage, formatPrice, getDisplayPrice } from '../utils/formatters';
 import { TrendingDown, TrendingUp, Sparkles, ArrowRightLeft } from 'lucide-react';
 import { t } from '../utils/translations';
 
@@ -19,17 +19,16 @@ export const TopMoversTicker: React.FC<TopMoversProps> = ({
 }) => {
   // Extract movers (price changes compared to prev_day_avg)
   const itemsWithMovers = vegetables.map(veg => {
-    const priceRecord = selectedMarketId === 'all' 
-      ? veg.prices[0] 
-      : (veg.prices.find(p => p.market_id === selectedMarketId) || veg.prices[0]);
-      
+    const priceRecord = getDisplayPrice(veg, selectedMarketId, language);
+    if (!priceRecord) return null;
+
     const change = calculateChangePercentage(priceRecord.price_avg, priceRecord.prev_day_avg);
     return {
       veg,
       priceRecord,
       change
     };
-  });
+  }).filter((i): i is NonNullable<typeof i> => i !== null);
 
   // Sort top drops and top spikes
   const priceDrops = [...itemsWithMovers]

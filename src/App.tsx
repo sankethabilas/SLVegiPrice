@@ -1,34 +1,43 @@
-import React, { useState, useMemo } from 'react';
-import { Language, Category, Vegetable, ShoppingItem, PriceAlert, UserReport } from './types';
-import { MOCK_VEGETABLES, INITIAL_USER_REPORTS, MARKETS } from './data/mockData';
-import { Header } from './components/Header';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
+import { App as CapacitorApp } from '@capacitor/app';
+import { Language, Category, Vegetable, ShoppingItem } from './types';
+import { MOCK_VEGETABLES } from './data/mockData';
+import { Header, AppView } from './components/Header';
+import { WeatherForecast } from './components/WeatherForecast';
 import { TopMoversTicker } from './components/TopMoversTicker';
 import { CategoryFilter } from './components/CategoryFilter';
 import { PriceTable } from './components/PriceTable';
 import { MarketComparison } from './components/MarketComparison';
 import { PriceTrendChart } from './components/PriceTrendChart';
 import { ShoppingListDrawer } from './components/ShoppingListDrawer';
-import { PriceAlertModal } from './components/PriceAlertModal';
-import { ReportPriceModal } from './components/ReportPriceModal';
-import { UserReportsFeed } from './components/UserReportsFeed';
 import { AboutDataModal } from './components/AboutDataModal';
 import { Footer } from './components/Footer';
-import { formatPrice } from './utils/formatters';
-import { Sparkles, ArrowRightLeft, LineChart, ShieldCheck, MapPin } from 'lucide-react';
+import { daysSince, getDisplayPrice } from './utils/formatters';
+import { t } from './utils/translations';
+import { DATA_BASE_URL } from './utils/dataSource';
+import { isNative } from './utils/native';
+import { ArrowRightLeft, AlertTriangle } from 'lucide-react';
+
+// Show a warning when the newest official prices are older than this many days
+const STALE_AFTER_DAYS = 2;
+
+interface PriceMeta {
+  report_date?: string;
+  label_si?: string;
+  markets?: Record<string, string>;
+}
 
 export function App() {
   // Global App States
+  const [view, setView] = useState<AppView>('prices');
   const [language, setLanguage] = useState<Language>('si');
   const [selectedMarketId, setSelectedMarketId] = useState<string>('all');
   const [selectedCategory, setSelectedCategory] = useState<Category>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [isAccessibilityMode, setIsAccessibilityMode] = useState<boolean>(false);
-  const [officialOnlyFilter, setOfficialOnlyFilter] = useState<boolean>(false);
 
   // Modals & Panels State
   const [isShoppingListOpen, setIsShoppingListOpen] = useState<boolean>(false);
-  const [isAlertsOpen, setIsAlertsOpen] = useState<boolean>(false);
-  const [isReportModalOpen, setIsReportModalOpen] = useState<boolean>(false);
   const [isAboutModalOpen, setIsAboutModalOpen] = useState<boolean>(false);
   
   // Selected Vegetable for Detailed Views (Trends / Compare)
@@ -39,24 +48,8 @@ export function App() {
   // Dynamic Data States
   const [vegetables, setVegetables] = useState<Vegetable[]>(MOCK_VEGETABLES);
   const [shoppingItems, setShoppingItems] = useState<ShoppingItem[]>([]);
-  const [activeAlerts, setActiveAlerts] = useState<PriceAlert[]>([
-    {
-      id: 'alert-1',
-      vegetable_id: 'carrot',
-      vegetable_name_si: 'කැරට්',
-      target_price: 240,
-      market_id: 'dambulla',
-      market_name_si: 'දඹුල්ල',
-      condition: 'below',
-      notify_channel: 'whatsapp',
-      contact: '077 890 1234',
-      active: true,
-      created_at: 'අද පෙ.ව. 08:30'
-    }
-  ]);
-  const [userReports, setUserReports] = useState<UserReport[]>(INITIAL_USER_REPORTS);
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
-  const [lastUpdatedTime, setLastUpdatedTime] = useState<string>('අද පෙ.ව. 11:30');
+  const [meta, setMeta] = useState<PriceMeta | null>(null);
 
   // Filtered Vegetables
   const filteredVegetables = useMemo(() => {
@@ -83,9 +76,8 @@ export function App() {
     if (existing) {
       setShoppingItems(shoppingItems.filter(i => i.vegetable_id !== veg.id));
     } else {
-      const priceRecord = selectedMarketId === 'all' 
-        ? veg.prices[0] 
-        : (veg.prices.find(p => p.market_id === selectedMarketId) || veg.prices[0]);
+      const priceRecord = getDisplayPrice(veg, selectedMarketId, language);
+      if (!priceRecord) return;
 
       const newItem: ShoppingItem = {
         vegetable_id: veg.id,
@@ -109,32 +101,12 @@ export function App() {
     setShoppingItems(shoppingItems.filter(item => item.vegetable_id !== vegId));
   };
 
-  // Handlers for Price Alerts
-  const handleCreateAlert = (newAlert: PriceAlert) => {
-    setActiveAlerts([newAlert, ...activeAlerts]);
-  };
-
-  const handleDeleteAlert = (alertId: string) => {
-    setActiveAlerts(activeAlerts.filter(a => a.id !== alertId));
-  };
-
-  // Handlers for Crowdsourced Spot Price Reports
-  const handleAddUserReport = (newReport: UserReport) => {
-    setUserReports([newReport, ...userReports]);
-  };
-
-  const handleUpvoteReport = (reportId: string) => {
-    setUserReports(
-      userReports.map(rep => rep.id === reportId ? { ...rep, upvotes: rep.upvotes + 1 } : rep)
-    );
-  };
-
   // Fetch live prices from public JSON endpoint or scraper sync
   const fetchLivePrices = async () => {
     try {
       const [res, metaRes] = await Promise.all([
-        fetch(`/data/prices.json?t=${Date.now()}`),
-        fetch(`/data/meta.json?t=${Date.now()}`)
+        fetch(`${DATA_BASE_URL}/prices.json?t=${Date.now()}`),
+        fetch(`${DATA_BASE_URL}/meta.json?t=${Date.now()}`)
       ]);
       if (res.ok) {
         const data = await res.json();
@@ -143,13 +115,10 @@ export function App() {
         }
       }
       if (metaRes.ok) {
-        const meta = await metaRes.json();
-        if (meta?.label_si) {
-          setLastUpdatedTime(meta.label_si);
-        }
+        setMeta(await metaRes.json());
       }
     } catch (e) {
-      console.log('Using default mock data', e);
+      console.warn('Could not load published prices, using bundled data', e);
     }
   };
 
@@ -157,12 +126,33 @@ export function App() {
     fetchLivePrices();
   }, []);
 
-  // Live Hourly Refresh Logic
+  // Re-fetch the published JSON (the data itself is updated by the scheduled scraper)
   const handleRefreshData = async () => {
     setIsRefreshing(true);
     await fetchLivePrices();
     setTimeout(() => setIsRefreshing(false), 800);
   };
+
+  // Android back button: close the topmost open panel first, otherwise leave the app
+  const closeTopPanel = useRef<() => boolean>(() => false);
+  closeTopPanel.current = () => {
+    if (isShoppingListOpen) { setIsShoppingListOpen(false); return true; }
+    if (isAboutModalOpen) { setIsAboutModalOpen(false); return true; }
+    if (trendVeg) { setTrendVeg(null); return true; }
+    if (view === 'weather') { setView('prices'); return true; }
+    return false;
+  };
+
+  useEffect(() => {
+    if (!isNative) return;
+    const listener = CapacitorApp.addListener('backButton', () => {
+      if (!closeTopPanel.current()) CapacitorApp.exitApp();
+    });
+    return () => { listener.then(l => l.remove()); };
+  }, []);
+
+  const isStale = !!meta?.report_date && daysSince(meta.report_date) > STALE_AFTER_DAYS;
+  const availableMarketIds = meta?.markets ? Object.keys(meta.markets) : null;
 
   return (
     <div className={`min-h-screen bg-slate-100 dark:bg-slate-950 flex flex-col font-sinhala transition-colors duration-200 ${
@@ -171,27 +161,36 @@ export function App() {
       
       {/* Header Bar */}
       <Header
+        view={view}
+        setView={setView}
         language={language}
         setLanguage={setLanguage}
         selectedMarketId={selectedMarketId}
         setSelectedMarketId={setSelectedMarketId}
+        availableMarketIds={availableMarketIds}
         shoppingListCount={shoppingItems.length}
-        activeAlertsCount={activeAlerts.length}
         onOpenShoppingList={() => setIsShoppingListOpen(true)}
-        onOpenAlerts={() => setIsAlertsOpen(true)}
         onOpenAbout={() => setIsAboutModalOpen(true)}
-        onOpenReportModal={() => setIsReportModalOpen(true)}
         onRefreshData={handleRefreshData}
         isRefreshing={isRefreshing}
-        lastUpdatedTime={lastUpdatedTime}
+        lastUpdatedTime={meta?.label_si ?? t('loading_prices', language)}
         isAccessibilityMode={isAccessibilityMode}
         setIsAccessibilityMode={setIsAccessibilityMode}
-        officialOnlyFilter={officialOnlyFilter}
-        setOfficialOnlyFilter={setOfficialOnlyFilter}
       />
 
       {/* Main Container */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6">
+
+        {view === 'weather' ? (
+          <WeatherForecast language={language} isAccessibilityMode={isAccessibilityMode} />
+        ) : (<>
+
+        {isStale && meta?.report_date && (
+          <div className="mb-4 flex items-start gap-2 bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-800 rounded-2xl px-4 py-3 text-sm">
+            <AlertTriangle className="w-4 h-4 mt-0.5 shrink-0" />
+            <span>{t('stale_warning', language).replace('{date}', meta.label_si ?? meta.report_date)}</span>
+          </div>
+        )}
         
         {/* Top Movers Highlight Ticker Strip */}
         <TopMoversTicker
@@ -250,28 +249,15 @@ export function App() {
           selectedMarketId={selectedMarketId}
           language={language}
           onAddToShoppingList={handleAddToShoppingList}
-          onSetAlert={(veg) => {
-            setIsAlertsOpen(true);
-          }}
           onSelectTrend={(veg) => setTrendVeg(veg)}
           onSelectCompare={(veg) => {
             setCompareVeg(veg);
             setShowCompareSection(true);
           }}
           shoppingListIds={shoppingItems.map(i => i.vegetable_id)}
-          officialOnlyFilter={officialOnlyFilter}
         />
 
-        {/* Crowdsourced User Spot Reports Feed */}
-        {!officialOnlyFilter && (
-          <UserReportsFeed
-            reports={userReports}
-            onUpvoteReport={handleUpvoteReport}
-            onOpenReportModal={() => setIsReportModalOpen(true)}
-            language={language}
-          />
-        )}
-
+        </>)}
       </main>
 
       {/* Slide-over Shopping List Drawer */}
@@ -284,26 +270,6 @@ export function App() {
         onClearList={() => setShoppingItems([])}
         language={language}
         selectedMarketId={selectedMarketId}
-      />
-
-      {/* Price Alert Subscription Modal */}
-      <PriceAlertModal
-        isOpen={isAlertsOpen}
-        onClose={() => setIsAlertsOpen(false)}
-        vegetables={vegetables}
-        activeAlerts={activeAlerts}
-        onCreateAlert={handleCreateAlert}
-        onDeleteAlert={handleDeleteAlert}
-        language={language}
-      />
-
-      {/* Crowdsourced Spot Price Submission Modal */}
-      <ReportPriceModal
-        isOpen={isReportModalOpen}
-        onClose={() => setIsReportModalOpen(false)}
-        vegetables={vegetables}
-        onSubmitReport={handleAddUserReport}
-        language={language}
       />
 
       {/* Data Provenance & Methodology Modal */}

@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "අද එළවළු මිල",
+    "slug": "sl-vegi-price",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f1f5f9",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "lk.slvegiprice.app"
+    },
+    "android": {
+      "package": "lk.slvegiprice.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#052e16",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Your location is used to show the hourly rain forecast for your farm."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "backgroundColor": "#052e16"
+        }
+      ]
+    ]
+  }
+}

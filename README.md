@@ -6,7 +6,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas_Time--Series-47A248.svg)](https://www.mongodb.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue.svg)](https://www.typescriptlang.org/)
 
-**"අද එළවළු මිල" (Today's Vegetable Price)** is a modern, responsive, mobile-first web application designed for Sri Lankan households, small vendors, farmers, and restaurant buyers. It provides daily vegetable price tracking, multi-market side-by-side comparison, historical price trend visualizers, crowdsourced spot price reporting, WhatsApp share cards, and price alert subscriptions — fully localized in **Sinhala** (with toggleable English and Tamil support).
+**"අද එළවළු මිල" (Today's Vegetable Price)** is a modern, responsive, mobile-first web application designed for Sri Lankan households, small vendors, farmers, and restaurant buyers. It shows official daily wholesale vegetable prices from Sri Lankan economic centres, with multi-market comparison, price trend charts, a shopping list estimator and WhatsApp share text — localized in **Sinhala** (with toggleable English and Tamil support).
 
 ---
 
@@ -27,71 +27,53 @@
 - Live ticker highlighting top price drops (මිල අඩු වූ - green) and price spikes (මිල වැඩි වූ - amber).
 
 ### 🔄 4. Market Side-by-Side Comparison Matrix
-- Compare produce prices side-by-side across Sri Lanka's major economic centers:
-  - **Pettah (පිටකොටුව)**
-  - **Dambulla (දඹුල්ල)**
-  - **Kandy (මහනුවර)**
-  - **Nuwara Eliya (නුවරඑළිය)**
-  - **Meegoda (මීගොඩ)**
-  - **Keppetipola (කැප්පෙටිපොළ)**
-  - **Thambuttegama (තඹුත්තේගම)**
+- Compare produce prices side-by-side across the economic centres that published prices in the last 3 days:
+  - **Dambulla (දඹුල්ල)**, **Peliyagoda (පෑලියගොඩ)**, **Kandy (මහනුවර)**, **Nuwara Eliya (නුවරඑළිය)**, **Meegoda (මීගොඩ)**, **Thambuttegama (තඹුත්තේගම)**, **Bandarawela (බණ්ඩාරවෙල)**, **Veyangoda (වෑයන්ගොඩ)**, **Keppetipola (කැප්පෙටිපොළ)**, **Norochcholai (නොරොච්චෝලේ)**
+- "All markets" shows the **median** across the markets that reported each vegetable.
 - Automatic **Cheapest Market (අඩුම මිල ඇති මධ්‍යස්ථානය)** highlighter with price difference calculation.
 
 ### 📈 5. Price Trend Visualizer
-- Interactive 7-day and 30-day historical area charts powered by Recharts with high, low, and average price benchmarks.
+- Interactive 7-day historical area chart powered by Recharts with high, low, and average price benchmarks.
 
 ### 🛒 6. Shopping List & Cost Estimator
-- Add vegetables, adjust quantity in kg or units, choose target economic center, and calculate real-time estimated expenditure in **රු.**. Includes printing/export capabilities.
+- Add vegetables, adjust quantity in kg or units, choose target economic center, and calculate estimated expenditure in **රු.** (retail is estimated as wholesale × 1.25). Includes printing/export capabilities.
 
-### 🔔 7. Price Alerts Manager
-- Set price threshold alerts for produce (e.g., "කැරට් මිල රු. 200ට වඩා අඩු වූ විට දන්වන්න") via **WhatsApp**, **SMS**, or **Email**.
+### 🔜 7. Coming Soon
+- **Price alerts** and **crowdsourced spot price reports** are visible in the UI as "coming soon". They need a backend and are not live yet.
 
-### 👥 8. Crowdsourced Spot Price Layer & Reputation System
-- Shopper, vendor, and farmer spot price submissions.
-- Built-in **Outlier Moderation Logic** (>40% deviation from official average flagged for review).
-- Reporter reputation scores and verification streak counters (e.g., `🔥 12 තහවුරු කළ වාර්තා`).
-
-### 👁️ 9. Accessibility / Simple Mode Toggle
+### 👁️ 8. Accessibility / Simple Mode Toggle
 - One-click **Large Text Mode (ලොකු අකුරු මාදිලිය)** with high-contrast elements for older or less tech-savvy users.
 
-### 📲 10. WhatsApp Share Card Generator
+### 📲 9. WhatsApp Share Card Generator
 - Auto-generates clean, shareable text cards formatted for Sri Lankan WhatsApp groups and social sharing.
 
 ---
 
 ## 🏛️ Data Provenance & Methodology
 
-The application aggregates official price data from primary government sources:
-1. **HARTI** — Hector Kobbekaduwa Agrarian Research and Training Institute (Daily wholesale/retail prices)
-2. **Department of Agriculture (DOA SHEP InfoHub)** — Regional district prices
-3. **Department of Census & Statistics (DCS)** — Weekly retail price index
+Prices come from two official sources, fetched by `scripts/scraper.py`:
+1. **Dambulla Dedicated Economic Centre** ([dambulladec.com](https://dambulladec.com)): daily wholesale min/max prices and price history for Dambulla.
+2. **HARTI** (Hector Kobbekaduwa Agrarian Research and Training Institute), via [GoviSaviya](https://govisaviya.lk): daily wholesale prices for the other economic centres.
+
+A GitHub Actions workflow (`.github/workflows/daily-scraper.yml`) runs the scraper at **06:00 and 18:00 Sri Lanka time**. It commits `public/data/prices.json` and `public/data/meta.json`, which triggers a Netlify redeploy. Markets whose latest prices are more than 3 days old are left out. If no source returns data, the run fails and the published data stays as it was.
+
+Run it locally:
+
+```bash
+pip install requests pymongo python-dotenv
+python scripts/scraper.py --dry-run      # fetch real prices, skip MongoDB
+python scripts/scraper.py --source mock  # random test data, never for production
+```
 
 ---
 
-## 🗄️ MongoDB Architecture
+## 🗄️ MongoDB
 
-The database `sl_vegi_price` is structured as follows:
+When `MONGODB_URI` is set, each run also inserts the day's snapshots into the `price_snapshots` collection of the `sl_vegi_price` database:
 
 ```js
-// markets collection
-{ id: "pettah", name_si: "පිටකොටුව", region_si: "කොළඹ", isMajorHub: true, latitude: 6.936, longitude: 79.853 }
-
-// vegetables collection
-{ id: "carrot", name_si: "කැරට්", name_en: "Carrot", category: "upcountry", in_season_months: [1,2,3,4,8,9,10,11,12] }
-
-// price_snapshots (Time-Series Collection)
-{ reported_at: ISODate(), meta: { vegetable_id, market_id, source: "HARTI" }, price_min, price_max, price_avg, price_retail_avg }
-
-// spot_reports (Crowdsourced Reports)
-{ vegetable_id, market_id, reporter_name, reporter_type, price, status: "verified", reported_at, upvotes, isOutlier }
-
-// price_alerts (Alert Subscriptions)
-{ vegetable_id, target_price, condition: "below", notify_channel: "whatsapp", contact, active: true }
+{ reported_at: ISODate(), meta: { vegetable_id, market_id, source }, price_min, price_max, price_avg, price_retail_avg, prev_day_avg }
 ```
-
-### Database Indexes:
-- `spot_reports`: Compound index `{ vegetable_id: 1, market_id: 1, reported_at: -1 }`
-- `price_alerts`: Index `{ vegetable_id: 1, active: 1 }`
 
 ---
 
@@ -100,7 +82,7 @@ The database `sl_vegi_price` is structured as follows:
 - **Frontend**: React 18, Vite 5, TypeScript 5, Tailwind CSS 3.4
 - **Icons & UI**: Lucide React, Framer Motion
 - **Charts**: Recharts
-- **Database**: MongoDB (Atlas Time-Series) via `mongodb-mcp-server`
+- **Data pipeline**: Python scraper + GitHub Actions, optional MongoDB Atlas
 - **Typography**: Google Noto Sans Sinhala
 
 ---
@@ -114,8 +96,6 @@ The database `sl_vegi_price` is structured as follows:
 ### Installation
 
 ```bash
-
-
 # Navigate to project directory
 cd SLVegiPrice
 
@@ -141,6 +121,42 @@ npm run preview
 ```
 
 ---
+
+## 📱 Expo Go App (`mobile/`)
+
+A React Native (Expo) version of the app. It imports the web app's types, translations, price logic and data straight from `src/` and `public/`, and its screens follow the web components one-to-one using the same colours and Noto Sans Sinhala font.
+
+```bash
+cd mobile
+npm install
+npx expo start          # scan the QR code with Expo Go (Android) or the Camera app (iOS)
+npx expo start --tunnel # if the phone is not on the same Wi-Fi as your PC
+```
+
+Install **Expo Go** from the Play Store / App Store. It must match the project's Expo SDK version (see `mobile/package.json`).
+
+**Prices:** the app shows the copy of `public/data/*.json` bundled at build time, then fetches the live files from GitHub (`raw.githubusercontent.com`). The live fetch only works if the repository is public. To use another source, copy `mobile/.env.example` to `mobile/.env` and set `EXPO_PUBLIC_DATA_BASE_URL`, for example to the Netlify site or to `http://<your-pc-ip>:3000/data` while `npm run dev` is running.
+
+## 📱 Capacitor App (Android & iOS)
+
+The mobile app is the same React code wrapped with [Capacitor](https://capacitorjs.com/), so the screens, translations, styles and workflows match the website. The native projects are in `android/` and `ios/`.
+
+**Prerequisites:** Android Studio for Android. A Mac with Xcode for iOS. Gradle needs JDK 17–21, so if your default Java is newer, set `JAVA_HOME` to a JDK 21 install.
+
+```bash
+npm run build:mobile   # builds the web app in "mobile" mode and copies it into android/ and ios/
+npm run android        # opens the Android project in Android Studio; run it on an emulator or device
+npm run ios            # (on a Mac) opens the iOS project in Xcode
+```
+
+Run `npm run build:mobile` again after every change to `src/`.
+
+**Prices in the app:** `.env.mobile` points `VITE_DATA_BASE_URL` at `public/data/*.json` on GitHub (`raw.githubusercontent.com`). Each scraper run therefore reaches the app without a new release, but the repository has to stay public. The JSON bundled at build time is only used as a fallback. To add a link to the website in share texts, set `VITE_SITE_URL` in `.env.mobile`.
+
+**Differences from the website:**
+- The share button opens the phone's share sheet (WhatsApp etc.) instead of copying to the clipboard.
+- The shopping list is shared as text instead of printed.
+- The Android back button closes the open panel first.
 
 ## 📜 License
 
