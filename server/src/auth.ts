@@ -12,7 +12,7 @@ const required = (name: string) => {
 export const WEB_ORIGIN = process.env.WEB_ORIGIN ?? 'http://localhost:3000';
 
 const client = new MongoClient(required('MONGODB_URI'));
-const db = client.db(process.env.MONGODB_DB_NAME ?? 'sl_vegi_price');
+export const db = client.db(process.env.MONGODB_DB_NAME ?? 'sl_vegi_price');
 
 const googleClientId = process.env.GOOGLE_CLIENT_ID;
 const googleClientSecret = process.env.GOOGLE_CLIENT_SECRET;

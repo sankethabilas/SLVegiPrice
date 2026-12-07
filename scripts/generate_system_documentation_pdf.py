@@ -528,9 +528,7 @@ def create_system_documentation_pdf(output_filename="SLVegiPrice_System_Document
                 "# Execute dry-run to test network connectivity and parsing without modifying data<br/>"
                 "python scripts/scraper.py --source auto --dry-run<br/><br/>"
                 "# Generate randomized local mock data for testing edge UI cases and offline dev<br/>"
-                "python scripts/scraper.py --source mock<br/><br/>"
-                "# Seed initial historical snapshots and base metadata<br/>"
-                "python scripts/scraper.py --seed",
+                "python scripts/scraper.py --source mock",
                 code_style
             )
         ]
