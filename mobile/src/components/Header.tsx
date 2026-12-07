@@ -2,10 +2,12 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Bell, ChevronDown, CloudRain, Database, Eye, RefreshCw, ShoppingBag, Sparkles, Tag } from 'lucide-react-native';
+import { Bell, ChevronDown, CloudRain, Database, Eye, RefreshCw, ShoppingBag, Sparkles, Tag, User } from 'lucide-react-native';
 import { Language, MARKETS, t } from '../shared';
 import { alpha, colors, shadow } from '../theme';
 import { SelectSheet } from './SelectSheet';
+import { AuthSheet } from './AuthSheet';
+import { authClient } from '../auth';
 import { Txt } from './Txt';
 
 export type AppView = 'prices' | 'weather';
@@ -46,6 +48,9 @@ export const Header: React.FC<HeaderProps> = ({
 }) => {
   const insets = useSafeAreaInsets();
   const [isMarketPickerOpen, setIsMarketPickerOpen] = useState(false);
+  const [isAuthOpen, setIsAuthOpen] = useState(false);
+  const { data: session } = authClient.useSession();
+  const user = session?.user;
   const selectedMarket = MARKETS.find(m => m.id === selectedMarketId);
   const markets = availableMarketIds ? MARKETS.filter(m => availableMarketIds.includes(m.id)) : MARKETS;
 
@@ -145,6 +150,19 @@ export const Header: React.FC<HeaderProps> = ({
           <Bell size={15} color={alpha(colors.emerald[200], 0.5)} />
         </View>
 
+        {/* Account: opens sign in, or the signed-in account */}
+        <Pressable
+          onPress={() => setIsAuthOpen(true)}
+          style={[styles.iconButton, user && styles.accountOn]}
+          accessibilityLabel={user ? t('auth_account', language) : t('auth_sign_in', language)}
+        >
+          {user ? (
+            <Txt size={13} weight="black" color={colors.amber[300]} sans style={styles.initial}>{user.name.charAt(0).toUpperCase()}</Txt>
+          ) : (
+            <User size={16} color={colors.amber[400]} />
+          )}
+        </Pressable>
+
         {/* Shopping List Button */}
         <Pressable onPress={onOpenShoppingList} style={styles.iconButton} accessibilityLabel={t('shopping_title', language)}>
           <ShoppingBag size={16} color={colors.amber[400]} />
@@ -177,6 +195,8 @@ export const Header: React.FC<HeaderProps> = ({
           );
         })}
       </View>
+
+      <AuthSheet visible={isAuthOpen} onClose={() => setIsAuthOpen(false)} language={language} />
 
       <SelectSheet
         visible={isMarketPickerOpen}
@@ -249,6 +269,8 @@ const styles = StyleSheet.create({
   },
   viewTab: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingVertical: 8, borderRadius: 12 },
   viewTabOn: { backgroundColor: colors.amber[400], ...shadow.md },
+  accountOn: { borderColor: alpha(colors.amber[400], 0.7) },
+  initial: { width: 16, height: 16, lineHeight: 16, textAlign: 'center' },
   countBadge: {
     position: 'absolute', top: -4, right: -4, minWidth: 16, height: 16, borderRadius: 8,
     backgroundColor: colors.amber[400], alignItems: 'center', justifyContent: 'center',

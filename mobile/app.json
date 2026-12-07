@@ -2,6 +2,7 @@
   "expo": {
     "name": "අද එළවළු මිල",
     "slug": "sl-vegi-price",
+    "scheme": "slvegiprice",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -39,7 +40,9 @@
           "imageWidth": 160,
           "backgroundColor": "#052e16"
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
     ]
   }
 }

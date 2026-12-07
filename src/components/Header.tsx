@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import { Language, Market } from '../types';
 import { MARKETS } from '../data/mockData';
-import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, Database, CloudRain, Tag } from 'lucide-react';
+import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, Database, CloudRain, Tag, User, LogOut } from 'lucide-react';
 import { t } from '../utils/translations';
+import { authClient } from '../utils/auth';
+import { AuthModal } from './AuthModal';
 
 export type AppView = 'prices' | 'weather';
 
@@ -43,6 +45,10 @@ export const Header: React.FC<HeaderProps> = ({
   setIsAccessibilityMode
 }) => {
   const [isMarketDropdownOpen, setIsMarketDropdownOpen] = useState(false);
+  const [isAuthOpen, setIsAuthOpen] = useState(false);
+  const [isAccountMenuOpen, setIsAccountMenuOpen] = useState(false);
+  const { data: session } = authClient.useSession();
+  const user = session?.user;
   const selectedMarket = MARKETS.find(m => m.id === selectedMarketId);
   const markets = availableMarketIds ? MARKETS.filter(m => availableMarketIds.includes(m.id)) : MARKETS;
 
@@ -205,6 +211,43 @@ export const Header: React.FC<HeaderProps> = ({
             <Bell className="w-4 h-4" />
           </button>
 
+          {/* Account: sign in, or the signed-in user's menu */}
+          {user ? (
+            <div className="relative">
+              <button
+                onClick={() => setIsAccountMenuOpen(!isAccountMenuOpen)}
+                aria-expanded={isAccountMenuOpen}
+                aria-label={t('auth_account', language)}
+                title={user.name}
+                className="w-9 h-9 rounded-xl border border-amber-400/70 bg-emerald-900/90 overflow-hidden flex items-center justify-center text-amber-300 font-black text-sm"
+              >
+                {user.image ? <img src={user.image} alt="" className="w-full h-full object-cover" referrerPolicy="no-referrer" /> : user.name.charAt(0).toUpperCase()}
+              </button>
+              {isAccountMenuOpen && (
+                <div className="absolute right-0 mt-2 w-64 bg-emerald-950 border border-emerald-800 rounded-2xl shadow-2xl p-3 z-50">
+                  <p className="font-bold text-white truncate">{user.name}</p>
+                  <p className="text-xs text-emerald-300 truncate mb-3">{user.email}</p>
+                  <button
+                    onClick={() => { setIsAccountMenuOpen(false); authClient.signOut(); }}
+                    className="w-full flex items-center justify-center gap-2 py-2 bg-emerald-900 hover:bg-emerald-800 text-emerald-100 text-sm font-bold rounded-xl border border-emerald-700"
+                  >
+                    <LogOut className="w-4 h-4" />
+                    {t('auth_sign_out', language)}
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : (
+            <button
+              onClick={() => setIsAuthOpen(true)}
+              className="flex items-center gap-1.5 px-3 py-2 bg-emerald-900/90 hover:bg-emerald-800 text-emerald-100 text-xs font-bold rounded-xl border border-emerald-700/80 transition-colors"
+              aria-label={t('auth_sign_in', language)}
+            >
+              <User className="w-4 h-4 text-amber-400" />
+              <span className="hidden sm:inline">{t('auth_sign_in', language)}</span>
+            </button>
+          )}
+
           {/* Shopping List Button */}
           <button
             onClick={onOpenShoppingList}
@@ -246,6 +289,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
       </div>
 
+      <AuthModal isOpen={isAuthOpen} onClose={() => setIsAuthOpen(false)} language={language} />
     </header>
   );
 };
