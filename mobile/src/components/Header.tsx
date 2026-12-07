@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Pressable, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Bell, ChevronDown, CloudRain, Database, Eye, RefreshCw, ShoppingBag, Sparkles, Tag, User } from 'lucide-react-native';
+import { Bell, ChevronDown, CloudRain, Database, Eye, RefreshCw, ShoppingBag, Sparkles, Sprout, Tag, User } from 'lucide-react-native';
 import { Language, MARKETS, t } from '../shared';
 import { alpha, colors, shadow } from '../theme';
 import { SelectSheet } from './SelectSheet';
@@ -10,7 +10,7 @@ import { AuthSheet } from './AuthSheet';
 import { authClient } from '../auth';
 import { Txt } from './Txt';
 
-export type AppView = 'prices' | 'weather';
+export type AppView = 'prices' | 'weather' | 'guides';
 
 interface HeaderProps {
   view: AppView;
@@ -174,11 +174,12 @@ export const Header: React.FC<HeaderProps> = ({
         </Pressable>
       </View>
 
-      {/* Prices | Weather switch */}
+      {/* Prices | Weather | Crop guides switch */}
       <View style={styles.viewSwitch} accessibilityRole="tablist">
         {([
           { id: 'prices', Icon: Tag, label: t('nav_prices', language) },
-          { id: 'weather', Icon: CloudRain, label: t('nav_weather', language) }
+          { id: 'weather', Icon: CloudRain, label: t('nav_weather', language) },
+          { id: 'guides', Icon: Sprout, label: t('nav_guides', language) }
         ] as const).map(({ id, Icon, label }) => {
           const on = view === id;
           return (
@@ -190,7 +191,7 @@ export const Header: React.FC<HeaderProps> = ({
               style={[styles.viewTab, on && styles.viewTabOn]}
             >
               <Icon size={16} color={on ? colors.emerald[950] : colors.emerald[200]} />
-              <Txt size={14} weight="black" color={on ? colors.emerald[950] : colors.emerald[200]}>{label}</Txt>
+              <Txt size={14} weight="black" color={on ? colors.emerald[950] : colors.emerald[200]} numberOfLines={1} adjustsFontSizeToFit>{label}</Txt>
             </Pressable>
           );
         })}
@@ -267,7 +268,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row', gap: 4, marginHorizontal: 16, marginBottom: 12, padding: 4,
     backgroundColor: alpha(colors.emerald[900], 0.8), borderRadius: 16, borderWidth: 1, borderColor: alpha(colors.emerald[700], 0.8),
   },
-  viewTab: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, paddingVertical: 8, borderRadius: 12 },
+  viewTab: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 8, borderRadius: 12 },
   viewTabOn: { backgroundColor: colors.amber[400], ...shadow.md },
   accountOn: { borderColor: alpha(colors.amber[400], 0.7) },
   initial: { width: 16, height: 16, lineHeight: 16, textAlign: 'center' },

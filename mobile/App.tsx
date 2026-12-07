@@ -19,6 +19,7 @@ import { alpha, colors, shadow } from './src/theme';
 import { TextScaleContext, Txt } from './src/components/Txt';
 import { AppView, Header } from './src/components/Header';
 import { WeatherForecast } from './src/components/WeatherForecast';
+import { CropGuide } from './src/components/CropGuide';
 import { TopMoversTicker } from './src/components/TopMoversTicker';
 import { CategoryFilter } from './src/components/CategoryFilter';
 import { PriceTable } from './src/components/PriceTable';
@@ -134,9 +135,9 @@ export default function App() {
     fetchLivePrices();
   }, []);
 
-  // Android back button: weather view returns to prices instead of closing the app
+  // Android back button: weather and guides views return to prices instead of closing the app
   useEffect(() => {
-    if (view !== 'weather') return;
+    if (view === 'prices') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
       setView('prices');
       return true;
@@ -191,6 +192,8 @@ export default function App() {
             <View style={styles.main}>
               {view === 'weather' ? (
                 <WeatherForecast language={language} />
+              ) : view === 'guides' ? (
+                <CropGuide vegetables={vegetables} language={language} />
               ) : (
                 <>
                   {isStale && meta?.report_date && (

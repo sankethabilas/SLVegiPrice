@@ -4,6 +4,7 @@ import { Language, Category, Vegetable, ShoppingItem } from './types';
 import { MOCK_VEGETABLES } from './data/mockData';
 import { Header, AppView } from './components/Header';
 import { WeatherForecast } from './components/WeatherForecast';
+import { CropGuide } from './components/CropGuide';
 import { TopMoversTicker } from './components/TopMoversTicker';
 import { CategoryFilter } from './components/CategoryFilter';
 import { PriceTable } from './components/PriceTable';
@@ -139,7 +140,7 @@ export function App() {
     if (isShoppingListOpen) { setIsShoppingListOpen(false); return true; }
     if (isAboutModalOpen) { setIsAboutModalOpen(false); return true; }
     if (trendVeg) { setTrendVeg(null); return true; }
-    if (view === 'weather') { setView('prices'); return true; }
+    if (view !== 'prices') { setView('prices'); return true; }
     return false;
   };
 
@@ -183,6 +184,8 @@ export function App() {
 
         {view === 'weather' ? (
           <WeatherForecast language={language} isAccessibilityMode={isAccessibilityMode} />
+        ) : view === 'guides' ? (
+          <CropGuide vegetables={vegetables} language={language} isAccessibilityMode={isAccessibilityMode} />
         ) : (<>
 
         {isStale && meta?.report_date && (

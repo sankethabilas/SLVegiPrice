@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { Language, Market } from '../types';
 import { MARKETS } from '../data/mockData';
-import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, Database, CloudRain, Tag, User, LogOut } from 'lucide-react';
+import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, Database, CloudRain, Sprout, Tag, User, LogOut } from 'lucide-react';
 import { t } from '../utils/translations';
 import { authClient } from '../utils/auth';
 import { AuthModal } from './AuthModal';
 
-export type AppView = 'prices' | 'weather';
+export type AppView = 'prices' | 'weather' | 'guides';
 
 interface HeaderProps {
   view: AppView;
@@ -123,7 +123,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Market Switcher Dropdown (prices only) */}
-        <div className={`relative ${view === 'weather' ? 'invisible' : ''}`}>
+        <div className={`relative ${view !== 'prices' ? 'invisible' : ''}`}>
           <button
             onClick={() => setIsMarketDropdownOpen(!isMarketDropdownOpen)}
             className="bg-emerald-900/90 hover:bg-emerald-800 text-white text-xs font-bold px-3 py-2 rounded-xl border border-emerald-700/80 flex items-center gap-2 shadow-inner transition-colors"
@@ -266,19 +266,20 @@ export const Header: React.FC<HeaderProps> = ({
 
       </div>
 
-      {/* Prices | Weather switch */}
+      {/* Prices | Weather | Crop guides switch */}
       <div className="max-w-7xl mx-auto px-4 pb-3">
-        <div className="grid grid-cols-2 sm:inline-grid gap-1 bg-emerald-900/80 p-1 rounded-2xl border border-emerald-700/80" role="tablist">
+        <div className="grid grid-cols-3 sm:inline-grid gap-1 bg-emerald-900/80 p-1 rounded-2xl border border-emerald-700/80" role="tablist">
           {([
             { id: 'prices', icon: Tag, label: t('nav_prices', language) },
-            { id: 'weather', icon: CloudRain, label: t('nav_weather', language) }
+            { id: 'weather', icon: CloudRain, label: t('nav_weather', language) },
+            { id: 'guides', icon: Sprout, label: t('nav_guides', language) }
           ] as const).map(({ id, icon: Icon, label }) => (
             <button
               key={id}
               role="tab"
               aria-selected={view === id}
               onClick={() => setView(id)}
-              className={`flex items-center justify-center gap-2 px-5 py-2 rounded-xl text-sm font-black transition-all ${
+              className={`flex items-center justify-center gap-2 px-3 sm:px-5 py-2 rounded-xl text-sm font-black transition-all ${
                 view === id ? 'bg-amber-400 text-emerald-950 shadow-md' : 'text-emerald-200 hover:text-white'
               }`}
             >

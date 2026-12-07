@@ -1,0 +1,661 @@
+[
+  {
+    "id": "carrot",
+    "source_url": "https://doa.gov.lk/hordi-crop-carrot/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-carrot/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-carrot/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Grows best in cool up-country areas, but can be grown in all agro-ecological zones.",
+        "si": "- සිසිල් උඩරට ප්‍රදේශවල හොඳින්ම වැඩේ. නමුත් සියලුම කෘෂි-පාරිසරික කලාපවල වගා කළ හැක."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained soil rich in organic matter.\n- Plough about 30 cm deep, make a fine tilth and form raised beds 1 m wide.",
+        "si": "- ජලය හොඳින් බැස යන, කාබනික ද්‍රව්‍ය බහුල පසක් සුදුසුය.\n- සෙ.මී. 30ක් පමණ ගැඹුරට සී සා, පස සියුම්ව සකසා මීටර් 1ක් පළල උස් පාත්ති සාදන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Give light, frequent irrigation.\n- The root-enlargement stage is the most critical: do not let the soil dry out then.",
+        "si": "- සැහැල්ලුවෙන් නිතර ජලය සපයන්න.\n- අල මහත් වන අවධිය වඩාත් තීරණාත්මකයි; එම කාලයේ පස වියළී යාමට ඉඩ නොදෙන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- No nursery needed: sow seed directly, about 4 kg per hectare.\n- Sow in shallow furrows with rows 25 cm apart.\n- Thin seedlings to 5 cm apart within the row.\n- Remove weeds by hand.",
+        "si": "- තවාන් අවශ්‍ය නැත. හෙක්ටයාරයකට බීජ කි.ග්‍රෑ. 4ක් පමණ කෙළින්ම වපුරන්න.\n- සෙ.මී. 25 පරතරයෙන් යුත් පේළිවල කුඩා කාණු තුළ බීජ වපුරන්න.\n- පේළිය තුළ පැළ සෙ.මී. 5 පරතරයට තුනී කරන්න.\n- වල් පැළෑටි අතින් ඉවත් කරන්න."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Organic manure: 10 t/ha.\nUrea / TSP / MOP (kg/ha):\n- Basal: – / 270 / –\n- 3 weeks: 55 / – / 43\n- 6 weeks: 82.5 / – / 63.5\n- 8 weeks: 82.5 / – / 63.5\n- 9 weeks: 110 / – / 85",
+        "si": "- කාබනික පොහොර: හෙක්ටයාරයකට ටොන් 10.\nයූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර: – / 270 / –\n- සති 3: 55 / – / 43\n- සති 6: 82.5 / – / 63.5\n- සති 8: 82.5 / – / 63.5\n- සති 9: 110 / – / 85"
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use healthy, disease-free seed.\n- Keep the field and its surroundings clean; remove old crops and other host plants.\n- Inspect the field regularly so problems are caught early.",
+        "si": "- නිරෝගී, රෝග රහිත බීජ භාවිත කරන්න.\n- කෙත සහ අවට පිරිසිදුව තබා ගන්න; පැරණි බෝග සහ වෙනත් ධාරක ශාක ඉවත් කරන්න.\n- ගැටලු කලින් හඳුනා ගැනීමට කෙත නිතර පරීක්ෂා කරන්න."
+      },
+      {
+        "key": "pests",
+        "en": "Leaf miner: winding mines and spots on leaves; leaves dry up. Worst in dry weather.\n- Use greased yellow sticky traps and catch adult flies with a hand net in the morning.\n- Put a net fence about 5 ft high around the field before planting.\n- Remove and destroy mined leaves; do not plant damaged seedlings.\n- Protect natural parasitic wasps (Diglyphus, Hemiptarsenus, Opius).\nBlack cutworm: feeds at night, cuts plants at the base and makes holes in roots.\n- Collect larvae by hand, keep the field weed-free and plough deep so birds eat larvae and pupae.\nRoot-knot nematode: yellow, stunted patches; galls and forked roots.\n- Do not bring in soil, plants or water from infested fields; clean your tools.\n- Plough 2–3 times and leave the soil in the sun; add poultry manure 2 weeks before sowing; rotate crops.\nSlugs and snails: eat young seedlings, worst in heavy rain.\n- Remove hiding places and debris, use traps and collect them by hand at night.",
+        "si": "පත්‍ර කනින්නා: පත්‍රවල ඇඹරුණු උමං සහ ලප; පත්‍ර වියළී යයි. වියළි කාලගුණයේදී වැඩිය.\n- ග්‍රීස් ආලේප කළ කහ ඇලෙන උගුල් යොදන්න; උදෑසන අත් දැලකින් වැඩුණු මැස්සන් අල්ලන්න.\n- සිටුවීමට පෙර කෙත වටා අඩි 5ක් පමණ උස දැල් වැටක් යොදන්න.\n- හානි වූ පත්‍ර ඉවත් කර විනාශ කරන්න; හානි වූ පැළ සිටුවන්න එපා.\n- ස්වාභාවික පරපෝෂිත කුඩා දෙබරුන් (Diglyphus, Hemiptarsenus, Opius) ආරක්ෂා කරන්න.\nකියත් පණුවා: රාත්‍රියේ ආහාරයට ගෙන පැළ පාමුලින් කපා දමයි; අලවල සිදුරු කරයි.\n- දළඹුවන් අතින් එකතු කරන්න, කෙත වල් රහිතව තබන්න, කුරුල්ලන්ට දළඹුවන් හා පිළවුන් අහුලා ගැනීමට ගැඹුරට සී සාන්න.\nමූල ගැටිති වටපණුවන්: කහ වූ, වර්ධනය බාල වූ පැළ කොටස්; මුල්වල ගැටිති සහ බෙදුණු අල.\n- ආසාදිත කෙත්වලින් පස, පැළ හෝ ජලය ගෙන එන්න එපා; උපකරණ පිරිසිදු කරන්න.\n- 2–3 වරක් සී සා පස අව්වට නිරාවරණය කරන්න; වැපිරීමට සති 2කට පෙර කුකුළු පොහොර යොදන්න; බෝග මාරුව අනුගමනය කරන්න.\nගොළුබෙල්ලන් හා හංගොල්ලන්: ළා පැළ කා දමයි; අධික වැසි කාලයේ වැඩිය.\n- සැඟවෙන ස්ථාන සහ කුණු ඉවත් කරන්න, උගුල් යොදන්න, රාත්‍රියේ අතින් එකතු කරන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Blight: use healthy seed and keep the field clean.\nSoft rot: keep the field clean and improve drainage.",
+        "si": "අංගමාරය: නිරෝගී බීජ භාවිත කර කෙත පිරිසිදුව තබන්න.\nමෘදු කුණු වීම: කෙත පිරිසිදුව තබා ජලාපවහනය වැඩි දියුණු කරන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Loosen the soil and pull the roots when they reach about 5 cm.\n- Expected yield: 30–40 t/ha.",
+        "si": "- අල සෙ.මී. 5ක් පමණ විශාල වූ විට පස ලිහිල් කර ගලවා ගන්න.\n- අපේක්ෂිත අස්වැන්න: හෙක්ටයාරයකට ටොන් 30–40."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended varieties: New Kuroda, Lanka Carrot.",
+        "si": "- නිර්දේශිත ප්‍රභේද: නිව් කුරෝඩා, ලංකා කැරට්."
+      }
+    ]
+  },
+  {
+    "id": "beans",
+    "source_url": "https://doa.gov.lk/hordi-crop-bean/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-bean/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-bean/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Best in the Up-country Wet and Intermediate Zones (Badulla, Nuwara Eliya, Matale, Kandy).\n- Avoid temperatures above 32 °C and continuous heavy rain; flowering needs temperatures below 30 °C.\n- Planting season (Badulla): Maha November–December, Yala March–April.\n- Bush beans are usually grown between the two main seasons.",
+        "si": "- උඩරට තෙත් සහ අතරමැදි කලාපවලට වඩාත් සුදුසුය (බදුල්ල, නුවරඑළිය, මාතලේ, මහනුවර).\n- සෙ. 32ට වැඩි උෂ්ණත්වය සහ නොකඩවා ඇදහැලෙන අධික වැසි නුසුදුසුය; මල් පිපෙන කාලයේ උෂ්ණත්වය සෙ. 30ට අඩු විය යුතුය.\n- වගා කන්නය (බදුල්ල): මහ - නොවැම්බර්–දෙසැම්බර්, යල - මාර්තු–අප්‍රේල්.\n- පඳුරු බෝංචි සාමාන්‍යයෙන් ප්‍රධාන කන්න දෙක අතර කාලයේ වගා කෙරේ."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained loam or sandy loam (Red Yellow Podzolic soils), pH 5.5–6.5.\n- Avoid heavy clay: it causes root rot and flower drop.",
+        "si": "- ජලය හොඳින් බැස යන ලෝම හෝ වැලි ලෝම පස (රතු කහ පොඩ්සොලික් පස), pH 5.5–6.5.\n- බැර මැටි පස නුසුදුසුය; එය මුල් කුණුවීම සහ මල් හැලීම ඇති කරයි."
+      },
+      {
+        "key": "water",
+        "en": "- Keep the soil moist during flowering and pod setting; irrigate when rain is not enough.",
+        "si": "- මල් පිපීම සහ කරල් හටගැනීමේ කාලයේ පස තෙතමනයෙන් තබන්න; වැසි ප්‍රමාණවත් නොවේ නම් ජලය සපයන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- No nursery needed: sow directly. Seed: 50 kg/ha for pole beans, 75 kg/ha for bush beans.\n- Soak seed for 24 hours and sow 3–4 seeds per hole, on beds that hold 3 rows.\n- Two weeks after germination, keep the 2 healthiest seedlings per hole.\n- Spacing: pole beans 50 × 40 cm, bush beans 50 × 15 cm.\n- Stake pole beans at 2–3 weeks with 6–7 ft sticks.",
+        "si": "- තවාන් අවශ්‍ය නැත; කෙළින්ම වපුරන්න. බීජ: වැල් බෝංචි හෙක්ටයාරයකට කි.ග්‍රෑ. 50, පඳුරු බෝංචි කි.ග්‍රෑ. 75.\n- බීජ පැය 24ක් පොඟවා, පේළි 3ක් සහිත පාත්තිවල වළකට බීජ 3–4 බැගින් වපුරන්න.\n- පැළ වී සති 2කට පසු වළකට නිරෝගී පැළ 2ක් පමණක් තබන්න.\n- පරතරය: වැල් බෝංචි සෙ.මී. 50 × 40, පඳුරු බෝංචි සෙ.මී. 50 × 15.\n- වැල් බෝංචි සඳහා සති 2–3දී අඩි 6–7 උස කූරු සිටුවන්න."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Well-decomposed manure 10 t/ha, 5–6 days before sowing. Apply basal fertilizer 1–2 days before sowing.\nUrea / TSP / MOP (kg/ha):\n- Pole beans, basal: 110 / 270 / 75\n- Pole beans, 3 weeks: 110 / – / 75\n- Bush beans, basal: 85 / 165 / 65\n- Bush beans, 3 weeks: 85 / – / 65",
+        "si": "- හොඳින් දිරාපත් වූ කාබනික පොහොර හෙක්ටයාරයකට ටොන් 10ක් වැපිරීමට දින 5–6කට පෙර යොදන්න. මූලික පොහොර වැපිරීමට දින 1–2කට පෙර යොදන්න.\nයූරියා / TSP / MOP (kg/ha):\n- වැල් බෝංචි, මූලික: 110 / 270 / 75\n- වැල් බෝංචි, සති 3: 110 / – / 75\n- පඳුරු බෝංචි, මූලික: 85 / 165 / 65\n- පඳුරු බෝංචි, සති 3: 85 / – / 65"
+      },
+      {
+        "key": "soil_testing",
+        "en": "- DOA advises setting the TSP and MOP rates according to a soil test.",
+        "si": "- TSP සහ MOP ප්‍රමාණ පාංශු පරීක්ෂාවක් අනුව තීරණය කිරීමට කෘෂිකර්ම දෙපාර්තමේන්තුව උපදෙස් දෙයි."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Keep the field weed-free.\n- Whitefly, aphids and thrips spread virus diseases; watch for them from the seedling stage.\n- Pull out and destroy virus-infected plants early so they do not spread disease.",
+        "si": "- කෙත වල් පැළෑටිවලින් තොරව තබන්න.\n- සුදු මැස්සා, කුඩිත්තා සහ පැළ මැක්කා වෛරස් රෝග පතුරුවයි; පැළ අවධියේ සිටම ඔවුන් ගැන විමසිලිමත් වන්න.\n- රෝගය පැතිරීම වැළැක්වීමට වෛරස් ආසාදිත පැළ කලින්ම ගලවා විනාශ කරන්න."
+      },
+      {
+        "key": "pests",
+        "en": "Main pests: bean fly, mites, thrips, whitefly, aphids and pod borer.\n- Inspect the crop regularly, especially young plants, flowers and pods.\n- Keep the field and its surroundings weed-free.",
+        "si": "ප්‍රධාන පළිබෝධකයන්: බෝංචි මැස්සා, මයිටාවා, පැළ මැක්කා, සුදු මැස්සා, කුඩිත්තා සහ කරල් විදින්නා.\n- විශේෂයෙන් ළා පැළ, මල් සහ කරල් නිතර පරීක්ෂා කරන්න.\n- කෙත සහ අවට වල් රහිතව තබන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Fungal diseases (worse in Maha): anthracnose, rust, angular leaf spot and root rot.\n- Avoid heavy clay and waterlogged land to reduce root rot.\nVirus diseases (leaves become mosaic, yellow or golden): BCMV and BYMV spread by aphids, BGMV by whitefly, HYMV by thrips.\n- Pull out and destroy infected plants early.",
+        "si": "දිලීර රෝග (මහ කන්නයේ වැඩිය): ඇන්ත්‍රැක්නෝස්, මලකඩ රෝගය, කෝණාකාර පත්‍ර ලප සහ මුල් කුණුවීම.\n- මුල් කුණුවීම අඩු කිරීමට බැර මැටි සහ ජලය රැඳෙන ඉඩම් මඟ හරින්න.\nවෛරස් රෝග (පත්‍ර විචිත්‍ර, කහ හෝ රන්වන් පැහැ වේ): බෝංචි විචිත්‍ර වෛරසය සහ කහවන් විචිත්‍ර වෛරසය කුඩිත්තා මගින්, රන්වන් විචිත්‍ර වෛරසය සුදු මැස්සා මගින්, කොල්ලු කහවන් විචිත්‍ර වෛරසය පැළ මැක්කා මගින් පැතිරේ.\n- ආසාදිත පැළ කලින්ම ගලවා විනාශ කරන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Pick tender pods: pole beans from about 60 days, bush beans from about 45 days.\n- Pick every 7 days (Gannoruwa BIL every 4 days).\n- Keep harvested pods in the shade and pack them in ventilated boxes or bags.\n- Yield (t/ha): bush 5–10, most pole varieties 12–16, Gannoruwa Green 18–20, Gannoruwa BIL 20, Kekulu Bonchi 25.",
+        "si": "- ළපටි කරල් නෙලන්න: වැල් බෝංචි දින 60ක් පමණ සිට, පඳුරු බෝංචි දින 45ක් පමණ සිට.\n- දින 7කට වරක් නෙලන්න (ගන්නෝරුව බිල් දින 4කට වරක්).\n- නෙලූ කරල් සෙවණේ තබා වාතාශ්‍රය ඇති පෙට්ටි හෝ මලුවල අසුරන්න.\n- අස්වැන්න (ටොන්/හෙක්ට.): පඳුරු 5–10, බොහෝ වැල් ප්‍රභේද 12–16, ගන්නෝරුව කොළ 18–20, ගන්නෝරුව බිල් 20, කැකුළු බෝංචි 25."
+      },
+      {
+        "key": "other",
+        "en": "- Pole varieties: Balangoda Nil, Bandarawela Green, Gannoruwa BIL, Kekulu Bonchi, Gannoruwa Green, Kappetipola Nil, HORDI Green, Kentucky Wonder Green, Lanka Butter, HORDI Pokuru.\n- Bush varieties: Cherokee Wax, Sanjaya, Wade, Top Crop.\n- Trellises raise the yield of Kappetipola Nil.",
+        "si": "- වැල් ප්‍රභේද: බලංගොඩ නිල්, බණ්ඩාරවෙල කොළ, ගන්නෝරුව බිල්, කැකුළු බෝංචි, ගන්නෝරුව කොළ, කැප්පෙටිපොළ නිල්, HORDI කොළ, කෙන්ටකි වොන්ඩර් ග්‍රීන්, ලංකා බටර්, හෝර්ඩි පොකුරු.\n- පඳුරු ප්‍රභේද: චෙරෝකි වැක්ස්, සංජය, වේඩ්, ටොප් ක්‍රොප්.\n- කැප්පෙටිපොළ නිල් සඳහා දැල් ආධාරක යෙදීමෙන් අස්වැන්න වැඩි වේ."
+      }
+    ]
+  },
+  {
+    "id": "leeks",
+    "source_url": "https://doa.gov.lk/hordi-crop-leeks/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-leeks/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-leeks/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Cool up-country areas such as Nuwara Eliya and Badulla. Hot conditions give thinner stems.",
+        "si": "- නුවරඑළිය, බදුල්ල වැනි සිසිල් උඩරට ප්‍රදේශ. උණුසුම් තත්ත්වවලදී කඳ සිහින් වේ."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained soil rich in organic matter, pH 5–6.\n- Plough about 40 cm deep, mix in decomposed organic matter and make raised beds 1.2 × 3 m.",
+        "si": "- ජලය හොඳින් බැස යන, කාබනික ද්‍රව්‍ය බහුල පස, pH 5–6.\n- සෙ.මී. 40ක් පමණ ගැඹුරට සී සා, දිරාපත් කාබනික ද්‍රව්‍ය මිශ්‍ර කර මීටර් 1.2 × 3 උස් පාත්ති සාදන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Water daily for the first 4 days after transplanting.\n- Water lightly in the morning to avoid leaf scorch.",
+        "si": "- පැළ සිටවූ පසු පළමු දින 4 දිනපතා ජලය දමන්න.\n- පත්‍ර පිළිස්සීම වැළැක්වීමට උදෑසන සැහැල්ලුවෙන් ජලය දමන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Seed: about 3.75 kg/ha, on 200–225 nursery beds (3 × 1 m) per hectare.\n- Sow in rows 15 cm apart and cover lightly with soil.\n- Transplant at 2½–3 months, when seedlings are about as thick as a pencil.\n- Spacing: 15 × 10 cm.",
+        "si": "- බීජ: හෙක්ටයාරයකට කි.ග්‍රෑ. 3.75ක් පමණ; හෙක්ටයාරයකට තවාන් පාත්ති (මීටර් 3 × 1) 200–225ක්.\n- සෙ.මී. 15 පරතරයෙන් පේළිවල වපුරා පසින් සැහැල්ලුවෙන් වසන්න.\n- මාස 2½–3 වයසැති, පැන්සලක් තරම් මහත පැළ සිටුවන්න.\n- පරතරය: සෙ.මී. 15 × 10."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Organic manure: 10 t/ha.\nUrea / TSP / MOP (kg/ha):\n- Basal: 85 / 270 / 50\n- 1st and 3rd month: 85 / – / –\n- 2nd and 4th month: 85 / – / 50\n- Weed by hand before each fertilizer application.",
+        "si": "- කාබනික පොහොර: හෙක්ටයාරයකට ටොන් 10.\nයූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර: 85 / 270 / 50\n- 1 වන සහ 3 වන මාසය: 85 / – / –\n- 2 වන සහ 4 වන මාසය: 85 / – / 50\n- සෑම පොහොර යෙදීමකටම පෙර වල් අතින් ඉවත් කරන්න."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use only well-decomposed manure or compost: most root maggot attacks come with fresh manure.\n- Rotate crops and keep the field clean.",
+        "si": "- හොඳින් දිරාපත් වූ පොහොර හෝ කොම්පෝස්ට් පමණක් භාවිත කරන්න; මුල් පණුවන්ගෙන් වැඩි හානියක් නොදිරූ පොහොර සමඟ පැමිණේ.\n- බෝග මාරුව අනුගමනය කර කෙත පිරිසිදුව තබන්න."
+      },
+      {
+        "key": "pests",
+        "en": "Root maggot: plants wilt and shrivel; maggots are seen on the roots.\n- Use only well-decomposed manure; rotate crops.\n- Put yellow sticky traps just above the crop or near the ground.\n- Pull out and burn infested plants; plough to expose the pupae.\nBlack cutworm: cuts plants at the base at night; worse in dry weather.\n- Collect larvae by hand, keep the field clean and weed-free, plough deep so birds eat larvae.",
+        "si": "මුල් කන ඉඹුල් පණුවන්: පැළ මැලවී හැකිළෙයි; මුල්වල පණුවන් දැකිය හැක.\n- හොඳින් දිරාපත් වූ පොහොර පමණක් යොදන්න; බෝග මාරුව අනුගමනය කරන්න.\n- බෝගයට මඳක් ඉහළින් හෝ බිමට ආසන්නව කහ ඇලෙන උගුල් යොදන්න.\n- ආසාදිත පැළ ගලවා පුළුස්සන්න; පිළවුන් නිරාවරණය කිරීමට සී සාන්න.\nකියත් පණුවා: රාත්‍රියේ පැළ පාමුලින් කපා දමයි; වියළි කාලයේ වැඩිය.\n- දළඹුවන් අතින් එකතු කරන්න, කෙත පිරිසිදුව සහ වල් රහිතව තබන්න, කුරුල්ලන්ට දළඹුවන් අහුලා ගැනීමට ගැඹුරට සී සාන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Purple blotch: keep the field clean.\nTip burn (leaf tips dry and burn): ask your Agriculture Instructor for advice.",
+        "si": "දම් පුල්ලි රෝගය: කෙත පිරිසිදුව තබන්න.\nපත්‍ර අග පිළිස්සීම: උපදෙස් සඳහා කෘෂිකර්ම උපදේශකගෙන් විමසන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Harvest about 4½ months after transplanting.\n- Expected yield: 20–30 t/ha.",
+        "si": "- පැළ සිටවා මාස 4½කට පමණ පසු අස්වනු නෙලන්න.\n- අපේක්ෂිත අස්වැන්න: හෙක්ටයාරයකට ටොන් 20–30."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended variety: Large Long Summer. Leeks do not form a bulb.",
+        "si": "- නිර්දේශිත ප්‍රභේදය: ලාර්ජ් ලෝන්ග් සමර්. ලීක්ස් බල්බයක් සාදන්නේ නැත."
+      }
+    ]
+  },
+  {
+    "id": "cabbage",
+    "source_url": "https://doa.gov.lk/hordi-crop-cabbage/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-cabbage/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-cabbage/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Grows in all agro-ecological regions; best in cool up-country areas.\n- Heat-tolerant varieties suit the dry zone.",
+        "si": "- සියලුම කෘෂි-පාරිසරික කලාපවල වගා කළ හැක; සිසිල් උඩරට ප්‍රදේශවල හොඳින්ම වැඩේ.\n- තාප ඔරොත්තු දෙන ප්‍රභේද වියළි කලාපයට සුදුසුය."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained loam rich in organic matter, pH 6–6.5.\n- Club root is worse in acid soil: apply lime to acidic land.\n- Plough about 40 cm deep.",
+        "si": "- ජලය හොඳින් බැස යන, කාබනික ද්‍රව්‍ය බහුල ලෝම පස, pH 6–6.5.\n- ආම්ලික පසෙහි බරවා රෝගය වැඩිය; ආම්ලික ඉඩම්වලට හුණු යොදන්න.\n- සෙ.මී. 40ක් පමණ ගැඹුරට සී සාන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Water twice a day just after transplanting, then once a day.\n- Water is most important while the head is forming.",
+        "si": "- සිටවූ වහාම දිනකට දෙවරක්ද, ඉන්පසු දිනකට වරක්ද ජලය දමන්න.\n- ගෙඩිය සෑදෙන කාලයේ ජලය වඩාත්ම වැදගත්‍ය."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Seed: 200–250 g/ha.\n- Raised nursery beds 1 × 3 m, 15 cm high, topped with 5–8 cm of compost and topsoil mixed 1:1.\n- Sow in rows 10 cm apart, 1 cm deep; cover with sterilized soil and mulch, and remove the mulch after germination.\n- Harden seedlings for 1 week before transplanting.\n- Spacing: 50 cm between rows, 40 cm between plants.",
+        "si": "- බීජ: හෙක්ටයාරයකට ග්‍රෑම් 200–250.\n- මීටර් 1 × 3, සෙ.මී. 15 උස තවාන් පාත්ති සාදා, කොම්පෝස්ට් සහ මතුපිට පස 1:1 මිශ්‍රණය සෙ.මී. 5–8ක් යොදන්න.\n- සෙ.මී. 10 පරතරයෙන් යුත් පේළිවල සෙ.මී. 1ක් ගැඹුරට වපුරා, විෂබීජහරණය කළ පසින් වසා වසුනක් යොදන්න; පැළ වූ පසු වසුන ඉවත් කරන්න.\n- සිටුවීමට පෙර සතියක් පැළ දැඩි කරන්න.\n- පරතරය: පේළි අතර සෙ.මී. 50, පැළ අතර සෙ.මී. 40."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Organic matter: 10 t/ha.\nUrea / TSP / MOP (kg/ha):\n- Basal: 110 / 270 / 75\n- 3 weeks: 110 / – / 75\n- 6 weeks: 110 / – / 75\n- Weed by hand before every top dressing.",
+        "si": "- කාබනික ද්‍රව්‍ය: හෙක්ටයාරයකට ටොන් 10.\nයූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර: 110 / 270 / 75\n- සති 3: 110 / – / 75\n- සති 6: 110 / – / 75\n- සෑම මතුපිට පොහොර යෙදීමකටම පෙර වල් අතින් ඉවත් කරන්න."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use healthy seed and disease-free seedlings.\n- Keep the field and surroundings clean and remove weed hosts.\n- Rotate with crops outside the cabbage family.",
+        "si": "- නිරෝගී බීජ සහ රෝග රහිත පැළ භාවිත කරන්න.\n- කෙත සහ අවට පිරිසිදුව තබා, ධාරක වල් පැළෑටි ඉවත් කරන්න.\n- ගෝවා කුලයට අයත් නොවන බෝග සමඟ බෝග මාරුව කරන්න."
+      },
+      {
+        "key": "pests",
+        "en": "Diamondback moth, cabbage looper and tobacco cutworm: caterpillars eat the leaves (papery patches or large holes) and damage the head.\n- Raise healthy seedlings, check the field regularly and rotate crops.\n- Destroy crop residues after harvest; avoid broad-spectrum sprays so natural enemies survive.\nBlack cutworm: cuts seedlings at the base at night.\n- Collect larvae by hand, keep the field weed-free and plough deep.\nRoot maggot: plants wilt; maggots on the roots.\n- Use only well-decomposed manure or compost; set yellow sticky traps; pull out and burn affected plants.\nAphids: suck sap and curl leaves; build up in dry weather.\n- Use yellow water traps, remove weed hosts and protect natural enemies.\nSlugs and snails: irregular holes in leaves in wet weather.\n- Remove hiding places, collect them by hand at night, use beer traps.",
+        "si": "දියමන්ති පිට සළඹයා, ලූපර් දළඹුවා සහ දුම්කොළ කියත් පණුවා: දළඹුවන් පත්‍ර කා (කඩදාසි වැනි කොටස් හෝ විශාල සිදුරු) ගෙඩියට හානි කරයි.\n- නිරෝගී පැළ සකසන්න, කෙත නිතර පරීක්ෂා කරන්න, බෝග මාරුව කරන්න.\n- අස්වැන්නෙන් පසු බෝග අපද්‍රව්‍ය විනාශ කරන්න; ස්වාභාවික සතුරන් ආරක්ෂා වන සේ පුළුල් පරාසයේ කෘමිනාශක මඟ හරින්න.\nකියත් පණුවා: රාත්‍රියේ පැළ පාමුලින් කපා දමයි.\n- දළඹුවන් අතින් එකතු කරන්න, කෙත වල් රහිතව තබා ගැඹුරට සී සාන්න.\nමුල් කන පණුවා: පැළ මැලවෙයි; මුල්වල පණුවන් දැකිය හැක.\n- හොඳින් දිරාපත් වූ පොහොර/කොම්පෝස්ට් පමණක් යොදන්න; කහ ඇලෙන උගුල් යොදන්න; ආසාදිත පැළ ගලවා පුළුස්සන්න.\nකූඩිත්තා: යුෂ උරා බී පත්‍ර හකුළයි; වියළි කාලයේ වැඩි වේ.\n- කහ ජල උගුල් යොදන්න, ධාරක වල් ඉවත් කරන්න, ස්වාභාවික සතුරන් ආරක්ෂා කරන්න.\nගොළුබෙල්ලන් හා හංගොල්ලන්: තෙත් කාලයේ පත්‍රවල අක්‍රමවත් සිදුරු.\n- සැඟවෙන ස්ථාන ඉවත් කරන්න, රාත්‍රියේ අතින් එකතු කරන්න, බියර් උගුල් යොදන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Club root: use clean seedlings, lime acid soil, rotate with non-cabbage-family crops and clean your tools.\nBlack rot: use healthy seed, ensure good drainage, rotate crops and remove infected plants.\nRing spot: use healthy planting material, keep correct spacing and remove weed hosts.\nCercospora leaf spot, head rot and downy mildew: keep the field clean and weed-free.",
+        "si": "ගෝවා බරවා රෝගය: පිරිසිදු පැළ භාවිත කරන්න, ආම්ලික පසට හුණු යොදන්න, ගෝවා කුලයට අයත් නොවන බෝග සමඟ මාරු කරන්න, උපකරණ පිරිසිදු කරන්න.\nකළු කුණු වීමේ රෝගය: නිරෝගී බීජ භාවිත කරන්න, හොඳ ජලාපවහනයක් සලසන්න, බෝග මාරුව කරන්න, ආසාදිත පැළ ඉවත් කරන්න.\nගෝවා පත්‍ර පුල්ලි රෝගය: නිරෝගී රෝපණ ද්‍රව්‍ය, නිවැරදි පරතරය, ධාරක වල් ඉවත් කිරීම.\nසර්කස්පොරා පත්‍ර ලප, ගෙඩි කුණු වීම සහ යටිපුස් රෝගය: කෙත පිරිසිදුව සහ වල් රහිතව තබන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Harvest 90–110 days after planting.\n- Expected yield: 40–45 t/ha.",
+        "si": "- සිටවා දින 90–110කින් අස්වනු නෙලන්න.\n- අපේක්ෂිත අස්වැන්න: හෙක්ටයාරයකට ටොන් 40–45."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended variety: Green Coronet.",
+        "si": "- නිර්දේශිත ප්‍රභේදය: ග්‍රීන් කොරනට්."
+      }
+    ]
+  },
+  {
+    "id": "brinjal",
+    "source_url": "https://doa.gov.lk/hordi-crop-brinjal/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-brinjal/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-brinjal/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Grows up to 1300 m above sea level.\n- In the dry zone it can be grown on rain.",
+        "si": "- මුහුදු මට්ටමේ සිට මීටර් 1300 දක්වා වගා කළ හැක.\n- වියළි කලාපයේ වැසි ජලයෙන් වගා කළ හැක."
+      },
+      {
+        "key": "soil",
+        "en": "- Light, well-drained soil, pH 5.5–5.8.\n- Choose land that has not grown brinjal, chilli or tomato for at least 2 seasons.\n- Zero tillage or ploughed land can be used.",
+        "si": "- ජලය හොඳින් බැස යන ලිහිල් පස, pH 5.5–5.8.\n- අවම වශයෙන් කන්න 2ක් වම්බටු, මිරිස් හෝ තක්කාලි වගා නොකළ ඉඩමක් තෝරන්න.\n- සී නොසෑ හෝ සී සෑ ඉඩම් භාවිත කළ හැක."
+      },
+      {
+        "key": "water",
+        "en": "- Do not let the soil dry out in dry weather, but avoid over-watering.\n- Irrigate with each fertilizer application.",
+        "si": "- වියළි කාලයේ පස වියළී යාමට ඉඩ නොදෙන්න; නමුත් අධික ජලය යෙදීමෙන් වළකින්න.\n- සෑම පොහොර යෙදීමක් සමඟම ජලය සපයන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Seed: 350 g/ha.\n- Sterilized nursery beds (3 × 1 m) in full sun; mix soil and cow dung 1:1; sow in rows about 15 cm (6 in) apart.\n- Transplant 25–30-day-old seedlings, one per hole.\n- Spacing: 90 × 60 cm.",
+        "si": "- බීජ: හෙක්ටයාරයකට ග්‍රෑම් 350.\n- හොඳින් අව්ව වැටෙන තැනක විෂබීජහරණය කළ තවාන් පාත්ති (මීටර් 3 × 1) සාදා, පස සහ ගොම 1:1 මිශ්‍ර කර, අඟල් 6ක් (සෙ.මී. 15) පමණ පරතරයෙන් පේළිවල වපුරන්න.\n- දින 25–30 වයසැති පැළ වළකට එක බැගින් සිටුවන්න.\n- පරතරය: සෙ.මී. 90 × 60."
+      },
+      {
+        "key": "fertilizer",
+        "en": "Urea / TSP / MOP (kg/ha):\n- Basal: 75 / 325 / 85\n- 4 weeks: 75 / – / –\n- 8 weeks: 75 / – / 85\n- Keep the field weed-free in the first 2 weeks and at flowering and fruit set; weed before each top dressing.",
+        "si": "යූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර: 75 / 325 / 85\n- සති 4: 75 / – / –\n- සති 8: 75 / – / 85\n- පළමු සති 2 තුළ සහ මල් පිපීම/ගෙඩි හටගැනීමේ කාලයේ කෙත වල් රහිතව තබන්න; සෑම මතුපිට පොහොර යෙදීමකටම පෙර වල් ඉවත් කරන්න."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use healthy seed and a sterilized nursery on well-drained new soil.\n- Do not follow brinjal, chilli or tomato for 2 seasons.\n- Remove and destroy diseased plants and fruit promptly.",
+        "si": "- නිරෝගී බීජ සහ ජලය හොඳින් බැස යන නව පසක විෂබීජහරණය කළ තවානක් භාවිත කරන්න.\n- කන්න 2ක් තුළ වම්බටු, මිරිස් හෝ තක්කාලි වගා කළ ඉඩමක නැවත වගා නොකරන්න.\n- රෝගී පැළ සහ ගෙඩි කඩිනමින් ඉවත් කර විනාශ කරන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Damping-off (nursery): seedlings collapse at the base and roots rot.\n- Sterilize nursery beds by burning or sun heat; remove affected seedlings with their soil.\nCollar rot and Fusarium wilt: yellowing, wilting and rotting at the stem base.\n- Remove plants with the soil around them, improve drainage, plough deep and expose the soil to the sun, avoid injuring roots at transplanting.\nAnthracnose: sunken round spots with rings on the fruit.\n- Use healthy seed, avoid overhead watering and remove infected fruit.\nPhomopsis blight: grey cankers on stems; fruit rots and dries.\n- Remove and destroy infected fruit.\nBacterial wilt: sudden, permanent wilting; a cut stem placed in water releases milky ooze. There is no chemical cure.\n- Remove plants with their soil, destroy debris, rotate with cabbage-family crops or okra, use resistant varieties and disinfect tools.\nLittle leaf: small, narrow, yellow leaves, bushy plants and no fruit; spread by leafhoppers.\n- Pull out and burn infected plants.\nPowdery mildew: yellow patches and white powder on leaves.",
+        "si": "දියමලං කෑම (තවාන): පැළ පාමුලින් ඇද වැටී මුල් කුණු වේ.\n- තවාන් පාත්ති පිළිස්සීමෙන් හෝ සූර්‍ය තාපයෙන් විෂබීජහරණය කරන්න; ආසාදිත පැළ පස සමඟම ඉවත් කරන්න.\nපාමුල කුණුවීම සහ ෆියුසාරියම් හිටු මැරීම: පත්‍ර කහ වීම, මැලවීම සහ කඳ පාමුල කුණු වීම.\n- පැළ අවට පස සමඟම ඉවත් කරන්න, ජලාපවහනය වැඩි කරන්න, ගැඹුරට සී සා පස අව්වට නිරාවරණය කරන්න, සිටුවීමේදී මුල්වලට හානි නොකරන්න.\nඇන්ත්‍රැක්නෝස්: ගෙඩිවල වළලු සහිත ගිලුණු රවුම් ලප.\n- නිරෝගී බීජ භාවිත කරන්න, ඉහළින් ජලය ඉසීමෙන් වළකින්න, ආසාදිත ගෙඩි ඉවත් කරන්න.\nෆෝමෝප්සිස් අංගමාරය: කඳේ අළු පැහැ තුවාල; ගෙඩි කුණු වී වියළෙයි.\n- ආසාදිත ගෙඩි ඉවත් කර විනාශ කරන්න.\nබැක්ටීරියා හිටුමැරීම: හදිසියේ ස්ථිරව මැලවීම; කැපූ කඳක් ජලයේ තැබූ විට කිරි පැහැ ස්‍රාවයක් පිටවේ. රසායනික ප්‍රතිකාරයක් නැත.\n- පැළ පස සමඟම ඉවත් කරන්න, අපද්‍රව්‍ය විනාශ කරන්න, ගෝවා කුලයේ බෝග හෝ බණ්ඩක්කා සමඟ මාරු කරන්න, ප්‍රතිරෝධී ප්‍රභේද භාවිත කරන්න, උපකරණ විෂබීජහරණය කරන්න.\nකුඩා පත්‍ර රෝගය: කුඩා, සිහින්, කහ පත්‍ර, පඳුරු වැනි පැළ, ගෙඩි නැත; පැලමැක්කා මගින් පැතිරේ.\n- ආසාදිත පැළ ගලවා පුළුස්සන්න.\nපිටි පුස් රෝගය: පත්‍රවල කහ ලප සහ සුදු කුඩු."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- First harvest 10–12 weeks after transplanting, then every 7 days for 8–12 pickings.\n- Cut the fruit stalk with a knife.\n- Yield: open-pollinated varieties 18–20 t/ha, hybrids 30–40 t/ha.",
+        "si": "- සිටවා සති 10–12කින් පළමු අස්වැන්න; ඉන්පසු දින 7කට වරක් 8–12 වතාවක් නෙලන්න.\n- ගෙඩි නටුව පිහියකින් කපන්න.\n- අස්වැන්න: විවෘත පරාගිත ප්‍රභේද හෙක්ටයාරයකට ටොන් 18–20, දෙමුහුන් ප්‍රභේද ටොන් 30–40."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended varieties: Amanda F1, Anjalee F1, HORDI Lenairi 1, Thinnaweli Purple, Padagoda, SM 164.",
+        "si": "- නිර්දේශිත ප්‍රභේද: අමන්දා F1, අංජලී F1, හෝර්ඩි ලේන ඉරි 1, තින්නවේලි පර්පල්, පාදාගොඩ, SM 164."
+      }
+    ]
+  },
+  {
+    "id": "ladies_finger",
+    "source_url": "https://doa.gov.lk/hordi-crop-okra/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-okra/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-okra/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Suits all agro-climatic zones except the up-country wet zone.\n- Main areas: Hambantota, Kurunegala, Ratnapura and Matale; also Anuradhapura, Puttalam, Matara, Badulla and Moneragala.\n- Yala: plant early April to early May. Maha: early September to early October.",
+        "si": "- උඩරට තෙත් කලාපය හැර අනෙකුත් සියලුම කෘෂි දේශගුණික කලාපවලට සුදුසුය.\n- ප්‍රධාන ප්‍රදේශ: හම්බන්තොට, කුරුණෑගල, රත්නපුර, මාතලේ; අනුරාධපුර, පුත්තලම, මාතර, බදුල්ල, මොණරාගල දක්වාද ව්‍යාප්ත වෙමින් පවතී.\n- යල: අප්‍රේල් මුල සිට මැයි මුල දක්වා. මහ: සැප්තැම්බර් මුල සිට ඔක්තෝබර් මුල දක්වා."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained soil that is neither acidic nor alkaline.\n- Harrow to a fine tilth, fill planting pits with decomposed organic matter and dig drains to stop waterlogging.",
+        "si": "- ජලය හොඳින් බැස යන, ආම්ලික හෝ භාෂ්මික නොවන පස.\n- පස සියුම්ව සකසා, සිටුවන වළවල් දිරාපත් කාබනික ද්‍රව්‍යවලින් පුරවා, ජලය රැඳීම වැළැක්වීමට කාණු කපන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Water twice a day until seeds germinate, then according to soil moisture.",
+        "si": "- බීජ ප්‍රරෝහණය වන තුරු දිනකට දෙවරක් ජලය දමන්න; ඉන්පසු පසෙහි තෙතමනය අනුව ජලය සපයන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- No nursery needed: sow directly, 4.5 kg seed per hectare.\n- Soak seed for 24 hours, sow 3–4 seeds per pit and thin to 2 plants per pit 2 weeks after emergence.\n- Spacing: 90 cm between rows, 60 cm between plants.",
+        "si": "- තවාන් අවශ්‍ය නැත; හෙක්ටයාරයකට බීජ කි.ග්‍රෑ. 4.5ක් කෙළින්ම වපුරන්න.\n- බීජ පැය 24ක් පොඟවා වළකට 3–4 බැගින් වපුරා, පැළ වී සති 2කින් වළකට පැළ 2ක් තබන්න.\n- පරතරය: පේළි අතර සෙ.මී. 90, පැළ අතර සෙ.මී. 60."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Decomposed organic matter: 10 t/ha, mixed into the soil. Apply basal fertilizer 2–3 days before planting.\nUrea / TSP / MOP (kg/ha):\n- Basal: 50 / 195 / 25\n- 2 weeks: 50 / – / 25\n- 5 weeks: 100 / – / 50\n- 8 weeks: 100 / – / 50",
+        "si": "- දිරාපත් කාබනික ද්‍රව්‍ය හෙක්ටයාරයකට ටොන් 10ක් පසට මිශ්‍ර කරන්න. මූලික පොහොර සිටුවීමට දින 2–3කට පෙර යොදන්න.\nයූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර: 50 / 195 / 25\n- සති 2: 50 / – / 25\n- සති 5: 100 / – / 50\n- සති 8: 100 / – / 50"
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Keep the field weed-free: this also lowers pest and disease risk.\n- Use clean seed of resistant varieties.\n- Good drainage and correct spacing reduce disease.",
+        "si": "- කෙත වල් රහිතව තබන්න; එමගින් පළිබෝධ සහ රෝග අවදානමද අඩු වේ.\n- ප්‍රතිරෝධී ප්‍රභේදවල පිරිසිදු බීජ භාවිත කරන්න.\n- හොඳ ජලාපවහනය සහ නිවැරදි පරතරය රෝග අඩු කරයි."
+      },
+      {
+        "key": "diseases",
+        "en": "Powdery mildew: white powder under the leaves; leaves turn yellow, dry and drop. Worse in humid, cloudy weather.\n- Keep the field clean.\nOkra mosaic virus: vein yellowing, yellow-green mosaic, stunted plants and small deformed pods. Spread by whitefly, not by seed.\n- Remove infected plants early.\n- Control whitefly with insect-proof netting, cover crops or neem extract.\n- Use resistant varieties and clean seed; rotate with crops that are not hosts.",
+        "si": "පිටිපුස් රෝගය: පත්‍ර යට සුදු කුඩු; පත්‍ර කහ වී, වියළී හැලෙයි. ආර්ද්‍රතාව වැඩි, වලාකුළු සහිත කාලයේ වැඩිය.\n- කෙත පිරිසිදුව තබන්න.\nබණ්ඩක්කා විචිත්‍ර වෛරස් රෝගය: නාරටි කහ වීම, කහ-කොළ විචිත්‍ර රටාව, වර්ධනය බාල වීම, කුඩා විකෘති කරල්. සුදු මැස්සා මගින් පැතිරේ; බීජ මගින් නොවේ.\n- ආසාදිත පැළ කලින්ම ඉවත් කරන්න.\n- කෘමි ආරක්ෂිත දැල්, ආවරණ බෝග හෝ කොහොඹ නිස්සාරණය මගින් සුදු මැස්සා පාලනය කරන්න.\n- ප්‍රතිරෝධී ප්‍රභේද සහ පිරිසිදු බීජ භාවිත කරන්න; ධාරක නොවන බෝග සමඟ මාරු කරන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Pick every 2 days, between about 50 and 100 days after planting (up to 25 pickings).\n- Harvest in the morning, cutting the pods with their stalk.\n- Sort out diseased, deformed, over-mature and damaged pods.\n- Keep pods out of direct sun and pack in ventilated baskets.\n- Yield: 10–15 t/ha (hybrid OKH1 about 30 t/ha).",
+        "si": "- සිටවා දින 50–100 අතර කාලයේ දින 2කට වරක් නෙලන්න (වාර 25ක් දක්වා).\n- උදෑසන, නටුව සමඟ පිහියකින් කපා නෙලන්න.\n- රෝගී, විකෘති, ඉදුණු සහ හානි වූ කරල් වෙන් කරන්න.\n- කරල් සෘජු අව්වට නොතබා වාතාශ්‍රය ඇති කූඩවල අසුරන්න.\n- අස්වැන්න: හෙක්ටයාරයකට ටොන් 10–15 (OKH1 දෙමුහුන් ප්‍රභේදය ටොන් 30ක් පමණ)."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended varieties: MI 5, MI 7, OKH1 (hybrid), Haritha.",
+        "si": "- නිර්දේශිත ප්‍රභේද: MI 5, MI 7, OKH1 (දෙමුහුන්), හරිත."
+      }
+    ]
+  },
+  {
+    "id": "tomato",
+    "source_url": "https://doa.gov.lk/hordi-crop-tomato/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-tomato/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-tomato/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- All agro-climatic zones except the up-country wet zone. Best at 21–24 °C.\n- Start the nursery in mid-March or at the end of August.",
+        "si": "- උඩරට තෙත් කලාපය හැර අනෙකුත් සියලුම කෘෂි දේශගුණික කලාප. සෙ. 21–24 උෂ්ණත්වය වඩාත් සුදුසුය.\n- මාර්තු මැද හෝ අගෝස්තු අග තවාන් සකසන්න."
+      },
+      {
+        "key": "soil",
+        "en": "- pH 5.5–7.5; adding organic matter helps.\n- Plough deep, fill planting holes with 6–12 t/ha organic matter and dig drains.",
+        "si": "- pH 5.5–7.5; කාබනික ද්‍රව්‍ය එක් කිරීම වාසිදායකය.\n- ගැඹුරට සී සා, සිටුවන වළවල් හෙක්ටයාරයකට ටොන් 6–12 කාබනික ද්‍රව්‍යවලින් පුරවා, කාණු කපන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Avoid excess water, especially after a dry spell: it makes the fruit crack.",
+        "si": "- විශේෂයෙන් වියළි කාලයකට පසු අධික ලෙස ජලය දැමීමෙන් වළකින්න; එමගින් ගෙඩි පැළේ."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Seed: 200–250 g/ha.\n- Raised bed 1 × 3 m, 15–20 cm high, topped with 5 cm of manure and topsoil (1:1). Sterilize it by burning paddy husk and straw on the bed.\n- Sow in lines 12–15 cm apart, 0.5 cm deep; mulch with straw and water daily.\n- Harden seedlings by reducing water for a week; water the bed well 12–14 hours before lifting.\n- Transplant at the 3–5 true-leaf stage, in the afternoon, and shade with Gliricidia twigs.\n- Spacing: 80 × 50 cm.",
+        "si": "- බීජ: හෙක්ටයාරයකට ග්‍රෑම් 200–250.\n- මීටර් 1 × 3, සෙ.මී. 15–20 උස පාත්තියක් සාදා, ගොම පොහොර සහ මතුපිට පස (1:1) සෙ.මී. 5ක් යොදන්න. වී දහයියා සහ පිදුරු පුළුස්සා විෂබීජහරණය කරන්න.\n- සෙ.මී. 12–15 පරතරයෙන් පේළිවල සෙ.මී. 0.5ක් ගැඹුරට වපුරා, පිදුරු වසුනක් යොදා දිනපතා ජලය දමන්න.\n- සතියක් ජලය අඩු කර පැළ දැඩි කරන්න; ගැලවීමට පැය 12–14කට පෙර පාත්තියට හොඳින් ජලය දමන්න.\n- සැබෑ පත්‍ර 3–5 අවධියේදී සවස් කාලයේ සිටුවා ගිලිරිසීඩියා අතුවලින් සෙවණ දෙන්න.\n- පරතරය: සෙ.මී. 80 × 50."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Organic matter: 10 t/ha.\nUrea / TSP / MOP (kg/ha):\n- Basal (1–2 days before planting): 65 / 325 / 65 (Badulla district: TSP 215)\n- 3 weeks: 65 / – / –\n- 6 weeks: 65 / – / 65\n- Weed by hand, especially in weeks 3–6, and before each fertilizer application.",
+        "si": "- කාබනික ද්‍රව්‍ය: හෙක්ටයාරයකට ටොන් 10.\nයූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර (සිටුවීමට දින 1–2කට පෙර): 65 / 325 / 65 (බදුල්ල දිස්ත්‍රික්කය: TSP 215)\n- සති 3: 65 / – / –\n- සති 6: 65 / – / 65\n- විශේෂයෙන් සති 3–6 තුළ සහ සෑම පොහොර යෙදීමකටම පෙර වල් අතින් ඉවත් කරන්න."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use disease-free seed and a heat-sterilized nursery.\n- Do not use land recently under tomato-family crops for the nursery.\n- Remove weeds and old crop debris that shelter virus-carrying insects.",
+        "si": "- රෝග රහිත බීජ සහ තාපයෙන් විෂබීජහරණය කළ තවානක් භාවිත කරන්න.\n- මෑතකදී තක්කාලි කුලයේ බෝග වගා කළ ඉඩම් තවාන් සඳහා භාවිත නොකරන්න.\n- වෛරස් පතුරුවන කෘමීන්ට රැකවරණ දෙන වල් සහ පැරණි බෝග අපද්‍රව්‍ය ඉවත් කරන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Damping-off (nursery): use land not used for tomato-family crops and heat-sterilize the beds.\nBacterial wilt: the plant wilts permanently; a cut stem oozes in water.\n- Use resistant varieties, rotate with legumes or cereals and keep the field clean.\nBacterial canker: leaf edges turn brown, one side of the plant wilts, \"bird's-eye\" spots on fruit.\n- Use healthy seed, rotate crops and keep the field clean.\nEarly blight, late blight, target spot, powdery mildew, anthracnose and Septoria leaf spot: fungal leaf and fruit diseases. Inspect the crop often and get advice early.\nVirus diseases: leaf curl (TYLCV, spread by whitefly), curly top (leafhoppers), spotted wilt (TSWV, thrips) and CMV (aphids).\n- Use disease-free seed, remove weeds and old crop debris, and control the insects that spread them.",
+        "si": "දියමලන් කෑම (තවාන): තක්කාලි කුලයේ බෝග වගා නොකළ ඉඩමක් භාවිත කර පාත්ති තාපයෙන් විෂබීජහරණය කරන්න.\nබැක්ටීරියා හිටුමැරීම: පැළය ස්ථිරව මැලවෙයි; කැපූ කඳක් ජලයේ තැබූ විට ස්‍රාවයක් පිටවේ.\n- ප්‍රතිරෝධී ප්‍රභේද භාවිත කරන්න, රනිල හෝ ධාන්‍ය බෝග සමඟ මාරු කරන්න, කෙත පිරිසිදුව තබන්න.\nබැක්ටීරියා පිළිකා රෝගය: පත්‍ර දාර දුඹුරු වීම, පැළයේ එක් පැත්තක් මැලවීම, ගෙඩිවල \"කුරුළු ඇස්\" ලප.\n- නිරෝගී බීජ භාවිත කරන්න, බෝග මාරුව කරන්න, කෙත පිරිසිදුව තබන්න.\nපූර්ව අංගමාරය, පශ්චිම අංගමාරය, ටාගට් ස්පොට්, පිටිපුස්, ඇන්ත්‍රැක්නෝස් සහ සෙප්ටෝරියා පත්‍ර පුල්ලි: පත්‍ර හා ගෙඩිවලට වැළඳෙන දිලීර රෝග. බෝගය නිතර පරීක්ෂා කර කලින්ම උපදෙස් ලබා ගන්න.\nවෛරස් රෝග: කොළ කොඩවීම (TYLCV, සුදු මැස්සා මගින්), කර්ලිටොප් (පැලමැක්කා), මැලවීමේ වෛරසය (TSWV, පැළ මැක්කා) සහ පිපිඤ්ඤා විචිත්‍ර වෛරසය (කුඩිත්තන්).\n- රෝග රහිත බීජ භාවිත කරන්න, වල් සහ පැරණි බෝග අපද්‍රව්‍ය ඉවත් කරන්න, රෝග පතුරුවන කෘමීන් පාලනය කරන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Pick when the fruit starts turning from green to yellow.\n- Grade by size and store in an airy place.\n- Yield: 20–30 t/ha.",
+        "si": "- ගෙඩි කොළ පැහැයෙන් කහ පැහැයට හැරෙන්නට පටන් ගන්නා විට නෙලන්න.\n- ප්‍රමාණය අනුව ශ්‍රේණිගත කර වාතාශ්‍රය ඇති තැනක ගබඩා කරන්න.\n- අස්වැන්න: හෙක්ටයාරයකට ටොන් 20–30."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended varieties: HORDI Tomato Hybrid 03, Thilina, KWR, T245, Ravi, Lanka Sour, Maheshi, Tharindu, Rajitha, Rashmi, Bhathiya, KC 1, Lanka Cherry.",
+        "si": "- නිර්දේශිත ප්‍රභේද: HORDI තක්කාලි දෙමුහුන් 03, තිළිණ, KWR, T245, රවී, ගොරක තක්කාලි, මහේෂි, තරිඳු, රජිත, රශ්මි, භාතිය, KC 1, ලංකා චෙරි."
+      }
+    ]
+  },
+  {
+    "id": "potato_local",
+    "source_url": "https://doa.gov.lk/hordi-crop-potato/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-potato/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-potato/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Mainly the up-country (Nuwara Eliya, Welimada); heat-tolerant varieties are also grown in Jaffna and Kalpitiya.\n- Tubers need soil cooler than 24 °C and a day–night temperature difference above 10 °C.\n- The main crop is grown in Yala.",
+        "si": "- ප්‍රධාන වශයෙන් උඩරට (නුවරඑළිය, වැලිමඩ); තාප ඔරොත්තු දෙන ප්‍රභේද යාපනය සහ කල්පිටියේද වගා කෙරේ.\n- අල හට ගැනීමට පසේ උෂ්ණත්වය සෙ. 24ට අඩු විය යුතු අතර දිවා-රාත්‍රී උෂ්ණත්ව වෙනස සෙ. 10ට වැඩි විය යුතුය.\n- ප්‍රධාන වගාව යල කන්නයේ සිදු කෙරේ."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained soil rich in organic matter, pH 5.5–6.6.\n- Plough 30 cm deep; add lime to acid soil.",
+        "si": "- ජලය හොඳින් බැස යන, කාබනික ද්‍රව්‍ය බහුල පස, pH 5.5–6.6.\n- සෙ.මී. 30ක් ගැඹුරට සී සාන්න; ආම්ලික පසට හුණු යොදන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Tuber initiation and bulking are the critical stages: keep the soil at about 70% of available moisture.\n- Sprinkler or drip irrigation is better than furrow irrigation.",
+        "si": "- අල හට ගැනීම සහ මහත් වීමේ අවධි වඩාත් තීරණාත්මකයි; පසෙහි ලබා ගත හැකි තෙතමනය 70%ක් පමණ තබා ගන්න.\n- කාණු ජල සම්පාදනයට වඩා ඉසින හෝ බිංදු ජල සම්පාදනය සුදුසුය."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- No nursery needed: plant seed tubers, about 2000 kg per hectare.\n- Plant on ridges or raised beds at 60 × 25 cm.\n- Earth up at 30 days; inter-cultivate at weeks 2 and 4.",
+        "si": "- තවාන් අවශ්‍ය නැත; හෙක්ටයාරයකට බීජ අල කි.ග්‍රෑ. 2000ක් පමණ සිටුවන්න.\n- වැටි හෝ උස් පාත්ති මත සෙ.මී. 60 × 25 පරතරයට සිටුවන්න.\n- දින 30දී පස් බැඳීම කරන්න; සති 2 සහ 4දී අතර වගා කටයුතු කරන්න."
+      },
+      {
+        "key": "fertilizer",
+        "en": "Urea / TSP / MOP (kg/ha), upland Nuwara Eliya / Badulla and Jaffna:\n- Basal: 55 / 270 / 125\n- 2 weeks: 110 / – / –\n- 3–4 weeks: 165 / – / 125\nRice-based land in Nuwara Eliya / Badulla:\n- Basal: 55 / 270 / 85\n- 2 weeks: 110 / – / –\n- 3–4 weeks: 165 / – / 85\nKalpitiya:\n- Basal: – / 270 / –\n- 2 weeks: 65 / – / 50\n- 4, 6 and 8 weeks: 90 / – / 70 each time",
+        "si": "යූරියා / TSP / MOP (kg/ha), නුවරඑළිය / බදුල්ල උඩබිම් සහ යාපනය:\n- මූලික පොහොර: 55 / 270 / 125\n- සති 2: 110 / – / –\n- සති 3–4: 165 / – / 125\nනුවරඑළිය / බදුල්ල කුඹුරු ආශ්‍රිත ඉඩම්:\n- මූලික පොහොර: 55 / 270 / 85\n- සති 2: 110 / – / –\n- සති 3–4: 165 / – / 85\nකල්පිටිය:\n- මූලික පොහොර: – / 270 / –\n- සති 2: 65 / – / 50\n- සති 4, 6 සහ 8: වරකට 90 / – / 70"
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use only certified seed potatoes from the Department of Agriculture.\n- Keep implements and soil from infested land out of your field.\n- Rotate with crops outside the tomato family.",
+        "si": "- කෘෂිකර්ම දෙපාර්තමේන්තුවේ සහතිකලත් බීජ අර්තාපල් පමණක් භාවිත කරන්න.\n- ආසාදිත ඉඩම්වල උපකරණ සහ පස ඔබේ කෙතට ගෙන ඒමෙන් වළකින්න.\n- තක්කාලි කුලයට අයත් නොවන බෝග සමඟ බෝග මාරුව කරන්න."
+      },
+      {
+        "key": "pests",
+        "en": "Leaf miner: mines on leaves; worse in dry weather.\n- Yellow sticky traps, a net fence about 5 ft high, remove mined leaves and protect parasitic wasps.\nPotato tuber moth: larvae tunnel into tubers, mostly in store.\n- Plant clean seed about 15 cm deep, earth up well, irrigate so the soil does not crack and harvest on time.\n- Store sound, soil-free tubers in a clean, closed store; use pheromone traps.\nGolden cyst nematode: yellowing, stunting and small tubers.\n- Use certified seed, keep implements from infested land out and test the soil.\n- Do not grow potato or other tomato-family crops on infested land for 3 seasons.\nBlack cutworm and white grub: feed on stems, roots and tubers.\n- Plough deep, pick by hand, use light traps for white grub and only well-decomposed manure.\nAphids, thrips and whitefly: suck sap and spread viruses.\n- Yellow water or sticky traps, weed control, crop rotation and protecting natural enemies.\nSlugs and snails: remove hiding places and collect them by hand at night.",
+        "si": "පත්‍ර කනින්නා: පත්‍රවල උමං; වියළි කාලයේ වැඩිය.\n- කහ ඇලෙන උගුල්, අඩි 5ක් පමණ උස දැල් වැටක්, හානි වූ පත්‍ර ඉවත් කිරීම සහ පරපෝෂිත දෙබරුන් ආරක්ෂා කිරීම.\nඅල ඉපියා: දළඹුවන් අල තුළට විද යයි; ප්‍රධාන වශයෙන් ගබඩාවේදී.\n- පිරිසිදු බීජ අල සෙ.මී. 15ක් පමණ ගැඹුරට සිටුවන්න, හොඳින් පස් බඳින්න, පස පැළී නොයන සේ ජලය දමන්න, නියමිත කාලයට අස්වනු නෙලන්න.\n- හොඳ, පස් රහිත අල පිරිසිදු, වසා ඇති ගබඩාවක තබන්න; ෆෙරමෝන උගුල් යොදන්න.\nරන්වන් කෝෂ්ඨ වටපණුවා: කහ වීම, වර්ධනය බාල වීම සහ කුඩා අල.\n- සහතිකලත් බීජ භාවිත කරන්න, ආසාදිත ඉඩම්වල උපකරණ ගෙන ඒමෙන් වළකින්න, පාංශු පරීක්ෂාව කරන්න.\n- ආසාදිත ඉඩමක කන්න 3ක් අර්තාපල් හෝ තක්කාලි කුලයේ බෝග වගා නොකරන්න.\nකියත් පණුවා සහ කම්බිලි පණුවා: කඳ, මුල් සහ අල කයි.\n- ගැඹුරට සී සාන්න, අතින් එකතු කරන්න, කම්බිලි පණුවන්ට ආලෝක උගුල් යොදන්න, හොඳින් දිරාපත් වූ පොහොර පමණක් භාවිත කරන්න.\nකූඩිත්තන්, පැළ මැක්කන් සහ සුදු මැස්සන්: යුෂ උරා බී වෛරස් පතුරුවයි.\n- කහ ජල හෝ ඇලෙන උගුල්, වල් පාලනය, බෝග මාරුව සහ ස්වාභාවික සතුරන් ආරක්ෂා කිරීම.\nගොළුබෙල්ලන් හා හංගොල්ලන්: සැඟවෙන ස්ථාන ඉවත් කර රාත්‍රියේ අතින් එකතු කරන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Late blight: plant on time, use resistant varieties and clean seed, rotate with crops outside the tomato family.\nBacterial wilt: clean seed, at least 3 years of rotation or fallow, good drainage.\nCommon scab: clean seed, keep soil pH around 5.0–5.2, manage soil moisture and rotate crops.\nPowdery scab, black scurf, dry rot and early blight: clean seed and crop rotation.\nVirus diseases (PLRV, PVY, PVX): control aphids and whitefly and remove infected plants.",
+        "si": "පශ්චිම අංගමාරය: නියමිත කාලයට සිටුවන්න, ප්‍රතිරෝධී ප්‍රභේද සහ පිරිසිදු බීජ භාවිත කරන්න, තක්කාලි කුලයට අයත් නොවන බෝග සමඟ මාරු කරන්න.\nබැක්ටීරියා හිටු මැරීම: පිරිසිදු බීජ, අවම වශයෙන් අවුරුදු 3ක බෝග මාරුවක් හෝ වගා නොකර තැබීම, හොඳ ජලාපවහනය.\nඅර්තාපල් කබොළු රෝගය: පිරිසිදු බීජ, පසේ pH අගය 5.0–5.2 පමණ තබා ගැනීම, පසේ තෙතමනය පාලනය, බෝග මාරුව.\nපිටි කබොළු, කළු පටල, වියළි කුණුවීම සහ පූර්ව අංගමාරය: පිරිසිදු බීජ සහ බෝග මාරුව.\nවෛරස් රෝග (PLRV, PVY, PVX): කූඩිත්තන් සහ සුදු මැස්සන් පාලනය කර ආසාදිත පැළ ඉවත් කරන්න."
+      },
+      {
+        "key": "soil_testing",
+        "en": "- Test the soil for golden cyst nematode before planting.\n- Fewer than 50 cysts: rotate crops. More than 50 cysts: leave the land fallow for 2–3 years.",
+        "si": "- සිටුවීමට පෙර රන්වන් කෝෂ්ඨ වටපණුවා සඳහා පස පරීක්ෂා කරන්න.\n- කෝෂ්ඨ 50ට අඩු නම් බෝග මාරුව කරන්න; 50ට වැඩි නම් අවුරුදු 2–3ක් ඉඩම වගා නොකර තබන්න."
+      },
+      {
+        "key": "seed_production",
+        "en": "- Seed tubers are multiplied on high-elevation land for the main Yala crop.\n- Use only certified seed potatoes from the Department of Agriculture.\n- DOA publishes leaflets on low-cost seed potato production (G1 and G2 seed); see the official page.",
+        "si": "- ප්‍රධාන යල වගාව සඳහා බීජ අල ඉහළ කඳුකර ඉඩම්වල ගුණනය කෙරේ.\n- කෘෂිකර්ම දෙපාර්තමේන්තුවේ සහතිකලත් බීජ අර්තාපල් පමණක් භාවිත කරන්න.\n- අඩු වියදමින් බීජ අර්තාපල් (G1, G2) නිෂ්පාදනය පිළිබඳ අත්පත්‍රිකා නිල පිටුවෙන් ලබා ගත හැක."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Cut the haulms (tops) 2 weeks before harvest so the tubers mature.\n- Store only sound, soil-free tubers in a clean store.\n- Yield: 20–25 t/ha.",
+        "si": "- අල මේරීම සඳහා අස්වනු නෙලීමට සති 2කට පෙර ගස්වල උඩු කොටස් කපා දමන්න.\n- හොඳ, පස් රහිත අල පමණක් පිරිසිදු ගබඩාවක තබන්න.\n- අස්වැන්න: හෙක්ටයාරයකට ටොන් 20–25."
+      },
+      {
+        "key": "other",
+        "en": "- Recommended varieties: Golden Star, Granola.",
+        "si": "- නිර්දේශිත ප්‍රභේද: ගෝල්ඩන් ස්ටාර්, ග්‍රැනෝලා."
+      }
+    ]
+  },
+  {
+    "id": "big_onion",
+    "source_url": "https://doa.gov.lk/field-crops-bigonion-si",
+    "source_url_si": "https://doa.gov.lk/field-crops-bigonion-si",
+    "source_url_ta": "https://doa.gov.lk/field-crops-bigonion-ta",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Grows from sea level to 2000 m, mainly in the dry zone in Yala; it needs about 1½ dry, warm months while the bulbs mature.\n- Seasonal rain should not exceed about 750 mm; humidity above 70% brings fungal disease.\n- Yala (bulb crop): plant mid-April to mid-May.\n- Maha (seed crop): plant in December.",
+        "si": "- මුහුදු මට්ටමේ සිට මීටර් 2000 දක්වා වැඩේ; ප්‍රධාන වශයෙන් වියළි කලාපයේ යල කන්නයේ වගා කෙරේ. බල්බ මේරීමේදී මාස 1½ක පමණ වියළි, උණුසුම් කාලයක් අවශ්‍යය.\n- කන්නයේ වර්ෂාපතනය මි.මී. 750ට වඩා අඩු විය යුතුය; 70%ට වැඩි ආර්ද්‍රතාව දිලීර රෝග ඇති කරයි.\n- යල (බල්බ වගාව): අප්‍රේල් මැද සිට මැයි මැද දක්වා සිටුවන්න.\n- මහ (බීජ වගාව): දෙසැම්බර් මාසයේ සිටුවන්න."
+      },
+      {
+        "key": "soil",
+        "en": "- Reddish brown earth, regosol or alluvial soils, pH 6.5–7.8.\n- Plough about 20 cm deep. Mixing rice-husk charcoal into the soil can raise bulb yield.",
+        "si": "- රතු දුඹුරු පස, රෙගොසෝල් හෝ ඇළලි පස, pH 6.5–7.8.\n- සෙ.මී. 20ක් පමණ ගැඹුරට සී සාන්න. දහයියා අඟුරු පසට මිශ්‍ර කිරීමෙන් බල්බ අස්වැන්න වැඩි කර ගත හැක."
+      },
+      {
+        "key": "water",
+        "en": "- Surface irrigation every 3–4 days for the first 2 months, then every 5–6 days. Sandy soils may need water twice a day.\n- Drip irrigation uses about half the water.\n- Stop watering 2 weeks before harvest.",
+        "si": "- පළමු මාස 2 දින 3–4කට වරක්ද, ඉන්පසු දින 5–6කට වරක්ද මතුපිට ජල සම්පාදනය කරන්න. වැලි පසට දිනකට දෙවරක් ජලය අවශ්‍ය විය හැක.\n- බිංදු ජල සම්පාදනයට අවශ්‍ය වන්නේ ජලයෙන් අඩක් පමණි.\n- අස්වනු නෙලීමට සති 2කට පෙර ජලය දැමීම නවත්වන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Nursery beds 3 m × 75 cm, 15 cm high, with 3–6 kg organic manure per bed; sterilize by burning straw and paddy husk.\n- Nursery fertilizer per bed: Urea 15 g, TSP 30 g, MOP 15 g.\n- Sow 35–40 g seed per bed in rows 10 cm apart, 1 cm deep. Mulch, remove the straw when seeds germinate, and cover against heavy dew and rain.\n- Transplant at 4–5 weeks, choosing seedlings with 3 or more leaves.\n- Spacing: 10 × 10 cm, planted 1–1.5 cm deep. A straw mulch 2–3 weeks after planting helps control weeds.",
+        "si": "- මීටර් 3 × සෙ.මී. 75, සෙ.මී. 15 උස තවාන් පාත්ති සාදා, පාත්තියකට කාබනික පොහොර කි.ග්‍රෑ. 3–6ක් යොදන්න; පිදුරු සහ වී දහයියා පුළුස්සා විෂබීජහරණය කරන්න.\n- පාත්තියකට තවාන් පොහොර: යූරියා ග්‍රෑම් 15, TSP ග්‍රෑම් 30, MOP ග්‍රෑම් 15.\n- පාත්තියකට බීජ ග්‍රෑම් 35–40ක් සෙ.මී. 10 පරතරයෙන් යුත් පේළිවල සෙ.මී. 1ක් ගැඹුරට වපුරන්න. වසුනක් යොදා, ප්‍රරෝහණය වූ විට පිදුරු ඉවත් කර, පිනි හා වැස්සෙන් ආරක්ෂා කරන්න.\n- පත්‍ර 3ක් හෝ වැඩි, සති 4–5 වයසැති පැළ සිටුවන්න.\n- පරතරය: සෙ.මී. 10 × 10, සෙ.මී. 1–1.5ක් ගැඹුරට. සිටවා සති 2–3කින් පිදුරු වසුනක් යෙදීම වල් පාලනයට උපකාරී වේ."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Well-rotted manure: 10–12 t/ha.\nUrea / TSP / MOP (kg/ha), all areas except Kalpitiya:\n- Basal (1–2 days before planting): 65 / 100 / 50\n- 3 weeks: 65 / – / –\n- 6 weeks: 65 / – / 25\n- Kalpitiya sandy soils: use ammonium sulphate 150 kg/ha in the basal dressing instead of urea; top dressings are the same.",
+        "si": "- හොඳින් දිරාපත් වූ පොහොර: හෙක්ටයාරයකට ටොන් 10–12.\nයූරියා / TSP / MOP (kg/ha), කල්පිටිය හැර අනෙක් ප්‍රදේශ:\n- මූලික පොහොර (සිටුවීමට දින 1–2කට පෙර): 65 / 100 / 50\n- සති 3: 65 / – / –\n- සති 6: 65 / – / 25\n- කල්පිටිය වැලි පස: මූලික පොහොරේ යූරියා වෙනුවට ඇමෝනියම් සල්ෆේට් කි.ග්‍රෑ. 150ක් යොදන්න; මතුපිට පොහොර එලෙසමය."
+      },
+      {
+        "key": "soil_testing",
+        "en": "- Basal phosphorus (TSP) and potassium (MOP) are best applied according to a soil test.\n- The Field Crops Research and Development Institute (FCRDI) offers soil testing with fertilizer advice.",
+        "si": "- මූලික පොස්පරස් (TSP) සහ පොටෑසියම් (MOP) පාංශු පරීක්ෂාවක් අනුව යෙදීම වඩාත් සුදුසුය.\n- ක්ෂේත්‍ර බෝග පර්‍යේෂණ හා සංවර්ධන ආයතනය (FCRDI) පොහොර උපදෙස් සහිත පාංශු පරීක්ෂා සේවාවක් සපයයි."
+      },
+      {
+        "key": "pests",
+        "en": "Main pests: thrips, onion caterpillars and bulb mites.\n- Inspect the crop regularly and get advice early when you see damage.",
+        "si": "ප්‍රධාන පළිබෝධකයන්: පැළ මැක්කා, ලූණු දළඹුවන් සහ ලූණු බල්බ මයිටාවන්.\n- බෝගය නිතර පරීක්ෂා කර හානි දුටු විගස උපදෙස් ලබා ගන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Main diseases: nursery damping-off, fungal and bacterial bulb rot, purple blotch, and anthracnose/twister (leaf twisting).\n- Sterilize nursery beds and avoid conditions that keep the crop humid.",
+        "si": "ප්‍රධාන රෝග: තවාන් දියමලන් කෑම, දිලීර සහ බැක්ටීරියා මගින් වන බල්බ කුණු වීම, දම් පැල්ලම් රෝගය සහ ඇන්ත්‍රැක්නෝස්/ඩිස්කෝ (පත්‍ර දඟර) රෝගය.\n- තවාන් පාත්ති විෂබීජහරණය කර, බෝගය තෙතමනයෙන් පවතින තත්ත්ව මඟ හරින්න."
+      },
+      {
+        "key": "seed_production",
+        "en": "- Seed crops are grown in Maha (plant in December); seed production does best under rain shelters.\n- Dry bulb sets: sow in July–August (for Maha) or after the December–January rains (for Yala). Stop watering when bulbs reach about 1 cm, hang the bundles until dormancy ends, and plant 6–8 weeks later.\n- The variety Rampur sets seed without cold treatment.",
+        "si": "- බීජ වගාව මහ කන්නයේ (දෙසැම්බර්) සිදු කෙරේ; වැසි ආවරණ යටතේ බීජ නිෂ්පාදනය වඩාත් සාර්ථකය.\n- වියළි කුඩා බල්බ: මහ සඳහා ජූලි–අගෝස්තු, යල සඳහා දෙසැම්බර්–ජනවාරි වැසිවලින් පසු වපුරන්න. බල්බ සෙ.මී. 1ක් පමණ වූ විට ජලය නවත්වා, සුප්තතාව අවසන් වන තුරු මිටි එල්ලා, සති 6–8කින් සිටුවන්න.\n- රාම්පූර් ප්‍රභේදය සීතල ප්‍රතිකාර නොමැතිව බීජ හට ගනී."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- Harvest 85–100 days after planting, when the leaves turn yellow and the necks fall over.\n- Cure in the field, out of harsh sun, until the neck dries. Remove dry leaves and trim the neck to about 2.5 cm.\n- Store on racks in a dry, ventilated place, no more than 2–3 bulbs deep; remove sprouting or rotting bulbs. Bulbs keep 3–5 months.\n- Average yield: 18–20 t/ha.",
+        "si": "- සිටවා දින 85–100කින්, පත්‍ර කහ වී බෙල්ල නැමී වැටුණු විට අස්වනු නෙලන්න.\n- බෙල්ල වියළෙන තුරු තද අව්වට නොතබා කෙතේම වියළන්න. වියළි පත්‍ර ඉවත් කර බෙල්ල සෙ.මී. 2.5ක් පමණ තබා කපන්න.\n- වියළි, වාතාශ්‍රය ඇති තැනක රාක්ක මත, බල්බ 2–3ක උසට වඩා නොගොඩගසා ගබඩා කරන්න; පැළ වන හෝ කුණු වන බල්බ ඉවත් කරන්න. මාස 3–5ක් ගබඩා කළ හැක.\n- සාමාන්‍ය අස්වැන්න: හෙක්ටයාරයකට ටොන් 18–20."
+      },
+      {
+        "key": "other",
+        "en": "- Varieties: Dambulla selection, MIBO-01, Pusa Red, Rampur, Agrifound Light Red, Nasik Red (stores poorly), Kalpitiya selection, Bombay Red.\n- The full DOA guide is published in Sinhala.",
+        "si": "- ප්‍රභේද: දඹුල්ල තේරීම, MIBO-01, පූසා රෙඩ්, රාම්පූර්, ඇග්‍රිෆවුන්ඩ් ලයිට් රෙඩ්, නාසික් රෙඩ් (ගබඩා කිරීමට නුසුදුසුය), කල්පිටිය තේරීම, බොම්බේ රෙඩ්.\n- කෘෂිකර්ම දෙපාර්තමේන්තුවේ සම්පූර්ණ මාර්ගෝපදේශය සිංහලෙන් ඇත."
+      }
+    ]
+  },
+  {
+    "id": "green_chilli",
+    "source_url": "https://doa.gov.lk/field-crops-chilli-si",
+    "source_url_si": "https://doa.gov.lk/field-crops-chilli-si",
+    "source_url_ta": "https://doa.gov.lk/field-crops-chilli-ta",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Grows up to 1600 m at 21–27 °C; can be rain-fed where yearly rainfall is 600–1000 mm.\n- Maha: late October to mid-November. Yala: April to early May.\n- To reduce leaf curl in Yala, start the nursery in the first week of March and transplant in the first two weeks of April.",
+        "si": "- සෙ. 21–27 උෂ්ණත්වයක් ඇති මීටර් 1600 දක්වා ප්‍රදේශවල වැඩේ; වාර්ෂික වර්ෂාපතනය මි.මී. 600–1000 ප්‍රදේශවල වැසි ජලයෙන් වගා කළ හැක.\n- මහ: ඔක්තෝබර් අග සිට නොවැම්බර් මැද දක්වා. යල: අප්‍රේල් සිට මැයි මුල දක්වා.\n- යල කන්නයේ කොළ කොඩවීම අඩු කිරීමට මාර්තු පළමු සතියේ තවාන් දමා අප්‍රේල් පළමු සති දෙක තුළ සිටුවන්න."
+      },
+      {
+        "key": "soil",
+        "en": "- Deep, well-drained sandy loam with plenty of organic matter.\n- Plough 30–45 cm deep and make drainage channels.",
+        "si": "- ගැඹුරු, ජලය හොඳින් බැස යන, කාබනික ද්‍රව්‍ය බහුල වැලි ලෝම පස.\n- සෙ.මී. 30–45ක් ගැඹුරට සී සා ජලාපවහන කාණු සාදන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Water according to soil moisture at first; after 2 months, once a week is usually enough.",
+        "si": "- මුලදී පසෙහි තෙතමනය අනුව ජලය දමන්න; මාස 2කට පසු සතියකට වරක් ජලය දැමීම සාමාන්‍යයෙන් ප්‍රමාණවත්‍ය."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Seed: 1 kg/ha for open-pollinated varieties, 500 g/ha for hybrids; about 40 g per 1 × 3 m nursery bed.\n- Use a sterilized, sunny nursery site where tomato-family crops were not grown before.\n- Transplant 25–30-day-old seedlings, about 15 cm tall.\n- Spacing: 60 × 45 cm (one plant per hill for hybrids, two for open-pollinated varieties). Hybrids at two per hill: 60 × 60 cm.",
+        "si": "- බීජ: විවෘත පරාගිත ප්‍රභේද හෙක්ටයාරයකට කි.ග්‍රෑ. 1, දෙමුහුන් ග්‍රෑම් 500; මීටර් 1 × 3 තවාන් පාත්තියකට ග්‍රෑම් 40ක් පමණ.\n- කලින් තක්කාලි කුලයේ බෝග වගා නොකළ, අව්ව වැටෙන, විෂබීජහරණය කළ තවානක් භාවිත කරන්න.\n- සෙ.මී. 15ක් පමණ උස, දින 25–30 වයසැති පැළ සිටුවන්න.\n- පරතරය: සෙ.මී. 60 × 45 (දෙමුහුන් - කුළුණකට පැළ 1, විවෘත පරාගිත - පැළ 2). දෙමුහුන් පැළ 2 බැගින් නම් සෙ.මී. 60 × 60."
+      },
+      {
+        "key": "fertilizer",
+        "en": "Urea / TSP / MOP (kg/ha):\n- Basal: – / 100 / 50\n- 2 weeks: 100 / – / –\n- 4 weeks: 125 / – / –\n- 8 weeks: 125 / – / 50\n- 12 weeks: 125 / – / –\n- 16 weeks: 125 / – / –\n- Use organic manure at the recommended rate. Avoid excess nitrogen: soft growth attracts insects.",
+        "si": "යූරියා / TSP / MOP (kg/ha):\n- මූලික පොහොර: – / 100 / 50\n- සති 2: 100 / – / –\n- සති 4: 125 / – / –\n- සති 8: 125 / – / 50\n- සති 12: 125 / – / –\n- සති 16: 125 / – / –\n- කාබනික පොහොර නිර්දේශිත ප්‍රමාණයට යොදන්න. අධික නයිට්‍රජන් මඟ හරින්න; මෘදු වර්ධනය කෘමීන් ආකර්ෂණය කරයි."
+      },
+      {
+        "key": "soil_testing",
+        "en": "- Basal phosphorus (TSP) and potassium (MOP) are best applied according to a soil test.\n- The Field Crops Research and Development Institute (FCRDI) offers soil testing with fertilizer advice.",
+        "si": "- මූලික පොස්පරස් (TSP) සහ පොටෑසියම් (MOP) පාංශු පරීක්ෂාවක් අනුව යෙදීම වඩාත් සුදුසුය.\n- ක්ෂේත්‍ර බෝග පර්‍යේෂණ හා සංවර්ධන ආයතනය (FCRDI) පොහොර උපදෙස් සහිත පාංශු පරීක්ෂා සේවාවක් සපයයි."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Use quality seed taken only from healthy mother plants.\n- Use a sterilized nursery on land without previous tomato-family crops.\n- Barrier crops and windbreaks reduce the insects that spread leaf curl.",
+        "si": "- නිරෝගී මව් ශාකවලින් පමණක් ලබා ගත් ගුණාත්මක බීජ භාවිත කරන්න.\n- කලින් තක්කාලි කුලයේ බෝග වගා නොකළ ඉඩමක විෂබීජහරණය කළ තවානක් භාවිත කරන්න.\n- බාධක බෝග සහ සුළං බාධක කොළ කොඩවීම පතුරුවන කෘමීන් අඩු කරයි."
+      },
+      {
+        "key": "pests",
+        "en": "Leaf curl complex: thrips, aphids, mites and whitefly (which spreads a virus) cause small, thick, boat-shaped leaves and stunted plants.\n- Avoid last season's chilli land or destroy the old crop's residues; use quality seed and plant on time.\n- Keep the field and its surroundings weed-free.\n- When insects first appear, spray plain water on both sides of the leaves and destroy them by hand.\n- Plant 2–3 rows of maize, sorghum or finger millet around the field or on the windward side; use coconut-frond or insect-proof net windbreaks.",
+        "si": "කොළ කොඩවීම: පැළ මැක්කන්, කූඩිත්තන්, මයිටාවන් සහ සුදු මැස්සන් (වෛරසයක් පතුරුවයි) නිසා පත්‍ර කුඩා, ඝන, ඔරු හැඩ වී පැළ කුරු වේ.\n- පසුගිය කන්නයේ මිරිස් වගා කළ ඉඩම් මඟ හරින්න, නැතහොත් පැරණි බෝග අපද්‍රව්‍ය විනාශ කරන්න; ගුණාත්මක බීජ භාවිත කර නියමිත කාලයට සිටුවන්න.\n- කෙත සහ අවට වල් රහිතව තබන්න.\n- කෘමීන් මුලින්ම දුටු විට පත්‍රවල දෙපැත්තටම සාමාන්‍ය ජලය ඉස අතින් විනාශ කරන්න.\n- කෙත වටා හෝ සුළං හමන පැත්තේ බඩ ඉරිඟු, සෝර්ගම් හෝ කුරක්කන් පේළි 2–3ක් සිටුවන්න; පොල් අතු හෝ කෘමි ආරක්ෂිත දැල් සුළං බාධක යොදන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Damping-off: use a sterilized, well-drained nursery and remove sick seedlings with their soil.\nAnthracnose: sunken grey-brown spots with rings of black dots on pods; worse in Maha. Take seed only from healthy plants.\nLeaf spot: keep the field and surroundings clean.\nBasal rot: sterilize the nursery, remove plants with their soil and improve drainage.\nShoot rot: check the crop in the morning; break off and destroy infected shoots early.\nBacterial wilt: sudden wilting; a cut stem oozes white in water.\n- Uproot plants with their soil, improve drainage, rotate crops and avoid land that had tomato-family crops last season.\n- Add plenty of organic manure and expose ploughed soil to strong sun for 2–3 weeks.\nVirus diseases (cucumber mosaic, veinal mottle, spotted wilt): mottled or ring-spotted leaves and stunting.\n- Remove weeds, do not grow chilli near cucurbits or tomato-family crops, use resistant varieties.\nNarrow-leaf disorder (on poorly drained paddy land): lengthen the irrigation interval and loosen the soil.",
+        "si": "දියමලන්කෑම: විෂබීජහරණය කළ, ජලය හොඳින් බැස යන තවානක් භාවිත කර රෝගී පැළ පස සමඟම ඉවත් කරන්න.\nඇන්ත්‍රැක්නෝස්: කරල්වල කළු තිත් වළලු සහිත ගිලුණු අළු-දුඹුරු ලප; මහ කන්නයේ වැඩිය. නිරෝගී ශාකවලින් පමණක් බීජ ගන්න.\nකොළ පුල්ලි රෝගය: කෙත සහ අවට පිරිසිදුව තබන්න.\nපාමුල කුණුවීම: තවාන විෂබීජහරණය කරන්න, පැළ පස සමඟම ඉවත් කරන්න, ජලාපවහනය වැඩි කරන්න.\nරිකිලි කුණුවීම: උදෑසන බෝගය පරීක්ෂා කර ආසාදිත රිකිලි කලින්ම කඩා විනාශ කරන්න.\nබැක්ටීරියා හිටුමැරීම: හදිසියේ මැලවීම; කැපූ කඳක් ජලයේ තැබූ විට සුදු ස්‍රාවයක් පිටවේ.\n- පැළ පස සමඟම ගලවන්න, ජලාපවහනය වැඩි කරන්න, බෝග මාරුව කරන්න, පසුගිය කන්නයේ තක්කාලි කුලයේ බෝග වගා කළ ඉඩම් මඟ හරින්න.\n- කාබනික පොහොර බහුලව යොදා, සී සෑ පස සති 2–3ක් තද අව්වට නිරාවරණය කරන්න.\nවෛරස් රෝග (පිපිඤ්ඤා විචිත්‍ර, නාරටි පෑදීම, පුල්ලි මැලවීම): විචිත්‍ර හෝ වළලු ලප සහිත පත්‍ර සහ කුරු වීම.\n- වල් ඉවත් කරන්න, කැකිරි කුලයේ හෝ තක්කාලි කුලයේ බෝග අසල මිරිස් වගා නොකරන්න, ප්‍රතිරෝධී ප්‍රභේද භාවිත කරන්න.\nපත්‍ර සිහින්වීමේ අසාමාන්‍යතාව (ජලය බැස නොයන කුඹුරු ඉඩම්වල): ජලය දැමීමේ පරතරය දීර්ඝ කර පස ලිහිල් කරන්න."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- First picking 70–80 days after planting.\n- Yield: green chilli 12–15 t/ha, dry chilli 3–4 t/ha, hybrids 30–35 t/ha.\n- Dry chilli: pick red or three-quarters-red pods, heap them for 2 days in a ventilated room, then sun-dry for 4–5 days. Re-dry from time to time if storing long.",
+        "si": "- සිටවා දින 70–80කින් පළමු අස්වැන්න.\n- අස්වැන්න: අමු මිරිස් හෙක්ටයාරයකට ටොන් 12–15, වියළි මිරිස් ටොන් 3–4, දෙමුහුන් ටොන් 30–35.\n- වියළි මිරිස්: රතු හෝ හතරෙන් තුනක් රතු වූ කරල් නෙලා, වාතාශ්‍රය ඇති කාමරයක දින 2ක් ගොඩගසා, දින 4–5ක් අව්වේ වියළන්න. දිගු කලක් ගබඩා කරන්නේ නම් වරින් වර නැවත වියළන්න."
+      },
+      {
+        "key": "other",
+        "en": "- Varieties: MI 2, KA 2 (suits Yala), MI Green, Galkiriyagama selection, MI Varaniya 1 (low-country wet zone, home gardens), MI CH 03 (export), MI PC 01 (Eastern Province), hybrids MI CH HY 01 and MI CH HY 02.\n- The full DOA guide is published in Sinhala.",
+        "si": "- ප්‍රභේද: MI 2, KA 2 (යලට සුදුසුය), MI ග්‍රීන්, ගල්කිරියාගම තේරීම, MI වරණිය 1 (පහතරට තෙත් කලාපය, ගෙවතු), MI CH 03 (අපනයනය), MI PC 01 (නැගෙනහිර පළාත), දෙමුහුන් MI CH HY 01 සහ MI CH HY 02.\n- කෘෂිකර්ම දෙපාර්තමේන්තුවේ සම්පූර්ණ මාර්ගෝපදේශය සිංහලෙන් ඇත."
+      }
+    ]
+  },
+  {
+    "id": "lime",
+    "source_url": "https://doa.gov.lk/frdi-crops/",
+    "sections": [
+      {
+        "key": "other",
+        "en": "- The Department of Agriculture has not yet published a cultivation guide for lime (acid lime) on its website, so this app does not give one.\n- For advice, contact the Fruit Research and Development Institute (FRDI) or your area Agriculture Instructor.",
+        "si": "- කෘෂිකර්ම දෙපාර්තමේන්තුව දෙහි වගාව සඳහා මාර්ගෝපදේශයක් තවම එහි වෙබ් අඩවියේ පළ කර නැති බැවින්, මෙම යෙදුමේ එය ඇතුළත් කර නැත.\n- උපදෙස් සඳහා පළතුරු පර්‍යේෂණ හා සංවර්ධන ආයතනය (FRDI) හෝ ඔබේ ප්‍රදේශයේ කෘෂිකර්ම උපදේශක අමතන්න."
+      }
+    ]
+  },
+  {
+    "id": "gotukola",
+    "source_url": "https://doa.gov.lk/hordi-crop-gotukola/",
+    "source_url_si": "https://doa.gov.lk/sinhala-hordi-crop-gotukola/",
+    "source_url_ta": "https://doa.gov.lk/tamil-hordi-crop-gotukola/",
+    "sections": [
+      {
+        "key": "area_season",
+        "en": "- Best in the low-country wet zone; can be grown anywhere with irrigation.",
+        "si": "- පහතරට තෙත් කලාපයට වඩාත් සුදුසුය; ජල සම්පාදනය ඇත්නම් ඕනෑම තැනක වගා කළ හැක."
+      },
+      {
+        "key": "soil",
+        "en": "- Well-drained lowland, pH 6–7.\n- Make raised or sunken beds depending on drainage, with a fine tilth.",
+        "si": "- ජලය හොඳින් බැස යන පහත් බිම්, pH 6–7.\n- ජලාපවහනය අනුව උස් හෝ ගිලුණු පාත්ති සියුම් පසින් සකසන්න."
+      },
+      {
+        "key": "water",
+        "en": "- Irrigate to keep the soil moist, but avoid waterlogging.",
+        "si": "- පස තෙතමනයෙන් තබා ගැනීමට ජලය සපයන්න; නමුත් ජලය රැඳීමට ඉඩ නොදෙන්න."
+      },
+      {
+        "key": "nursery_planting",
+        "en": "- Plant half-mature, healthy rooted runners; cut off their leaves 2–3 days before taking them.\n- Runners per 100 m²: 5000–7500 for large-leaf types, 9000–10000 for medium-leaf types.\n- Mix organic manure into moist soil before planting; cover the beds with straw or cadjan so they do not dry out.\n- Spacing: large-leaf 20 × 20 cm, medium-leaf 15 × 15 cm.",
+        "si": "- අර්ධ මේරූ, නිරෝගී, මුල් සහිත වැල් සිටුවන්න; ගැනීමට දින 2–3කට පෙර ඒවායේ පත්‍ර කපා දමන්න.\n- වර්ග මීටර් 100කට වැල්: විශාල පත්‍ර වර්ග 5000–7500, මධ්‍යම පත්‍ර වර්ග 9000–10000.\n- සිටුවීමට පෙර තෙත් පසට කාබනික පොහොර මිශ්‍ර කරන්න; පාත්ති වියළී නොයන සේ පිදුරු හෝ පොල් අතුවලින් වසන්න.\n- පරතරය: විශාල පත්‍ර සෙ.මී. 20 × 20, මධ්‍යම පත්‍ර සෙ.මී. 15 × 15."
+      },
+      {
+        "key": "fertilizer",
+        "en": "- Organic manure: 1 t per 1000 m² (cattle, poultry or compost; poultry manure is common).\nUrea / TSP / MOP (kg per 1000 m²):\n- Basal (2 days before planting): 9.0 / 13.5 / 10.0\n- 4 weeks: 9.0 / – / –\n- After every harvest: 4.5 / – / 1.5\n- Every 6 months: – / 6.5 / –\n- Avoid too much nitrogen: it increases leaf diseases.",
+        "si": "- කාබනික පොහොර: වර්ග මීටර් 1000කට ටොන් 1 (ගොම, කුකුළු පොහොර හෝ කොම්පෝස්ට්; කුකුළු පොහොර බහුලව භාවිත වේ).\nයූරියා / TSP / MOP (වර්ග මීටර් 1000කට කි.ග්‍රෑ.):\n- මූලික පොහොර (සිටුවීමට දින 2කට පෙර): 9.0 / 13.5 / 10.0\n- සති 4: 9.0 / – / –\n- සෑම අස්වැන්නකටම පසු: 4.5 / – / 1.5\n- මාස 6කට වරක්: – / 6.5 / –\n- අධික නයිට්‍රජන් මඟ හරින්න; එය පත්‍ර රෝග වැඩි කරයි."
+      },
+      {
+        "key": "protection_seed_health",
+        "en": "- Always replant with healthy runners from disease-free beds.\n- Rotate crops and keep drainage good.",
+        "si": "- සැමවිටම රෝග රහිත පාත්තිවලින් ලබා ගත් නිරෝගී වැල් නැවත සිටුවන්න.\n- බෝග මාරුව කර හොඳ ජලාපවහනයක් පවත්වා ගන්න."
+      },
+      {
+        "key": "diseases",
+        "en": "Brown leaf spot and rust: red or purplish-brown spots on leaves, or rust spots under the leaves; stalks become brittle.\n- If it is spreading, harvest early and burn the diseased parts.\n- Avoid too much nitrogen, rotate crops and replant with healthy runners.\nBacterial wilt: leaves turn brown and rot; the cut base oozes in water. There is no chemical cure.\n- Remove sick plants with their soil; in paddy fields, do not let water flow from sick rows to healthy rows.\n- Improve drainage, use organic (poultry) manure, rotate with sweet potato, kangkung or mukunuwenna, and replant with clean runners.\nVirus diseases (CMV, potyvirus): yellow-green mottling, small leaves and stunting; spread by aphids and infected cuttings.\n- Pull out and burn infected plants; use healthy runners.\nRoot rot: patches of rotting plants with white fungal threads at the base. Ask your Agriculture Instructor for advice.",
+        "si": "දුඹුරු පුල්ලි රෝගය සහ මළකඩ රෝගය: පත්‍රවල රතු හෝ දම් පැහැති දුඹුරු ලප, නැතහොත් පත්‍ර යට මළකඩ ලප; නටු බිඳෙන සුළු වේ.\n- පැතිරෙමින් පවතී නම් කලින් අස්වනු නෙලා රෝගී කොටස් පුළුස්සන්න.\n- අධික නයිට්‍රජන් මඟ හරින්න, බෝග මාරුව කරන්න, නිරෝගී වැල් නැවත සිටුවන්න.\nබැක්ටීරියා හිටු මැරීම: පත්‍ර දුඹුරු වී කුණු වේ; කැපූ පාමුල ජලයේ තැබූ විට ස්‍රාවයක් පිටවේ. රසායනික ප්‍රතිකාරයක් නැත.\n- රෝගී පැළ පස සමඟම ඉවත් කරන්න; කුඹුරුවල රෝගී පේළිවල සිට නිරෝගී පේළිවලට ජලය ගලා යාමට ඉඩ නොදෙන්න.\n- ජලාපවහනය වැඩි කරන්න, කාබනික (කුකුළු) පොහොර යොදන්න, බතල, කංකුං හෝ මුකුණුවැන්න සමඟ මාරු කරන්න, පිරිසිදු වැල් නැවත සිටුවන්න.\nවෛරස් රෝග (පිපිඤ්ඤා විචිත්‍ර වෛරසය, පොටි වෛරසය): කහ-කොළ විචිත්‍ර රටාව, කුඩා පත්‍ර, කුරු වීම; කූඩිත්තන් සහ ආසාදිත වැල් මගින් පැතිරේ.\n- ආසාදිත පැළ ගලවා පුළුස්සන්න; නිරෝගී වැල් භාවිත කරන්න.\nමුල් කුණු වීමේ රෝගය: පාමුල සුදු දිලීර කෙඳි සහිතව පැළ කොටස් වශයෙන් කුණු වේ. උපදෙස් සඳහා කෘෂිකර්ම උපදේශකගෙන් විමසන්න."
+      },
+      {
+        "key": "organic",
+        "en": "- For organic farms and home gardens, DOA recommends the biological fungicide Trichoderma asperellum against leaf spot and rust: dip runners before planting and spray weekly, following the product instructions.\n- Do not use chemical fungicides where Trichoderma is used.\n- Poultry manure and good drainage also reduce bacterial wilt.",
+        "si": "- කාබනික වගා සහ ගෙවතු සඳහා, පත්‍ර පුල්ලි සහ මළකඩ රෝගවලට එරෙහිව ට්‍රයිකොඩර්මා ඇස්පෙරලම් ජෛව දිලීරනාශකය කෘෂිකර්ම දෙපාර්තමේන්තුව නිර්දේශ කරයි: සිටුවීමට පෙර වැල් එහි ගිල්වා, නිෂ්පාදන උපදෙස් අනුව සතිපතා ඉසින්න.\n- ට්‍රයිකොඩර්මා භාවිත කරන තැන රසායනික දිලීරනාශක භාවිත නොකරන්න.\n- කුකුළු පොහොර සහ හොඳ ජලාපවහනය බැක්ටීරියා හිටු මැරීමද අඩු කරයි."
+      },
+      {
+        "key": "harvest_postharvest",
+        "en": "- First harvest within 100 days of planting; the bed keeps producing for 2–3 years.\n- Apply fertilizer after every harvest.\n- Yield: about 1000–1250 kg per ¼ acre.",
+        "si": "- සිටවා දින 100ක් ඇතුළත පළමු අස්වැන්න; පාත්තිය අවුරුදු 2–3ක් අස්වැන්න ලබා දෙයි.\n- සෑම අස්වැන්නකටම පසු පොහොර යොදන්න.\n- අස්වැන්න: අක්කර ¼කට කි.ග්‍රෑ. 1000–1250ක් පමණ."
+      },
+      {
+        "key": "other",
+        "en": "- Types: bush and vine. Vine types: large-leaf (Giant), medium-leaf (Meerigama selection, the main commercial and best-tasting type) and small-leaf (Wel gotukola).",
+        "si": "- වර්ග: පඳුරු සහ වැල්. වැල් වර්ග: විශාල පත්‍ර (යෝධ ගොටුකොළ), මධ්‍යම පත්‍ර (මීරිගම තේරීම - ප්‍රධාන වාණිජ හා වඩාත් රසවත් වර්ගය) සහ කුඩා පත්‍ර (වෙල් ගොටුකොළ)."
+      }
+    ]
+  }
+]

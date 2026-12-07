@@ -1,7 +1,8 @@
 import type { ImageSourcePropType } from 'react-native';
-import type { Vegetable } from './shared';
+import type { CropGuide, Vegetable } from './shared';
 import bundledPrices from '../../public/data/prices.json';
 import bundledMeta from '../../public/data/meta.json';
+import bundledGuides from '../../public/data/crop_guides.json';
 
 export interface PriceMeta {
   report_date?: string;
@@ -21,6 +22,7 @@ export const SITE_URL: string | null = process.env.EXPO_PUBLIC_SITE_URL ?? null;
 // Copy of the published JSON at build time, shown until (or if) the live fetch succeeds
 export const BUNDLED_VEGETABLES = bundledPrices as Vegetable[];
 export const BUNDLED_META = bundledMeta as PriceMeta;
+export const BUNDLED_GUIDES = bundledGuides as CropGuide[];
 
 export async function fetchPublishedPrices(): Promise<{ vegetables: Vegetable[] | null; meta: PriceMeta | null }> {
   const [res, metaRes] = await Promise.all([
@@ -34,6 +36,13 @@ export async function fetchPublishedPrices(): Promise<{ vegetables: Vegetable[] 
   }
   const meta = metaRes.ok ? ((await metaRes.json()) as PriceMeta) : null;
   return { vegetables, meta };
+}
+
+export async function fetchCropGuides(): Promise<CropGuide[] | null> {
+  const res = await fetch(`${DATA_BASE_URL}/crop_guides.json?t=${Date.now()}`);
+  if (!res.ok) return null;
+  const data = await res.json();
+  return Array.isArray(data) && data.length > 0 ? data : null;
 }
 
 // The web app serves /images/* from public/; the app bundles the same files

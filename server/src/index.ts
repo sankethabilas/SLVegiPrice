@@ -34,6 +34,11 @@ app.get('/api/data/meta.json', async (_req, res) => {
   res.json(doc.meta);
 });
 
+// Seeded from public/data/crop_guides.json by `npm run seed:guides`
+app.get('/api/data/crop_guides.json', async (_req, res) => {
+  res.json(await db.collection('crop_guides').find({}, { projection: { _id: 0 } }).toArray());
+});
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Auth server on http://localhost:${PORT} (Google sign-in ${googleEnabled ? 'on' : 'off'})`);
 });
