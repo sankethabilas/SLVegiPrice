@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Vegetable, Language } from '../types';
 import { formatPrice } from '../utils/formatters';
 import { LineChart, Calendar, TrendingUp, TrendingDown, Info, X } from 'lucide-react';
@@ -15,8 +15,6 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
   language,
   onClose
 }) => {
-  const [timeRange, setTimeRange] = useState<'7d' | '30d'>('7d');
-
   // Calculate high, low, avg
   const prices = vegetable.history.map(h => h.price);
   const minPrice = Math.min(...prices);
@@ -57,26 +55,10 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
         {/* Time Selector Pills */}
         <div className="flex items-center gap-2 bg-slate-100 dark:bg-slate-800 p-1.5 rounded-2xl border border-slate-200 dark:border-slate-700">
           <Calendar className="w-4 h-4 text-emerald-600 dark:text-emerald-400 ml-1" />
-          <button
-            onClick={() => setTimeRange('7d')}
-            className={`px-3 py-1 text-xs font-bold rounded-xl transition-all ${
-              timeRange === '7d'
-                ? 'bg-emerald-600 text-white shadow-md'
-                : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
-            }`}
-          >
-            දින 7 (Last 7 Days)
-          </button>
-          <button
-            onClick={() => setTimeRange('30d')}
-            className={`px-3 py-1 text-xs font-bold rounded-xl transition-all ${
-              timeRange === '30d'
-                ? 'bg-emerald-600 text-white shadow-md'
-                : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
-            }`}
-          >
-            දින 30 (Last 30 Days)
-          </button>
+          {/* TODO: add a 30-day range once longer history is published (plan Phase 2) */}
+          <span className="px-3 py-1 text-xs font-bold rounded-xl bg-emerald-600 text-white shadow-md">
+            පසුගිය දින {vegetable.history.length} (Last {vegetable.history.length} Days)
+          </span>
         </div>
       </div>
 
@@ -163,7 +145,7 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
       </div>
 
       <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 flex items-center justify-between font-sinhala">
-        <span>* HARTI සහ කෘෂිකර්ම දෙපාර්තමේන්තුවේ දෛනික තොග මිල වාර්තා ඇසුරිනි.</span>
+        <span>* දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානයේ (නැතහොත් HARTI) දෛනික සාමාන්‍ය තොග මිල ඇසුරිනි.</span>
         {onClose && (
           <button
             onClick={onClose}

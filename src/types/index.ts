@@ -92,3 +92,24 @@ export interface ShoppingItem {
   quantity: number;
   pricePerUnit: number;
 }
+
+// Crop guide sections, in display order. Text is written from Dept. of Agriculture recommendations
+export const GUIDE_SECTION_KEYS = [
+  'area_season', 'soil', 'water', 'nursery_planting', 'fertilizer', 'protection_seed_health',
+  'pests', 'diseases', 'harvest_postharvest', 'soil_testing', 'seed_production', 'organic', 'other'
+] as const;
+export type GuideSectionKey = typeof GUIDE_SECTION_KEYS[number];
+
+export interface GuideSection {
+  key: GuideSectionKey;
+  en: string;
+  si: string;
+}
+
+export interface CropGuide {
+  id: string; // = Vegetable.id
+  source_url: string;
+  source_url_si?: string;
+  source_url_ta?: string;
+  sections: GuideSection[];
+}

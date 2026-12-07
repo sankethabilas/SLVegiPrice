@@ -11,6 +11,10 @@ export default defineConfig({
   },
   server: {
     port: 3000,
-    host: true
+    host: true,
+    // Auth API (server/) on the same origin in dev, so its session cookie is first-party
+    proxy: {
+      '/api': 'http://localhost:4000'
+    }
   }
 });

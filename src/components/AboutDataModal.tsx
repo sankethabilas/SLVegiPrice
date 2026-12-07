@@ -48,10 +48,10 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({
           <div className="bg-emerald-50 dark:bg-slate-800/80 p-4 rounded-2xl border border-emerald-200 dark:border-slate-700 space-y-2">
             <div className="flex items-center gap-2 font-bold text-sm text-emerald-800 dark:text-emerald-300">
               <RefreshCw className="w-4 h-4" />
-              <span>පැයක් පාසා යාවත්කාලීන වන ආකාරය (Hourly Cadence):</span>
+              <span>යාවත්කාලීන වන ආකාරය (Update Schedule):</span>
             </div>
             <p className="leading-relaxed">
-              රාජ්‍ය ආයතනික දත්ත මූලාශ්‍ර (HARTI, කෘෂිකර්ම දෙපාර්තමේන්තුව ආදිය) සාමාන්‍යයෙන් දිනකට වරක් නව මිල වාර්තා නිකුත් කරයි. අපගේ සේවාදායකයන් පැයක් පාසා මෙම සියලු මූලාශ්‍ර පරික්ෂා කරමින් නව වාර්තා ප්‍රකාශයට පත් වූ සැනින් පද්ධතියට එක් කරයි. මීට අමතරව පරිශීලකයින්ගේ සජීවී වාර්තා (Spot Prices) මගින් සජීවී මිල නිරීක්ෂණය කෙරේ.
+              නිල මූලාශ්‍ර (දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානය සහ HARTI) දිනකට වරක් නව තොග මිල නිකුත් කරයි. අපගේ ස්වයංක්‍රීය පද්ධතිය දිනපතා පෙ.ව. 6:00 සහ ප.ව. 6:00 (ශ්‍රී ලංකා වේලාව) මෙම මූලාශ්‍ර පරීක්ෂා කර නවතම මිල ප්‍රකාශයට පත් කරයි. දින 3 කට වඩා පැරණි මිල ඇති වෙළඳපොලවල් පෙන්වනු නොලැබේ. සල්ලර මිල යනු තොග මිල × 1.25 ලෙස ගණනය කළ ඇස්තමේන්තුවකි.
             </p>
           </div>
 

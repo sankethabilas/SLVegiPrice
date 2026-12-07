@@ -1,4 +1,4 @@
-import { Market, Vegetable, UserReport, Category } from '../types';
+import { Market, Vegetable, Category } from '../types';
 
 export const MARKETS: Market[] = [
   {
@@ -1900,65 +1900,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date_si": "දෙසැම්බර් 4"
       }
     ]
-  }
-];
-
-export const INITIAL_USER_REPORTS: UserReport[] = [
-  {
-    id: 'rep-1',
-    vegetable_id: 'tomato',
-    vegetable_name_si: 'තක්කාලි',
-    market_id: 'meegoda',
-    market_name_si: 'මීගොඩ ආර්ථික මධ්‍යස්ථානය',
-    price: 310,
-    unit: '1 kg',
-    reporter_type: 'shopper',
-    reporter_name: 'සුනිල් ප්‍රනාන්දු',
-    timestamp: 'මිනිත්තු 18 කට පෙර',
-    verified: true,
-    upvotes: 14
-  },
-  {
-    id: 'rep-2',
-    vegetable_id: 'carrot',
-    vegetable_name_si: 'කැරට්',
-    market_id: 'peliyagoda',
-    market_name_si: 'පෑලියගොඩ මැනිං වෙළඳපොල',
-    price: 275,
-    unit: '1 kg',
-    reporter_type: 'vendor',
-    reporter_name: 'සරත් වෙළඳසැල (පිටකොටුව)',
-    timestamp: 'මිනිත්තු 42 කට පෙර',
-    verified: true,
-    upvotes: 29
-  },
-  {
-    id: 'rep-3',
-    vegetable_id: 'green_chilli',
-    vegetable_name_si: 'අමු මිරිස්',
-    market_id: 'dambulla',
-    market_name_si: 'දඹුල්ල ආර්ථික මධ්‍යස්ථානය',
-    price: 510,
-    unit: '1 kg',
-    reporter_type: 'farmer',
-    reporter_name: 'කරුණාරත්න (ගොවි)',
-    timestamp: 'පැයකට පෙර',
-    verified: true,
-    upvotes: 8
-  },
-  {
-    id: 'rep-4',
-    vegetable_id: 'beans',
-    vegetable_name_si: 'බෝංචි',
-    market_id: 'kandy',
-    market_name_si: 'මහනුවර මධ්‍යම වෙළඳපොල',
-    price: 330,
-    unit: '1 kg',
-    reporter_type: 'shopper',
-    reporter_name: 'නිමාලි පෙරේරා',
-    timestamp: 'පැය 2 කට පෙර',
-    verified: true,
-    upvotes: 5
   }
 ];
 

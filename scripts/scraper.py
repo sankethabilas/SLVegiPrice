@@ -16,7 +16,7 @@ Dependencies:
     pip install requests pymongo python-dotenv
 
 Usage:
-    python scripts/scraper.py [--dry-run] [--source mock|auto] [--seed]
+    python scripts/scraper.py [--dry-run] [--source mock|auto]
 """
 
 import os
@@ -30,7 +30,8 @@ from typing import List, Dict, Any, Optional
 import requests
 from dotenv import load_dotenv
 
-# Load environment variables
+# Load environment variables. server/.env goes first so its Atlas URI wins over any localhost URI in the root .env
+load_dotenv(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "server", ".env"))
 load_dotenv()
 
 # Configure Logging
@@ -42,7 +43,7 @@ logging.basicConfig(
 logger = logging.getLogger("SLVegiPriceScraper")
 
 # Configuration & MongoDB URI
-MONGODB_URI = os.getenv("MONGODB_URI", "mongodb://localhost:27017")
+MONGODB_URI = os.getenv("MONGODB_URI")
 DB_NAME = os.getenv("MONGODB_DB_NAME", "sl_vegi_price")
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -244,10 +245,13 @@ class VegetablePriceScraper:
         self.fallback_histories: Dict[str, List[Dict[str, Any]]] = {}
         self.market_dates: Dict[str, str] = {}
         self.report_date: Optional[str] = None
+        if not MONGODB_URI:
+            logger.warning("MONGODB_URI is not set. Proceeding with frontend sync mode.")
+            self.dry_run = True
         if not self.dry_run:
             try:
                 from pymongo import MongoClient
-                self.client = MongoClient(MONGODB_URI, serverSelectionTimeoutMS=2000)
+                self.client = MongoClient(MONGODB_URI, serverSelectionTimeoutMS=10000)
                 self.client.admin.command('ping')
                 self.db = self.client[DB_NAME]
                 logger.info(f"Connected successfully to MongoDB database: {DB_NAME}")
@@ -310,6 +314,7 @@ class VegetablePriceScraper:
             prev_avg = history[-2]["price"] if len(history) >= 2 else p_avg
             snapshots.append({
                 "reported_at": datetime.now(timezone.utc),
+                "date": report_date,
                 "meta": {
                     "vegetable_id": v["id"],
                     "market_id": "dambulla",
@@ -364,6 +369,7 @@ class VegetablePriceScraper:
                 prev_avg = float((crop.get("previous") or {}).get("price") or p_avg)
                 snapshots.append({
                     "reported_at": datetime.now(timezone.utc),
+                    "date": latest_date,
                     "meta": {
                         "vegetable_id": v["id"],
                         "market_id": m["id"],
@@ -430,17 +436,41 @@ class VegetablePriceScraper:
         return snapshots
 
     def save_snapshots_to_db(self, snapshots: List[Dict[str, Any]]) -> int:
-        """Saves price snapshots to MongoDB time-series collection 'price_snapshots'."""
+        """Upserts price snapshots into 'price_snapshots', one row per vegetable, market and report date."""
         if not snapshots or self.dry_run or self.db is None:
             return 0
 
         try:
-            coll = self.db["price_snapshots"]
-            res = coll.insert_many(snapshots)
-            return len(res.inserted_ids)
+            from pymongo import UpdateOne
+            ops = []
+            for snap in snapshots:
+                # Mock snapshots carry no report date; they belong to today
+                doc = {**snap, "date": snap.get("date") or datetime.now(SL_TZ).strftime("%Y-%m-%d")}
+                key = {"meta.vegetable_id": doc["meta"]["vegetable_id"], "meta.market_id": doc["meta"]["market_id"], "date": doc["date"]}
+                ops.append(UpdateOne(key, {"$set": doc}, upsert=True))
+            res = self.db["price_snapshots"].bulk_write(ops, ordered=False)
+            return res.upserted_count + res.modified_count
         except Exception as e:
             logger.error(f"Failed to insert snapshots into MongoDB: {e}")
             return 0
+
+    def save_published_to_db(self, vegetables: List[Dict[str, Any]], meta: Dict[str, Any]):
+        """Upserts the catalog and the published prices.json/meta.json bundle the server's /api/data serves."""
+        if self.dry_run or self.db is None:
+            return
+
+        try:
+            from pymongo import UpdateOne
+            self.db["vegetables"].bulk_write([UpdateOne({"id": v["id"]}, {"$set": v}, upsert=True) for v in VEGETABLE_CATALOG])
+            self.db["markets"].bulk_write([UpdateOne({"id": m["id"]}, {"$set": m}, upsert=True) for m in MARKETS])
+            self.db["published_prices"].replace_one(
+                {"_id": meta["report_date"]},
+                {"vegetables": vegetables, "meta": meta, "updated_at": datetime.now(timezone.utc)},
+                upsert=True
+            )
+            logger.info(f"Saved published prices for {meta['report_date']} to MongoDB")
+        except Exception as e:
+            logger.error(f"Failed to save published prices to MongoDB: {e}")
 
     def update_frontend_mock_data(self, snapshots: List[Dict[str, Any]]):
         """
@@ -531,15 +561,18 @@ class VegetablePriceScraper:
             json.dump(full_vegetables, f, ensure_ascii=False, indent=2)
         logger.info(f"Saved JSON bundle to {PUBLIC_JSON_PATH}")
 
+        meta = {
+            "updated_at": now.isoformat(timespec="seconds"),
+            "report_date": report_date,
+            "label_si": time_str,
+            "source": "Dambulla DEC, HARTI via GoviSaviya" if self.market_dates else "mock",
+            "markets": self.market_dates
+        }
         with open(PUBLIC_META_PATH, "w", encoding="utf-8") as f:
-            json.dump({
-                "updated_at": now.isoformat(timespec="seconds"),
-                "report_date": report_date,
-                "label_si": time_str,
-                "source": "Dambulla DEC, HARTI via GoviSaviya" if self.market_dates else "mock",
-                "markets": self.market_dates
-            }, f, ensure_ascii=False, indent=2)
+            json.dump(meta, f, ensure_ascii=False, indent=2)
         logger.info(f"Saved metadata to {PUBLIC_META_PATH}")
+
+        self.save_published_to_db(full_vegetables, meta)
 
         # Update src/data/mockData.ts content
         try:
@@ -566,7 +599,6 @@ def main():
     parser = argparse.ArgumentParser(description="SLVegiPrice Daily Vegetable Price Scraper")
     parser.add_argument("--dry-run", action="store_true", help="Run without inserting into MongoDB")
     parser.add_argument("--source", choices=["mock", "auto"], default="auto", help="Data source option")
-    parser.add_argument("--seed", action="store_true", help="Seed static vegetables and markets metadata")
     args = parser.parse_args()
 
     scraper = VegetablePriceScraper(dry_run=args.dry_run)

@@ -10,7 +10,7 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ language, onOpenAbout }) => {
   return (
-    <footer className="bg-emerald-950 text-emerald-200/90 py-10 px-4 border-t border-emerald-800 font-sinhala">
+    <footer className="bg-emerald-950 text-emerald-200/90 py-10 pb-[calc(2.5rem+env(safe-area-inset-bottom))] px-4 border-t border-emerald-800 font-sinhala">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
         
         {/* Brand & Provenance Note */}

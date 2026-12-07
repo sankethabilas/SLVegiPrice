@@ -1,4 +1,42 @@
 // Formatting utilities for Sri Lanka Vegetable Price Web App
+import { Language, PriceRecord, Vegetable } from '../types';
+import { t } from './translations';
+
+function median(values: number[]): number {
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  const value = sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+  return Math.round(value * 100) / 100;
+}
+
+// Price shown for a vegetable: the chosen market's record, or for 'all' the median across markets.
+// Returns undefined when the chosen market has no price for this vegetable.
+export function getDisplayPrice(veg: Vegetable, marketId: string, language: string = 'si'): PriceRecord | undefined {
+  if (marketId !== 'all') {
+    return veg.prices.find(p => p.market_id === marketId);
+  }
+  if (veg.prices.length <= 1) return veg.prices[0];
+
+  const label = t('median_of_markets', language as Language).replace('{n}', String(veg.prices.length));
+  return {
+    ...veg.prices[0],
+    market_id: 'all',
+    market_name_si: label,
+    market_name_en: label,
+    price_min: median(veg.prices.map(p => p.price_min)),
+    price_max: median(veg.prices.map(p => p.price_max)),
+    price_avg: median(veg.prices.map(p => p.price_avg)),
+    price_retail_avg: median(veg.prices.map(p => p.price_retail_avg)),
+    prev_day_avg: median(veg.prices.map(p => p.prev_day_avg)),
+    source_name: [...new Set(veg.prices.map(p => p.source_name))].join(', ')
+  };
+}
+
+// Whole days between an ISO date (YYYY-MM-DD) and today in Sri Lanka time
+export function daysSince(isoDate: string): number {
+  const todaySL = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+  return Math.round((Date.parse(todaySL) - Date.parse(isoDate)) / 86400000);
+}
 
 export function formatPrice(amount: number, language: string = 'si'): string {
   const formatted = amount.toFixed(2);

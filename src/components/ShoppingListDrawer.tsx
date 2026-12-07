@@ -2,8 +2,9 @@ import React, { useState } from 'react';
 import { ShoppingItem, Language, Market } from '../types';
 import { MARKETS } from '../data/mockData';
 import { formatPrice } from '../utils/formatters';
-import { ShoppingBag, Plus, Minus, Trash2, Printer, Check, X, Calculator } from 'lucide-react';
+import { ShoppingBag, Plus, Minus, Trash2, Printer, Check, X, Calculator, Share2 } from 'lucide-react';
 import { t } from '../utils/translations';
+import { isNative, shareText } from '../utils/native';
 
 interface ShoppingListDrawerProps {
   isOpen: boolean;
@@ -31,8 +32,16 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
   const totalCost = items.reduce((sum, item) => sum + (item.quantity * item.pricePerUnit), 0);
   const selectedMarket = MARKETS.find(m => m.id === selectedMarketId) || MARKETS[0];
 
+  // The app WebView cannot print, so the native app shares the list as text instead
   const handlePrint = () => {
-    window.print();
+    if (!isNative) {
+      window.print();
+      return;
+    }
+    const lines = items.map(item =>
+      `• ${item.name_si} – ${item.quantity} ${item.unit} × ${formatPrice(item.pricePerUnit, language)} = ${formatPrice(item.quantity * item.pricePerUnit, language)}`
+    );
+    shareText(`🛒 *${t('shopping_title', language)}* (${selectedMarket.name_si})\n${lines.join('\n')}\n💰 ${t('est_total', language)}: ${formatPrice(totalCost, language)}`);
   };
 
   return (
@@ -40,7 +49,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
       <div className="w-full max-w-md bg-white dark:bg-slate-900 text-slate-900 dark:text-white h-full shadow-2xl flex flex-col justify-between overflow-y-auto animate-in slide-in-from-right duration-300">
         
         {/* Top Bar */}
-        <div className="p-4 bg-emerald-900 text-white flex items-center justify-between border-b border-emerald-800">
+        <div className="p-4 pt-[calc(1rem+env(safe-area-inset-top))] bg-emerald-900 text-white flex items-center justify-between border-b border-emerald-800">
           <div className="flex items-center gap-2.5">
             <div className="p-2 bg-emerald-800 rounded-xl">
               <ShoppingBag className="w-5 h-5 text-amber-400" />
@@ -128,7 +137,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
 
         {/* Footer & Total */}
         {items.length > 0 && (
-          <div className="p-4 bg-slate-100 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 space-y-3 font-sinhala">
+          <div className="p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] bg-slate-100 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 space-y-3 font-sinhala">
             <div className="bg-emerald-900 text-white rounded-2xl p-4 flex justify-between items-center shadow-lg">
               <div>
                 <span className="text-xs text-emerald-300 block">{t('est_total', language)}:</span>
@@ -140,8 +149,8 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
                 onClick={handlePrint}
                 className="bg-amber-500 hover:bg-amber-600 text-emerald-950 px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 shadow"
               >
-                <Printer className="w-4 h-4" />
-                <span>මුද්‍රණය</span>
+                {isNative ? <Share2 className="w-4 h-4" /> : <Printer className="w-4 h-4" />}
+                <span>{isNative ? 'බෙදාගන්න' : 'මුද්‍රණය'}</span>
               </button>
             </div>
 
