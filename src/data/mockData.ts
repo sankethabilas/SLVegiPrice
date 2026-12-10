@@ -159,7 +159,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -173,7 +173,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "nuwaraeliya",
@@ -187,7 +187,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -215,7 +215,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -229,7 +229,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -257,7 +257,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -334,7 +334,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -348,7 +348,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "nuwaraeliya",
@@ -362,7 +362,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -390,7 +390,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -404,7 +404,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -432,7 +432,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -509,7 +509,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -523,7 +523,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "nuwaraeliya",
@@ -537,7 +537,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -565,7 +565,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -579,7 +579,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -607,7 +607,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -684,7 +684,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -698,7 +698,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "nuwaraeliya",
@@ -712,7 +712,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -740,7 +740,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -754,7 +754,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -782,7 +782,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -859,7 +859,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -873,7 +873,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -901,7 +901,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -915,7 +915,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -1006,7 +1006,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -1020,7 +1020,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -1048,7 +1048,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -1062,7 +1062,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -1153,7 +1153,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -1167,7 +1167,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "nuwaraeliya",
@@ -1181,7 +1181,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -1209,7 +1209,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -1223,7 +1223,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -1251,7 +1251,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -1328,7 +1328,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -1342,7 +1342,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "nuwaraeliya",
@@ -1356,7 +1356,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "keppetipola",
@@ -1370,7 +1370,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -1510,7 +1510,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -1524,7 +1524,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -1552,7 +1552,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -1566,7 +1566,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
@@ -1594,7 +1594,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       }
     ],
     "history": [
@@ -1671,7 +1671,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "kandy",
@@ -1685,7 +1685,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "meegoda",
@@ -1713,7 +1713,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "bandarawela",
@@ -1727,7 +1727,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "kg",
         "source": "official",
         "source_name": "HARTI via GoviSaviya",
-        "reported_at": "අද (දෙසැම්බර් 9)"
+        "reported_at": "දෙසැම්බර් 9"
       },
       {
         "market_id": "veyangoda",
