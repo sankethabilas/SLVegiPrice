@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10T20:08:45+05:30",
+  "updated_at": "2026-12-11T11:32:07+05:30",
   "report_date": "2026-12-10",
-  "label_si": "අද (දෙසැම්බර් 10)",
+  "label_si": "දෙසැම්බර් 10",
   "source": "Dambulla DEC, HARTI via GoviSaviya",
   "markets": {
     "dambulla": "2026-12-10",
-    "peliyagoda": "2026-12-09",
-    "kandy": "2026-12-09",
-    "nuwaraeliya": "2026-12-09",
-    "meegoda": "2026-12-08",
-    "thambuttegama": "2026-12-09",
-    "bandarawela": "2026-12-09",
-    "veyangoda": "2026-12-08",
-    "keppetipola": "2026-12-09"
+    "peliyagoda": "2026-12-10",
+    "kandy": "2026-12-10",
+    "nuwaraeliya": "2026-12-10",
+    "meegoda": "2026-12-09",
+    "thambuttegama": "2026-12-10",
+    "bandarawela": "2026-12-10",
+    "veyangoda": "2026-12-09",
+    "keppetipola": "2026-12-10"
   }
 }
