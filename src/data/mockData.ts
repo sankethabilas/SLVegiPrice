@@ -137,15 +137,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 450.0,
-        "price_max": 500.0,
-        "price_avg": 475.0,
-        "price_retail_avg": 593.75,
-        "prev_day_avg": 600,
+        "price_min": 550.0,
+        "price_max": 620.0,
+        "price_avg": 585.0,
+        "price_retail_avg": 731.25,
+        "prev_day_avg": 475,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -262,11 +262,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 625,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 505,
         "date_si": "දෙසැම්බර් 4"
@@ -295,6 +290,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 475,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 585,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -312,15 +312,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 650.0,
+        "price_min": 500.0,
         "price_max": 700.0,
-        "price_avg": 675.0,
-        "price_retail_avg": 843.75,
-        "prev_day_avg": 575,
+        "price_avg": 600.0,
+        "price_retail_avg": 750.0,
+        "prev_day_avg": 675,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -437,11 +437,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 340,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 225,
         "date_si": "දෙසැම්බර් 4"
@@ -470,6 +465,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 675,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 600,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -487,15 +487,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 400.0,
+        "price_min": 360.0,
         "price_max": 450.0,
-        "price_avg": 425.0,
-        "price_retail_avg": 531.25,
-        "prev_day_avg": 350,
+        "price_avg": 405.0,
+        "price_retail_avg": 506.25,
+        "prev_day_avg": 425,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -612,11 +612,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 300,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 240,
         "date_si": "දෙසැම්බර් 4"
@@ -645,6 +640,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 425,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 405,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -666,11 +666,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 500.0,
         "price_avg": 475.0,
         "price_retail_avg": 593.75,
-        "prev_day_avg": 425,
+        "prev_day_avg": 475,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -787,11 +787,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 285,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 325,
         "date_si": "දෙසැම්බර් 4"
@@ -820,6 +815,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 475,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 475,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -837,15 +837,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 380.0,
-        "price_max": 410.0,
-        "price_avg": 395.0,
-        "price_retail_avg": 493.75,
-        "prev_day_avg": 375,
+        "price_min": 450.0,
+        "price_max": 550.0,
+        "price_avg": 500.0,
+        "price_retail_avg": 625.0,
+        "prev_day_avg": 395,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -948,11 +948,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 250,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 290,
         "date_si": "දෙසැම්බර් 4"
@@ -981,6 +976,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 395,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 500,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -998,15 +998,15 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 80.0,
-        "price_max": 100.0,
-        "price_avg": 90.0,
-        "price_retail_avg": 112.5,
-        "prev_day_avg": 58,
+        "price_min": 150.0,
+        "price_max": 160.0,
+        "price_avg": 155.0,
+        "price_retail_avg": 193.75,
+        "prev_day_avg": 90,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -1095,11 +1095,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 42,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 45,
         "date_si": "දෙසැම්බර් 4"
@@ -1128,6 +1123,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 90,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 155,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -1149,11 +1149,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "price_max": 300.0,
         "price_avg": 275.0,
         "price_retail_avg": 343.75,
-        "prev_day_avg": 600,
+        "prev_day_avg": 275,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -1270,11 +1270,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 350,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 425,
         "date_si": "දෙසැම්බර් 4"
@@ -1303,6 +1298,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 275,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 275,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -1316,6 +1316,20 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&q=80",
     "description_si": "නුවරඑළිය සහ වැලිමඩ අර්තාපල් අස්වැන්න.",
     "prices": [
+      {
+        "market_id": "dambulla",
+        "market_name_si": "දඹුල්ල",
+        "market_name_en": "Dambulla",
+        "price_min": 400.0,
+        "price_max": 420.0,
+        "price_avg": 410.0,
+        "price_retail_avg": 512.5,
+        "prev_day_avg": 365,
+        "unit": "kg",
+        "source": "official",
+        "source_name": "Dambulla DEC",
+        "reported_at": "අද (දෙසැම්බර් 16)"
+      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -1403,39 +1417,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-09",
-        "price": 445,
-        "date_si": "දෙසැම්බර් 9"
+        "date": "2026-12-02",
+        "price": 340,
+        "date_si": "දෙසැම්බර් 2"
       },
       {
-        "date": "2026-12-10",
-        "price": 440,
-        "date_si": "දෙසැම්බර් 10"
+        "date": "2026-12-03",
+        "price": 325,
+        "date_si": "දෙසැම්බර් 3"
+      },
+      {
+        "date": "2026-12-04",
+        "price": 325,
+        "date_si": "දෙසැම්බර් 4"
+      },
+      {
+        "date": "2026-12-07",
+        "price": 340,
+        "date_si": "දෙසැම්බර් 7"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 385,
+        "date_si": "දෙසැම්බර් 8"
       },
       {
         "date": "2026-12-11",
-        "price": 455,
+        "price": 365,
         "date_si": "දෙසැම්බර් 11"
       },
       {
-        "date": "2026-12-12",
-        "price": 470,
-        "date_si": "දෙසැම්බර් 12"
-      },
-      {
-        "date": "2026-12-13",
-        "price": 470,
-        "date_si": "දෙසැම්බර් 13"
-      },
-      {
-        "date": "2026-12-14",
-        "price": 420,
-        "date_si": "දෙසැම්බර් 14"
-      },
-      {
-        "date": "2026-12-15",
-        "price": 445,
-        "date_si": "දෙසැම්බර් 15"
+        "date": "2026-12-16",
+        "price": 410,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -1453,23 +1467,18 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_id": "dambulla",
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
-        "price_min": 180.0,
-        "price_max": 200.0,
-        "price_avg": 190.0,
-        "price_retail_avg": 237.5,
-        "prev_day_avg": 215,
+        "price_min": 200.0,
+        "price_max": 210.0,
+        "price_avg": 205.0,
+        "price_retail_avg": 256.25,
+        "prev_day_avg": 190,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       }
     ],
     "history": [
-      {
-        "date": "2026-12-03",
-        "price": 290,
-        "date_si": "දෙසැම්බර් 3"
-      },
       {
         "date": "2026-12-04",
         "price": 325,
@@ -1499,6 +1508,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 190,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 205,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -1517,14 +1531,14 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
         "price_min": 750.0,
-        "price_max": 800.0,
-        "price_avg": 775.0,
-        "price_retail_avg": 968.75,
-        "prev_day_avg": 675,
+        "price_max": 900.0,
+        "price_avg": 825.0,
+        "price_retail_avg": 1031.25,
+        "prev_day_avg": 775,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -1627,11 +1641,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 600,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 655,
         "date_si": "දෙසැම්බර් 4"
@@ -1660,6 +1669,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 775,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 825,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -1678,14 +1692,14 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "market_name_si": "දඹුල්ල",
         "market_name_en": "Dambulla",
         "price_min": 250.0,
-        "price_max": 300.0,
-        "price_avg": 275.0,
-        "price_retail_avg": 343.75,
-        "prev_day_avg": 675,
+        "price_max": 260.0,
+        "price_avg": 255.0,
+        "price_retail_avg": 318.75,
+        "prev_day_avg": 275,
         "unit": "kg",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       },
       {
         "market_id": "peliyagoda",
@@ -1774,11 +1788,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
-        "date": "2026-12-03",
-        "price": 775,
-        "date_si": "දෙසැම්බර් 3"
-      },
-      {
         "date": "2026-12-04",
         "price": 705,
         "date_si": "දෙසැම්බර් 4"
@@ -1807,6 +1816,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 275,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 255,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   },
@@ -1832,15 +1846,10 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "unit": "මිටිය",
         "source": "official",
         "source_name": "Dambulla DEC",
-        "reported_at": "දෙසැම්බර් 15"
+        "reported_at": "අද (දෙසැම්බර් 16)"
       }
     ],
     "history": [
-      {
-        "date": "2026-12-03",
-        "price": 38,
-        "date_si": "දෙසැම්බර් 3"
-      },
       {
         "date": "2026-12-04",
         "price": 32,
@@ -1870,6 +1879,11 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date": "2026-12-15",
         "price": 32,
         "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 32,
+        "date_si": "අද (දෙසැම්බර් 16)"
       }
     ]
   }
