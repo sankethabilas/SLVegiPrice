@@ -113,13 +113,13 @@ export const MARKETS: Market[] = [
   }
 ];
 
-export const CATEGORIES: { id: Category; label_si: string; label_en: string; icon: string }[] = [
-  { id: 'all', label_si: 'සියලු එළවළු', label_en: 'All Vegetables', icon: '🥗' },
-  { id: 'upcountry', label_si: 'උඩරට එළවළු', label_en: 'Upcountry Produce', icon: '🥕' },
-  { id: 'lowcountry', label_si: 'පහතරට එළවළු', label_en: 'Lowcountry Produce', icon: '🍆' },
-  { id: 'roots_onions', label_si: 'අල සහ ළූණු', label_en: 'Roots & Onions', icon: '🥔' },
-  { id: 'chillies_spices', label_si: 'මිරිස් සහ කුළුබඩු', label_en: 'Chillies & Spices', icon: '🌶️' },
-  { id: 'leafy_greens', label_si: 'කොළ වර්ග', label_en: 'Leafy Greens', icon: '🥬' },
+export const CATEGORIES: { id: Category; label_si: string; label_en: string; label_ta: string; icon: string }[] = [
+  { id: 'all', label_si: 'සියලු එළවළු', label_en: 'All Vegetables', label_ta: 'அனைத்து காய்கறிகள்', icon: '🥗' },
+  { id: 'upcountry', label_si: 'උඩරට එළවළු', label_en: 'Upcountry Produce', label_ta: 'மலைநாட்டு காய்கறிகள்', icon: '🥕' },
+  { id: 'lowcountry', label_si: 'පහතරට එළවළු', label_en: 'Lowcountry Produce', label_ta: 'தாழ்நில காய்கறிகள்', icon: '🍆' },
+  { id: 'roots_onions', label_si: 'අල සහ ළූණු', label_en: 'Roots & Onions', label_ta: 'கிழங்கு மற்றும் வெங்காயம்', icon: '🥔' },
+  { id: 'chillies_spices', label_si: 'මිරිස් සහ කුළුබඩු', label_en: 'Chillies & Spices', label_ta: 'மிளகாய் மற்றும் மசாலா', icon: '🌶️' },
+  { id: 'leafy_greens', label_si: 'කොළ වර්ග', label_en: 'Leafy Greens', label_ta: 'கீரை வகைகள்', icon: '🥬' },
 ];
 
 export const MOCK_VEGETABLES: Vegetable[] = [
@@ -1844,15 +1844,19 @@ export const OFFICIAL_SOURCES = [
   {
     name_si: 'දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානය',
     name_en: 'Dambulla Dedicated Economic Centre (Dambulla DEC)',
+    name_ta: 'தம்புள்ள சிறப்பு பொருளாதார மையம் (Dambulla DEC)',
     description_si: 'දඹුල්ල ආර්ථික මධ්‍යස්ථානයේ නිල දෛනික තොග මිල (අවම - උපරිම) සහ මිල ඉතිහාසය.',
-    update_frequency: 'දිනපතා',
+    description_en: 'Official daily wholesale prices (min - max) and price history from the Dambulla Economic Centre.',
+    description_ta: 'தம்புள்ள பொருளாதார மையத்தின் அதிகாரப்பூர்வ தினசரி மொத்த விலைகள் (குறைந்தது - அதிகபட்சம்) மற்றும் விலை வரலாறு.',
     website: 'https://dambulladec.com'
   },
   {
     name_si: 'HARTI - හෙක්ටර් කොබ්බෑකඩුව කෘෂිකාර්මික පර්යේෂණ හා පුහුණු කිරීමේ ආයතනය (GoviSaviya හරහා)',
     name_en: 'HARTI daily wholesale prices, via GoviSaviya',
+    name_ta: 'HARTI தினசரி மொத்த விலைகள் (GoviSaviya வழியாக)',
     description_si: 'පෑලියගොඩ, මහනුවර, නුවරඑළිය, මීගොඩ, තඹුත්තේගම, බණ්ඩාරවෙල, වෑයන්ගොඩ ආදී ආර්ථික මධ්‍යස්ථානවල දෛනික තොග මිල. දත්ත GoviSaviya (govisaviya.lk) මගින් සපයයි.',
-    update_frequency: 'දිනපතා',
+    description_en: 'Daily wholesale prices from economic centres such as Peliyagoda, Kandy, Nuwara Eliya, Meegoda, Thambuttegama, Bandarawela and Veyangoda. Data provided by GoviSaviya (govisaviya.lk).',
+    description_ta: 'பேலியகொடை, கண்டி, நுவரெலியா, மீகொட, தம்புத்தேகம, பண்டாரவளை, வேயங்கொடை போன்ற பொருளாதார மையங்களின் தினசரி மொத்த விலைகள். தரவு GoviSaviya (govisaviya.lk) மூலம் வழங்கப்படுகிறது.',
     website: 'https://govisaviya.lk/daily-vegetable-prices'
   }
 ];

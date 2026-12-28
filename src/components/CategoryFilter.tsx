@@ -3,6 +3,7 @@ import { Category, Language } from '../types';
 import { CATEGORIES } from '../data/mockData';
 import { Search } from 'lucide-react';
 import { t } from '../utils/translations';
+import { localized } from '../utils/formatters';
 
 interface CategoryFilterProps {
   selectedCategory: Category;
@@ -39,7 +40,7 @@ export const CategoryFilter: React.FC<CategoryFilterProps> = ({
               }`}
             >
               <span>{cat.icon}</span>
-              <span>{language === 'en' ? cat.label_en : cat.label_si}</span>
+              <span>{localized(cat, 'label', language)}</span>
             </button>
           );
         })}

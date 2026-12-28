@@ -31,7 +31,7 @@ export const Footer: React.FC<FooterProps> = ({ language, onOpenAbout }) => {
       {/* Links & Attribution */}
       <Pressable onPress={onOpenAbout} style={[styles.row, { marginTop: 8 }]}>
         <ShieldCheck size={16} color={colors.amber[400]} />
-        <Txt size={12} weight="bold" color={colors.amber[400]}>දත්ත මූලාශ්‍ර සහ පාරදෘශ්‍යභාවය</Txt>
+        <Txt size={12} weight="bold" color={colors.amber[400]}>{t('footer_sources_link', language)}</Txt>
       </Pressable>
       <Txt size={11} color={colors.emerald[400]}>{t('footer_rights', language)}</Txt>
     </View>

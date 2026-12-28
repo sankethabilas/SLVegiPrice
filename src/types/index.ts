@@ -33,6 +33,10 @@ export interface PriceRecord {
   source: 'official' | 'crowdsourced';
   source_name: string;
   reported_at: string;
+  // ISO date of this market's prices; reported_at is the same date as a Sinhala label
+  reported_date?: string;
+  // Recent daily average prices at this market, used to compare markets on the same day
+  history?: { date: string; price: number }[];
 }
 
 export interface Vegetable {
@@ -44,6 +48,8 @@ export interface Vegetable {
   unit: string;
   image: string;
   description_si: string;
+  description_en?: string;
+  description_ta?: string;
   in_season_months?: number[];
   prices: PriceRecord[];
   history: {
@@ -88,6 +94,7 @@ export interface ShoppingItem {
   vegetable_id: string;
   name_si: string;
   name_en: string;
+  name_ta: string;
   unit: string;
   quantity: number;
   pricePerUnit: number;

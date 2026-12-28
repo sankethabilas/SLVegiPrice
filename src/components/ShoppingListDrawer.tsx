@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ShoppingItem, Language, Market } from '../types';
 import { MARKETS } from '../data/mockData';
-import { formatPrice } from '../utils/formatters';
+import { formatPrice, localized, unitLabel } from '../utils/formatters';
 import { ShoppingBag, Plus, Minus, Trash2, Printer, Check, X, Calculator, Share2 } from 'lucide-react';
 import { t } from '../utils/translations';
 import { isNative, shareText } from '../utils/native';
@@ -39,9 +39,9 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
       return;
     }
     const lines = items.map(item =>
-      `• ${item.name_si} – ${item.quantity} ${item.unit} × ${formatPrice(item.pricePerUnit, language)} = ${formatPrice(item.quantity * item.pricePerUnit, language)}`
+      `• ${localized(item, 'name', language)} – ${item.quantity} ${unitLabel(item.unit, language)} × ${formatPrice(item.pricePerUnit, language)} = ${formatPrice(item.quantity * item.pricePerUnit, language)}`
     );
-    shareText(`🛒 *${t('shopping_title', language)}* (${selectedMarket.name_si})\n${lines.join('\n')}\n💰 ${t('est_total', language)}: ${formatPrice(totalCost, language)}`);
+    shareText(`🛒 *${t('shopping_title', language)}* (${localized(selectedMarket, 'name', language)})\n${lines.join('\n')}\n💰 ${t('est_total', language)}: ${formatPrice(totalCost, language)}`);
   };
 
   return (
@@ -59,7 +59,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
                 {t('shopping_title', language)}
               </h3>
               <p className="text-xs text-emerald-200 font-sinhala">
-                වෙළඳපොල: {selectedMarket.name_si}
+                {t('share_market', language)}: {localized(selectedMarket, 'name', language)}
               </p>
             </div>
           </div>
@@ -88,10 +88,10 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
                 >
                   <div className="flex-1">
                     <div className="font-bold text-sm text-slate-900 dark:text-white">
-                      {item.name_si}
+                      {localized(item, 'name', language)}
                     </div>
                     <div className="text-xs text-slate-500 font-sans">
-                      {formatPrice(item.pricePerUnit, language)} / {item.unit}
+                      {formatPrice(item.pricePerUnit, language)} / {unitLabel(item.unit, language)}
                     </div>
                   </div>
 
@@ -124,7 +124,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
                     <button
                       onClick={() => onRemoveItem(item.vegetable_id)}
                       className="text-red-400 hover:text-red-600 text-xs mt-1"
-                      title="ඉවත් කරන්න"
+                      title={t('remove', language)}
                     >
                       <Trash2 className="w-3.5 h-3.5 inline" />
                     </button>
@@ -150,7 +150,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
                 className="bg-amber-500 hover:bg-amber-600 text-emerald-950 px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 shadow"
               >
                 {isNative ? <Share2 className="w-4 h-4" /> : <Printer className="w-4 h-4" />}
-                <span>{isNative ? 'බෙදාගන්න' : 'මුද්‍රණය'}</span>
+                <span>{isNative ? t('share', language) : t('print', language)}</span>
               </button>
             </div>
 

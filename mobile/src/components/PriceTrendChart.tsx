@@ -3,7 +3,7 @@ import { Image, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-nat
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Defs, Line, LinearGradient, Path, Stop, Text as SvgText } from 'react-native-svg';
 import { Calendar, X } from 'lucide-react-native';
-import { formatPrice, Language, Vegetable } from '../shared';
+import { currency, formatDate, formatPrice, Language, localized, t, Vegetable } from '../shared';
 import { imageSource } from '../data';
 import { alpha, colors, shadow, sinhalaFont } from '../theme';
 import { Txt } from './Txt';
@@ -73,8 +73,8 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
       <View style={styles.headerRow}>
         <Image source={imageSource(vegetable.image)} style={styles.image} />
         <View style={{ flex: 1 }}>
-          <Txt size={17} weight="extrabold">{vegetable.name_si} ({vegetable.name_en}) - මිල ප්‍රවණතාවය</Txt>
-          <Txt size={12} color={colors.slate[500]}>පසුගිය දිනවල දෛනික සාමාන්‍ය තොග මිල වෙනස්වීම් විශ්ලේෂණය</Txt>
+          <Txt size={17} weight="extrabold">{localized(vegetable, 'name', language)} - {t('chart_title', language)}</Txt>
+          <Txt size={12} color={colors.slate[500]}>{t('chart_subtitle', language)}</Txt>
         </View>
         <Pressable onPress={onClose} hitSlop={10}>
           <X size={22} color={colors.slate[400]} />
@@ -87,7 +87,7 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
         {/* TODO: add a 30-day range once longer history is published (plan Phase 2) */}
         <View style={styles.rangePill}>
           <Txt size={12} weight="bold" color={colors.white}>
-            පසුගිය දින {vegetable.history.length} (Last {vegetable.history.length} Days)
+            {t('chart_last_days', language).replace('{n}', String(vegetable.history.length))}
           </Txt>
         </View>
       </View>
@@ -95,10 +95,10 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
       {/* Stats Summary Cards */}
       <View style={styles.statsGrid}>
         {[
-          { label: 'අද සජීවී මිල:', value: formatPrice(latestPrice, language), highlight: true },
-          { label: 'අවම මිල (Low):', value: `රු. ${minPrice}` },
-          { label: 'උපරිම මිල (High):', value: `රු. ${maxPrice}` },
-          { label: 'මස සාමාන්‍යය:', value: `රු. ${avgPrice}` },
+          { label: t('chart_today', language), value: formatPrice(latestPrice, language), highlight: true },
+          { label: t('chart_low', language), value: `${currency(language)} ${minPrice}` },
+          { label: t('chart_high', language), value: `${currency(language)} ${maxPrice}` },
+          { label: t('chart_average', language), value: `${currency(language)} ${avgPrice}` },
         ].map(stat => (
           <View key={stat.label} style={styles.stat}>
             <Txt size={11} color={colors.slate[500]}>{stat.label}</Txt>
@@ -113,11 +113,11 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
       <View style={styles.tooltip}>
         {active ? (
           <>
-            <Txt size={12} weight="bold" color={colors.emerald[400]}>{active.date_si}</Txt>
-            <Txt size={12} color={colors.white}>සාමාන්‍ය මිල: <Txt size={12} weight="bold" color={colors.white}>රු. {active.price} / kg</Txt></Txt>
+            <Txt size={12} weight="bold" color={colors.emerald[400]}>{formatDate(active.date, language)}</Txt>
+            <Txt size={12} color={colors.white}>{t('chart_avg_price', language)} <Txt size={12} weight="bold" color={colors.white}>{currency(language)} {active.price} / kg</Txt></Txt>
           </>
         ) : (
-          <Txt size={11} color={colors.slate[300]}>ප්‍රස්ථාරය මත තට්ටු කරන්න (Tap the chart)</Txt>
+          <Txt size={11} color={colors.slate[300]}>{t('chart_tap', language)}</Txt>
         )}
       </View>
 
@@ -143,14 +143,14 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
               <React.Fragment key={v}>
                 <Line x1={PAD.left} x2={width - PAD.right} y1={y(v)} y2={y(v)} stroke={colors.slate[200]} strokeDasharray="3 3" />
                 <SvgText x={PAD.left - 6} y={y(v) + 4} fontSize={10} fill={colors.slate[500]} textAnchor="end" fontFamily={sinhalaFont.regular}>
-                  {`රු.${Math.round(v)}`}
+                  {`${currency(language)}${Math.round(v)}`}
                 </SvgText>
               </React.Fragment>
             ))}
 
             {vegetable.history.map((h, i) => (i % labelEvery === 0 || i === prices.length - 1) && (
               <SvgText key={h.date} x={x(i)} y={CHART_HEIGHT - 8} fontSize={10} fill={colors.slate[500]} textAnchor="middle" fontFamily={sinhalaFont.regular}>
-                {h.date_si}
+                {formatDate(h.date, language)}
               </SvgText>
             ))}
 
@@ -160,7 +160,7 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
             {/* Average reference line */}
             <Line x1={PAD.left} x2={width - PAD.right} y1={y(avgPrice)} y2={y(avgPrice)} stroke={colors.amber[500]} strokeDasharray="3 3" />
             <SvgText x={width - PAD.right} y={y(avgPrice) - 5} fontSize={10} fill={colors.amber[500]} textAnchor="end" fontFamily={sinhalaFont.regular}>
-              {`මධ්‍යන්‍යය: රු.${avgPrice}`}
+              {`${t('chart_mean', language)} ${currency(language)}${avgPrice}`}
             </SvgText>
 
             {activeIndex !== null && (
@@ -175,10 +175,10 @@ const TrendContent: React.FC<{ vegetable: Vegetable; language: Language; onClose
 
       <View style={styles.footer}>
         <Txt size={11} color={colors.slate[500]} style={{ flex: 1 }}>
-          * දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානයේ (නැතහොත් HARTI) දෛනික සාමාන්‍ය තොග මිල ඇසුරිනි.
+          * {t('chart_footnote', language)}
         </Txt>
         <Pressable onPress={onClose} style={styles.closeButton}>
-          <Txt size={11} weight="bold" color={colors.slate[700]}>වසා දමන්න</Txt>
+          <Txt size={11} weight="bold" color={colors.slate[700]}>{t('close', language)}</Txt>
         </Pressable>
       </View>
     </View>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Vegetable, Language } from '../types';
-import { calculateChangePercentage, formatPrice, getDisplayPrice } from '../utils/formatters';
+import { calculateChangePercentage, formatPrice, getDisplayPrice, localized } from '../utils/formatters';
 import { TrendingDown, TrendingUp, Sparkles, ArrowRightLeft } from 'lucide-react';
 import { t } from '../utils/translations';
 
@@ -70,7 +70,7 @@ export const TopMoversTicker: React.FC<TopMoversProps> = ({
                 <div>
                   <div className="flex items-center gap-1.5">
                     <span className="text-xs font-bold text-white font-sinhala">
-                      {language === 'en' ? veg.name_en : veg.name_si}
+                      {localized(veg, 'name', language)}
                     </span>
                     <span className="bg-emerald-500/30 text-emerald-300 font-extrabold text-[10px] px-1.5 py-0.2 rounded">
                       {change.formatted}
@@ -98,7 +98,7 @@ export const TopMoversTicker: React.FC<TopMoversProps> = ({
                 <div>
                   <div className="flex items-center gap-1.5">
                     <span className="text-xs font-bold text-white font-sinhala">
-                      {language === 'en' ? veg.name_en : veg.name_si}
+                      {localized(veg, 'name', language)}
                     </span>
                     <span className="bg-amber-500/30 text-amber-300 font-extrabold text-[10px] px-1.5 py-0.2 rounded">
                       {change.formatted}

@@ -13,7 +13,7 @@ import { PriceTrendChart } from './components/PriceTrendChart';
 import { ShoppingListDrawer } from './components/ShoppingListDrawer';
 import { AboutDataModal } from './components/AboutDataModal';
 import { Footer } from './components/Footer';
-import { daysSince, getDisplayPrice } from './utils/formatters';
+import { daysSince, formatReportDate, getDisplayPrice } from './utils/formatters';
 import { t } from './utils/translations';
 import { DATA_BASE_URL } from './utils/dataSource';
 import { isNative } from './utils/native';
@@ -84,6 +84,7 @@ export function App() {
         vegetable_id: veg.id,
         name_si: veg.name_si,
         name_en: veg.name_en,
+        name_ta: veg.name_ta,
         unit: veg.unit,
         quantity: 1, // default 1kg
         pricePerUnit: priceRecord.price_retail_avg
@@ -174,7 +175,7 @@ export function App() {
         onOpenAbout={() => setIsAboutModalOpen(true)}
         onRefreshData={handleRefreshData}
         isRefreshing={isRefreshing}
-        lastUpdatedTime={meta?.label_si ?? t('loading_prices', language)}
+        lastUpdatedTime={meta?.report_date ? formatReportDate(meta.report_date, language) : t('loading_prices', language)}
         isAccessibilityMode={isAccessibilityMode}
         setIsAccessibilityMode={setIsAccessibilityMode}
       />
@@ -191,7 +192,7 @@ export function App() {
         {isStale && meta?.report_date && (
           <div className="mb-4 flex items-start gap-2 bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-800 rounded-2xl px-4 py-3 text-sm">
             <AlertTriangle className="w-4 h-4 mt-0.5 shrink-0" />
-            <span>{t('stale_warning', language).replace('{date}', meta.label_si ?? meta.report_date)}</span>
+            <span>{t('stale_warning', language).replace('{date}', formatReportDate(meta.report_date, language))}</span>
           </div>
         )}
         
@@ -227,14 +228,14 @@ export function App() {
           <div className="flex items-center gap-2">
             <ArrowRightLeft className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <span className="font-bold text-sm text-slate-800 dark:text-slate-100">
-              වෙළඳපොලවල් සංසන්දන පුවරුව (Market Comparison Matrix)
+              {t('compare_matrix_title', language)}
             </span>
           </div>
           <button
             onClick={() => setShowCompareSection(!showCompareSection)}
             className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow transition-all"
           >
-            {showCompareSection ? 'සඟවන්න' : 'සංසන්දනය බලන්න'}
+            {showCompareSection ? t('hide', language) : t('compare_show', language)}
           </button>
         </div>
 
