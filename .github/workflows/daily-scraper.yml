@@ -2,10 +2,11 @@ name: Vegetable Price Scraper (hourly)
 
 on:
   schedule:
-    # Every hour 06:47-22:47 SLST (UTC+5:30). Dambulla DEC publishes at no fixed time, and GitHub
-    # delays scheduled runs by hours, so twice a day left prices up to a day late.
+    # Every hour, all day. Dambulla DEC publishes at no fixed time (sometimes late at night), and
+    # GitHub delays scheduled runs by hours, so twice a day left prices up to a day late.
+    # Runs with no new prices commit nothing, so they cost no Netlify build.
     # Off-peak minute: :00 and :30 runs are delayed the most.
-    - cron: '17 1-17 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch: # Allows manual trigger from GitHub UI
 
 # Needed so the bot can push the updated price data (which triggers the Netlify redeploy)
