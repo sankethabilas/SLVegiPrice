@@ -223,7 +223,12 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     unit_bunch: 'මිටිය',
     remove: 'ඉවත් කරන්න',
     print: 'මුද්‍රණය',
-    chart_tap: 'ප්‍රස්ථාරය මත තට්ටු කරන්න'
+    chart_tap: 'ප්‍රස්ථාරය මත තට්ටු කරන්න',
+    compare_day: 'සංසන්දනය කරන දිනය:',
+    today: 'අද',
+    yesterday: 'ඊයේ',
+    no_price_this_day: 'මෙම දිනයට මිල නොමැත',
+    markets_count: 'වෙළඳපොල {n}'
   },
   en: {
     app_title: 'Ada Vegi Price',
@@ -439,7 +444,12 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     unit_bunch: 'bunch',
     remove: 'Remove',
     print: 'Print',
-    chart_tap: 'Tap the chart'
+    chart_tap: 'Tap the chart',
+    compare_day: 'Compare prices for:',
+    today: 'Today',
+    yesterday: 'Yesterday',
+    no_price_this_day: 'No price for this day',
+    markets_count: '{n} markets'
   },
   ta: {
     app_title: 'இன்றைய காய்கறி விலை',
@@ -656,7 +666,12 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     unit_bunch: 'கட்டு',
     remove: 'நீக்கு',
     print: 'அச்சிடு',
-    chart_tap: 'வரைபடத்தைத் தொடவும்'
+    chart_tap: 'வரைபடத்தைத் தொடவும்',
+    compare_day: 'ஒப்பிடும் நாள்:',
+    today: 'இன்று',
+    yesterday: 'நேற்று',
+    no_price_this_day: 'இந்த நாளுக்கு விலை இல்லை',
+    markets_count: '{n} சந்தைகள்'
   }
 };
 

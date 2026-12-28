@@ -61,6 +61,51 @@ export function marketName(marketId: string, language: Language, record?: PriceR
   return record ? localized({ name_si: record.market_name_si, name_en: record.market_name_en }, 'name', language) : marketId;
 }
 
+// Same markup the scraper uses for the estimated retail price
+const RETAIL_MARKUP = 1.25;
+
+export interface DayPrice {
+  avg: number;
+  retail: number;
+  min?: number;
+  max?: number;
+}
+
+// A market's price on a given day: the full record on its own report date, else the daily average from its history
+export function priceOnDate(record: PriceRecord, date: string): DayPrice | undefined {
+  if (date === record.reported_date) {
+    return { avg: record.price_avg, retail: record.price_retail_avg, min: record.price_min, max: record.price_max };
+  }
+  const point = record.history?.find(h => h.date === date);
+  return point ? { avg: point.price, retail: Math.round(point.price * RETAIL_MARKUP * 100) / 100 } : undefined;
+}
+
+export function pricedMarketCount(veg: Vegetable, date: string): number {
+  return veg.prices.filter(p => priceOnDate(p, date)).length;
+}
+
+// Up to 7 most recent days on which any market has a price for this vegetable, newest first
+export function comparisonDates(veg: Vegetable): string[] {
+  const dates = new Set<string>();
+  for (const p of veg.prices) {
+    if (p.reported_date) dates.add(p.reported_date);
+    p.history?.forEach(h => dates.add(h.date));
+  }
+  return [...dates].sort().reverse().slice(0, 7);
+}
+
+// The newest day on which more than half of the markets have prices; else the day with the most markets
+export function defaultComparisonDate(veg: Vegetable): string | undefined {
+  const dates = comparisonDates(veg);
+  const shared = dates.find(date => pricedMarketCount(veg, date) * 2 > veg.prices.length);
+  if (shared) return shared;
+  let best: string | undefined;
+  for (const date of dates) {
+    if (!best || pricedMarketCount(veg, date) > pricedMarketCount(veg, best)) best = date;
+  }
+  return best;
+}
+
 // Units come from the data as 'kg' or Sinhala 'මිටිය' (bunch, for gotukola)
 export function unitLabel(unit: string, language: Language): string {
   return unit === 'kg' ? 'kg' : t('unit_bunch', language);

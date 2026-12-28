@@ -324,16 +324,17 @@ class VegetablePriceScraper:
             p_avg = round((p_min + p_max) / 2, 2)
 
             # Real daily history for the trend chart and day-over-day change
-            history = []
+            daily = []
             try:
                 res = requests.get(f"{DAMBULLA_API}/product/{row['product']['id']}/history", params={"range": "1m", "maxPoints": 500}, timeout=20)
                 res.raise_for_status()
-                history = [
+                daily = [
                     {"date": h["date"], "price": round((h["min_price"] + h["max_price"]) / 2)}
                     for h in res.json()["data"] if h["date"] <= report_date
-                ][-7:]
+                ]
             except Exception as err:
                 logger.warning(f"Could not fetch price history for {v['name_en']}: {err}")
+            history = daily[-7:]
             self.histories[v["id"]] = history
 
             prev_avg = history[-2]["price"] if len(history) >= 2 else p_avg
@@ -349,7 +350,9 @@ class VegetablePriceScraper:
                 "price_max": p_max,
                 "price_avg": p_avg,
                 "price_retail_avg": round(p_avg * RETAIL_MARKUP, 2),
-                "prev_day_avg": prev_avg
+                "prev_day_avg": prev_avg,
+                # Last two weeks of daily prices, so markets can be compared on the same day
+                "history": daily[-14:]
             })
 
         self.report_date = report_date
@@ -392,6 +395,7 @@ class VegetablePriceScraper:
                 p_max = float(crop["latest"]["max"])
                 p_avg = round((p_min + p_max) / 2, 2)
                 prev_avg = float((crop.get("previous") or {}).get("price") or p_avg)
+                series = [{"date": d, "price": round(p)} for d, p in crop.get("series", [])]
                 snapshots.append({
                     "reported_at": datetime.now(timezone.utc),
                     "date": latest_date,
@@ -404,15 +408,14 @@ class VegetablePriceScraper:
                     "price_max": p_max,
                     "price_avg": p_avg,
                     "price_retail_avg": round(p_avg * RETAIL_MARKUP, 2),
-                    "prev_day_avg": prev_avg
+                    "prev_day_avg": prev_avg,
+                    "history": series[-14:]
                 })
                 count += 1
 
                 # Trend chart fallback for vegetables Dambulla DEC doesn't have
                 if m["id"] == "peliyagoda":
-                    self.fallback_histories[v["id"]] = [
-                        {"date": d, "price": round(p)} for d, p in crop.get("series", [])
-                    ][-7:]
+                    self.fallback_histories[v["id"]] = series[-7:]
 
             if count:
                 self.market_dates[m["id"]] = latest_date
@@ -538,7 +541,8 @@ class VegetablePriceScraper:
                 "source_name": snap["meta"]["source"],
                 "reported_at": date_si(self.market_dates[m_id]) if m_id in self.market_dates else time_str,
                 # ISO date so the apps can show it in any language
-                "reported_date": self.market_dates.get(m_id, report_date)
+                "reported_date": self.market_dates.get(m_id, report_date),
+                "history": snap.get("history", [])
             })
 
         for prices in veg_map.values():

@@ -35,6 +35,8 @@ export interface PriceRecord {
   reported_at: string;
   // ISO date of this market's prices; reported_at is the same date as a Sinhala label
   reported_date?: string;
+  // Recent daily average prices at this market, used to compare markets on the same day
+  history?: { date: string; price: number }[];
 }
 
 export interface Vegetable {
