@@ -1,11 +1,11 @@
-name: Daily Vegetable Price Scraper (6:00 AM SLST)
+name: Vegetable Price Scraper (hourly)
 
 on:
   schedule:
-    # 00:30 UTC corresponds to 06:00 AM Sri Lanka Standard Time (UTC+5:30)
-    - cron: '30 0 * * *'
-    # 12:30 UTC = 06:00 PM SLST, picks up prices Dambulla DEC publishes during the day
-    - cron: '30 12 * * *'
+    # Every hour 06:47-22:47 SLST (UTC+5:30). Dambulla DEC publishes at no fixed time, and GitHub
+    # delays scheduled runs by hours, so twice a day left prices up to a day late.
+    # Off-peak minute: :00 and :30 runs are delayed the most.
+    - cron: '17 1-17 * * *'
   workflow_dispatch: # Allows manual trigger from GitHub UI
 
 # Needed so the bot can push the updated price data (which triggers the Netlify redeploy)
@@ -23,10 +23,10 @@ jobs:
 
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -44,6 +44,8 @@ jobs:
 
       - name: Commit and Push Updated Data
         run: |
+          # meta.json's updated_at changes every run; only a prices change is worth a commit and Netlify build
+          if git diff --quiet -- public/data/prices.json; then echo "No new prices"; exit 0; fi
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action Bot"
           git add public/data/prices.json public/data/meta.json src/data/mockData.ts

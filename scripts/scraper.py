@@ -56,8 +56,9 @@ GOVISAVIYA_API = "https://govisaviya.lk/api/prices/market"
 BROWSER_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 }
-# Markets whose latest prices are older than this are left out
-STALE_DAYS = 3
+# Markets whose latest prices are older than this are left out. HARTI stops publishing over
+# holidays, so older prices stay up (each market shows its own date) rather than vanish
+STALE_DAYS = 10
 
 # Dambulla Dedicated Economic Centre public price API
 DAMBULLA_API = "https://api.dambulladec.com/api/prices"
