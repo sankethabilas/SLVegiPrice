@@ -5,6 +5,12 @@ export {
   getDisplayPrice,
   daysSince,
   formatPrice,
+  currency,
+  localized,
+  marketName,
+  formatDate,
+  formatReportDate,
+  unitLabel,
   formatPercentChange,
   calculateChangePercentage
 } from '../../src/utils/formatters';

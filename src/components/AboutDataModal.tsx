@@ -3,6 +3,7 @@ import { Language } from '../types';
 import { OFFICIAL_SOURCES } from '../data/mockData';
 import { Info, ShieldCheck, Database, RefreshCw, X, ExternalLink } from 'lucide-react';
 import { t } from '../utils/translations';
+import { localized } from '../utils/formatters';
 
 interface AboutDataModalProps {
   isOpen: boolean;
@@ -34,10 +35,10 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({
           </div>
           <div>
             <h3 className="text-lg font-extrabold text-slate-900 dark:text-white">
-              දත්ත මූලාශ්‍ර සහ ක්‍රමවේදය (Data Provenance & Methodology)
+              {t('about_title', language)}
             </h3>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              "අද එළවළු මිල" යෙදුම මගින් පාරදෘශ්‍යභාවය සහ දත්ත නිරවද්‍යතාවය තහවුරු කරයි
+              {t('about_subtitle', language)}
             </p>
           </div>
         </div>
@@ -48,32 +49,32 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({
           <div className="bg-emerald-50 dark:bg-slate-800/80 p-4 rounded-2xl border border-emerald-200 dark:border-slate-700 space-y-2">
             <div className="flex items-center gap-2 font-bold text-sm text-emerald-800 dark:text-emerald-300">
               <RefreshCw className="w-4 h-4" />
-              <span>යාවත්කාලීන වන ආකාරය (Update Schedule):</span>
+              <span>{t('about_schedule_title', language)}</span>
             </div>
             <p className="leading-relaxed">
-              නිල මූලාශ්‍ර (දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානය සහ HARTI) දිනකට වරක් නව තොග මිල නිකුත් කරයි. අපගේ ස්වයංක්‍රීය පද්ධතිය දිනපතා පෙ.ව. 6:00 සහ ප.ව. 6:00 (ශ්‍රී ලංකා වේලාව) මෙම මූලාශ්‍ර පරීක්ෂා කර නවතම මිල ප්‍රකාශයට පත් කරයි. දින 3 කට වඩා පැරණි මිල ඇති වෙළඳපොලවල් පෙන්වනු නොලැබේ. සල්ලර මිල යනු තොග මිල × 1.25 ලෙස ගණනය කළ ඇස්තමේන්තුවකි.
+              {t('about_schedule_body', language)}
             </p>
           </div>
 
           {/* Official Sources List */}
           <h4 className="font-bold text-sm text-slate-900 dark:text-white pt-2">
-            නිල රාජ්‍ය දත්ත මූලාශ්‍ර:
+            {t('about_sources_title', language)}
           </h4>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {OFFICIAL_SOURCES.map((source, index) => (
               <div key={index} className="bg-slate-50 dark:bg-slate-800 p-3.5 rounded-2xl border border-slate-200 dark:border-slate-700 space-y-1">
                 <div className="font-bold text-slate-900 dark:text-white flex items-center justify-between">
-                  <span>{source.name_si}</span>
+                  <span>{localized(source, 'name', language)}</span>
                   <a href={source.website} target="_blank" rel="noreferrer" className="text-emerald-600 hover:text-emerald-800">
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400">
-                  {source.description_si}
+                  {localized(source, 'description', language)}
                 </p>
                 <div className="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold pt-1">
-                  සංඛ්‍යාතය: {source.update_frequency}
+                  {t('source_frequency', language)}: {t('freq_daily', language)}
                 </div>
               </div>
             ))}
@@ -84,7 +85,7 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({
               onClick={onClose}
               className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow"
             >
-              තේරුණා, වසා දමන්න
+              {t('about_ok_close', language)}
             </button>
           </div>
 

@@ -108,7 +108,9 @@ VEGETABLE_CATALOG = [
         "category": "upcountry",
         "unit": "1 kg",
         "image": "/images/carrot.png",
-        "description_si": "නුවරඑළිය සහ කැප්පෙටිපොළ ප්‍රදේශවලින් ප්‍රධාන වශයෙන් සපයනු ලැබේ."
+        "description_si": "නුවරඑළිය සහ කැප්පෙටිපොළ ප්‍රදේශවලින් ප්‍රධාන වශයෙන් සපයනු ලැබේ.",
+        "description_en": "Mainly supplied from the Nuwara Eliya and Keppetipola areas.",
+        "description_ta": "முக்கியமாக நுவரெலியா மற்றும் கெப்பெட்டிபொல பகுதிகளிலிருந்து வழங்கப்படுகிறது."
     },
     {
         "id": "beans",
@@ -118,7 +120,9 @@ VEGETABLE_CATALOG = [
         "category": "upcountry",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1567375698348-5d9d5ae99de0?w=400&q=80",
-        "description_si": "බණ්ඩාරවෙල, වැලිමඩ සහ මහනුවර ප්‍රදේශවලින් පැමිණේ."
+        "description_si": "බණ්ඩාරවෙල, වැලිමඩ සහ මහනුවර ප්‍රදේශවලින් පැමිණේ.",
+        "description_en": "Comes from the Bandarawela, Welimada and Kandy areas.",
+        "description_ta": "பண்டாரவளை, வெலிமடை மற்றும் கண்டி பகுதிகளிலிருந்து வருகிறது."
     },
     {
         "id": "leeks",
@@ -128,7 +132,9 @@ VEGETABLE_CATALOG = [
         "category": "upcountry",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1590779033100-9f60a05a013d?w=400&q=80",
-        "description_si": "නුවරඑළිය එළවළු ප්‍රධාන වශයෙන් අඩංගු වේ."
+        "description_si": "නුවරඑළිය එළවළු ප්‍රධාන වශයෙන් අඩංගු වේ.",
+        "description_en": "Mostly Nuwara Eliya produce.",
+        "description_ta": "பெரும்பாலும் நுவரெலியா விளைபொருள்."
     },
     {
         "id": "cabbage",
@@ -138,7 +144,9 @@ VEGETABLE_CATALOG = [
         "category": "upcountry",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=400&q=80",
-        "description_si": "නුවරඑළිය සහ බණ්ඩාරවෙලින් මධ්‍යම වෙළඳපොල වෙත යවනු ලැබේ."
+        "description_si": "නුවරඑළිය සහ බණ්ඩාරවෙලින් මධ්‍යම වෙළඳපොල වෙත යවනු ලැබේ.",
+        "description_en": "Sent to the central markets from Nuwara Eliya and Bandarawela.",
+        "description_ta": "நுவரெலியா மற்றும் பண்டாரவளையிலிருந்து மத்திய சந்தைகளுக்கு அனுப்பப்படுகிறது."
     },
     {
         "id": "brinjal",
@@ -148,7 +156,9 @@ VEGETABLE_CATALOG = [
         "category": "lowcountry",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=400&q=80",
-        "description_si": "අනුරාධපුරය, කුරුණෑගල සහ මොණරාගල ප්‍රදේශවලින් නිෂ්පාදනය කෙරේ."
+        "description_si": "අනුරාධපුරය, කුරුණෑගල සහ මොණරාගල ප්‍රදේශවලින් නිෂ්පාදනය කෙරේ.",
+        "description_en": "Grown in the Anuradhapura, Kurunegala and Monaragala areas.",
+        "description_ta": "அனுராதபுரம், குருநாகல் மற்றும் மொனராகலை பகுதிகளில் விளைவிக்கப்படுகிறது."
     },
     {
         "id": "ladies_finger",
@@ -158,7 +168,9 @@ VEGETABLE_CATALOG = [
         "category": "lowcountry",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1425543103986-22abb7d7e8d2?w=400&q=80",
-        "description_si": "පහතරට වගා ප්‍රදේශවලින් ඉතා නැවුම්ව දිනපතා සැපයේ."
+        "description_si": "පහතරට වගා ප්‍රදේශවලින් ඉතා නැවුම්ව දිනපතා සැපයේ.",
+        "description_en": "Supplied fresh every day from low-country farming areas.",
+        "description_ta": "தாழ்நில விவசாயப் பகுதிகளிலிருந்து தினமும் புதிதாக வழங்கப்படுகிறது."
     },
     {
         "id": "tomato",
@@ -168,7 +180,9 @@ VEGETABLE_CATALOG = [
         "category": "lowcountry",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=400&q=80",
-        "description_si": "සූරියවැව, කප්පෙටිපොල සහ සූරියකන්ද ප්‍රදේශවලින් ලැබේ."
+        "description_si": "සූරියවැව, කප්පෙටිපොල සහ සූරියකන්ද ප්‍රදේශවලින් ලැබේ.",
+        "description_en": "Comes from the Suriyawewa, Keppetipola and Suriyakanda areas.",
+        "description_ta": "சூரியவெவ, கெப்பெட்டிபொல மற்றும் சூரியகந்த பகுதிகளிலிருந்து வருகிறது."
     },
     {
         "id": "potato_local",
@@ -178,7 +192,9 @@ VEGETABLE_CATALOG = [
         "category": "roots_onions",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&q=80",
-        "description_si": "නුවරඑළිය සහ වැලිමඩ අර්තාපල් අස්වැන්න."
+        "description_si": "නුවරඑළිය සහ වැලිමඩ අර්තාපල් අස්වැන්න.",
+        "description_en": "Potato harvest from Nuwara Eliya and Welimada.",
+        "description_ta": "நுவரெலியா மற்றும் வெலிமடை உருளைக்கிழங்கு அறுவடை."
     },
     {
         "id": "big_onion",
@@ -188,7 +204,9 @@ VEGETABLE_CATALOG = [
         "category": "roots_onions",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=400&q=80",
-        "description_si": "දඹුල්ල සහ ඉන්දියාවෙන්/පාකිස්තානයෙන් ආනයනික ළූණු."
+        "description_si": "දඹුල්ල සහ ඉන්දියාවෙන්/පාකිස්තානයෙන් ආනයනික ළූණු.",
+        "description_en": "From Dambulla, plus onions imported from India/Pakistan.",
+        "description_ta": "தம்புள்ள மற்றும் இந்தியா/பாகிஸ்தானிலிருந்து இறக்குமதி செய்யப்பட்ட வெங்காயம்."
     },
     {
         "id": "green_chilli",
@@ -198,7 +216,9 @@ VEGETABLE_CATALOG = [
         "category": "chillies_spices",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=400&q=80",
-        "description_si": "පුත්තලම, තඹුත්තේගම සහ යාපනයෙන් පැමිණෙන උසස් මිරිස්."
+        "description_si": "පුත්තලම, තඹුත්තේගම සහ යාපනයෙන් පැමිණෙන උසස් මිරිස්.",
+        "description_en": "Quality chillies from Puttalam, Thambuttegama and Jaffna.",
+        "description_ta": "புத்தளம், தம்புத்தேகம மற்றும் யாழ்ப்பாணத்திலிருந்து வரும் தரமான மிளகாய்."
     },
     {
         "id": "lime",
@@ -208,7 +228,9 @@ VEGETABLE_CATALOG = [
         "category": "chillies_spices",
         "unit": "1 kg",
         "image": "https://images.unsplash.com/photo-1534531173927-aeb928d54385?w=400&q=80",
-        "description_si": "මොණරාගල, බිබිල සහ හම්බන්තොටින් සැපයේ."
+        "description_si": "මොණරාගල, බිබිල සහ හම්බන්තොටින් සැපයේ.",
+        "description_en": "Supplied from Monaragala, Bibile and Hambantota.",
+        "description_ta": "மொனராகலை, பிபிலை மற்றும் அம்பாந்தோட்டையிலிருந்து வழங்கப்படுகிறது."
     },
     {
         "id": "gotukola",
@@ -218,7 +240,9 @@ VEGETABLE_CATALOG = [
         "category": "leafy_greens",
         "unit": "1 මිටිය (bundle)",
         "image": "/images/gotukola.png",
-        "description_si": "ගම්පහ සහ කළුතර ප්‍රදේශවල නැවුම් පළා."
+        "description_si": "ගම්පහ සහ කළුතර ප්‍රදේශවල නැවුම් පළා.",
+        "description_en": "Fresh greens from the Gampaha and Kalutara areas.",
+        "description_ta": "கம்பஹா மற்றும் களுத்துறை பகுதிகளின் புதிய கீரை."
     }
 ]
 
@@ -512,7 +536,9 @@ class VegetablePriceScraper:
                 "unit": "kg" if snap["meta"]["vegetable_id"] != "gotukola" else "මිටිය",
                 "source": "official",
                 "source_name": snap["meta"]["source"],
-                "reported_at": date_si(self.market_dates[m_id]) if m_id in self.market_dates else time_str
+                "reported_at": date_si(self.market_dates[m_id]) if m_id in self.market_dates else time_str,
+                # ISO date so the apps can show it in any language
+                "reported_date": self.market_dates.get(m_id, report_date)
             })
 
         for prices in veg_map.values():

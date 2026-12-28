@@ -1,7 +1,7 @@
 import React from 'react';
 import { Linking, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { ExternalLink, Info, RefreshCw, X } from 'lucide-react-native';
-import { Language, OFFICIAL_SOURCES } from '../shared';
+import { Language, localized, OFFICIAL_SOURCES, t } from '../shared';
 import { alpha, colors, shadow } from '../theme';
 import { Txt } from './Txt';
 
@@ -11,7 +11,7 @@ interface AboutDataModalProps {
   language: Language;
 }
 
-export const AboutDataModal: React.FC<AboutDataModalProps> = ({ isOpen, onClose }) => {
+export const AboutDataModal: React.FC<AboutDataModalProps> = ({ isOpen, onClose, language }) => {
   return (
     <Modal visible={isOpen} transparent animationType="fade" onRequestClose={onClose} statusBarTranslucent>
       <View style={styles.backdrop}>
@@ -23,8 +23,8 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ isOpen, onClose 
                 <Info size={22} color={colors.emerald[600]} />
               </View>
               <View style={{ flex: 1 }}>
-                <Txt size={16} weight="extrabold">දත්ත මූලාශ්‍ර සහ ක්‍රමවේදය (Data Provenance & Methodology)</Txt>
-                <Txt size={12} color={colors.slate[500]}>"අද එළවළු මිල" යෙදුම මගින් පාරදෘශ්‍යභාවය සහ දත්ත නිරවද්‍යතාවය තහවුරු කරයි</Txt>
+                <Txt size={16} weight="extrabold">{t('about_title', language)}</Txt>
+                <Txt size={12} color={colors.slate[500]}>{t('about_subtitle', language)}</Txt>
               </View>
               <Pressable onPress={onClose} hitSlop={10}>
                 <X size={20} color={colors.slate[400]} />
@@ -35,33 +35,33 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ isOpen, onClose 
             <View style={styles.schedule}>
               <View style={[styles.row, { gap: 8 }]}>
                 <RefreshCw size={16} color={colors.emerald[800]} />
-                <Txt size={14} weight="bold" color={colors.emerald[800]}>යාවත්කාලීන වන ආකාරය (Update Schedule):</Txt>
+                <Txt size={14} weight="bold" color={colors.emerald[800]}>{t('about_schedule_title', language)}</Txt>
               </View>
               <Txt size={12} color={colors.slate[700]} style={{ lineHeight: 20 }}>
-                නිල මූලාශ්‍ර (දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානය සහ HARTI) දිනකට වරක් නව තොග මිල නිකුත් කරයි. අපගේ ස්වයංක්‍රීය පද්ධතිය දිනපතා පෙ.ව. 6:00 සහ ප.ව. 6:00 (ශ්‍රී ලංකා වේලාව) මෙම මූලාශ්‍ර පරීක්ෂා කර නවතම මිල ප්‍රකාශයට පත් කරයි. දින 3 කට වඩා පැරණි මිල ඇති වෙළඳපොලවල් පෙන්වනු නොලැබේ. සල්ලර මිල යනු තොග මිල × 1.25 ලෙස ගණනය කළ ඇස්තමේන්තුවකි.
+                {t('about_schedule_body', language)}
               </Txt>
             </View>
 
             {/* Official Sources List */}
-            <Txt size={14} weight="bold" style={{ marginTop: 16, marginBottom: 10 }}>නිල රාජ්‍ය දත්ත මූලාශ්‍ර:</Txt>
+            <Txt size={14} weight="bold" style={{ marginTop: 16, marginBottom: 10 }}>{t('about_sources_title', language)}</Txt>
             <View style={{ gap: 12 }}>
               {OFFICIAL_SOURCES.map(source => (
                 <View key={source.website} style={styles.source}>
                   <View style={[styles.row, { justifyContent: 'space-between', gap: 8 }]}>
-                    <Txt size={12} weight="bold" style={{ flex: 1 }}>{source.name_si}</Txt>
+                    <Txt size={12} weight="bold" style={{ flex: 1 }}>{localized(source, 'name', language)}</Txt>
                     <Pressable onPress={() => Linking.openURL(source.website)} hitSlop={8}>
                       <ExternalLink size={15} color={colors.emerald[600]} />
                     </Pressable>
                   </View>
-                  <Txt size={11} color={colors.slate[500]}>{source.description_si}</Txt>
-                  <Txt size={10} weight="semibold" color={colors.emerald[600]}>සංඛ්‍යාතය: {source.update_frequency}</Txt>
+                  <Txt size={11} color={colors.slate[500]}>{localized(source, 'description', language)}</Txt>
+                  <Txt size={10} weight="semibold" color={colors.emerald[600]}>{t('source_frequency', language)}: {t('freq_daily', language)}</Txt>
                 </View>
               ))}
             </View>
 
             <View style={styles.footer}>
               <Pressable onPress={onClose} style={styles.okButton}>
-                <Txt size={12} weight="bold" color={colors.white}>තේරුණා, වසා දමන්න</Txt>
+                <Txt size={12} weight="bold" color={colors.white}>{t('about_ok_close', language)}</Txt>
               </Pressable>
             </View>
 

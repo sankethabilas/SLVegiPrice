@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Image, Pressable, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { ArrowRightLeft, Building2, ChevronDown, Sparkles } from 'lucide-react-native';
-import { formatPrice, Language, Vegetable } from '../shared';
+import { currency, formatDate, formatPrice, Language, localized, marketName, t, Vegetable } from '../shared';
 import { imageSource } from '../data';
 import { alpha, colors, shadow } from '../theme';
 import { SelectSheet } from './SelectSheet';
@@ -32,6 +32,7 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
   const selectedVeg = vegetables.find(v => v.id === selectedVegId) || vegetables[0];
 
   if (!selectedVeg) return null;
+  const vegLabel = (v: Vegetable) => (language === 'en' ? v.name_en : `${localized(v, 'name', language)} (${v.name_en})`);
 
   // Find min price market and max price market
   const sortedPrices = [...selectedVeg.prices].sort((a, b) => a.price_avg - b.price_avg);
@@ -49,23 +50,23 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
         </View>
         <View style={{ flex: 1 }}>
           <View style={[styles.row, { flexWrap: 'wrap' }]}>
-            <Txt size={17} weight="extrabold" color={colors.white}>වෙළඳපොල සංසන්දනය (Market Side-by-Side)</Txt>
+            <Txt size={17} weight="extrabold" color={colors.white}>{t('compare_title', language)}</Txt>
             <View style={styles.liveBadge}>
-              <Txt size={10} weight="bold" color={colors.emerald[300]}>සජීවී දත්ත</Txt>
+              <Txt size={10} weight="bold" color={colors.emerald[300]}>{t('live_data', language)}</Txt>
             </View>
           </View>
           <Txt size={12} color={alpha(colors.emerald[200], 0.8)}>
-            එකම එළවළු වර්ගය සදහා ප්‍රධාන ආර්ථික මධ්‍යස්ථානවල මිල පැත්තෙන් පැත්ත තබා සසඳන්න
+            {t('compare_subtitle', language)}
           </Txt>
         </View>
       </View>
 
       {/* Vegetable Switcher */}
       <View style={styles.switcher}>
-        <Txt size={12} weight="bold" color={colors.emerald[300]}>එළවළු තෝරන්න:</Txt>
+        <Txt size={12} weight="bold" color={colors.emerald[300]}>{t('select_vegetable', language)}</Txt>
         <Pressable onPress={() => setIsPickerOpen(true)} style={styles.select}>
           <Txt size={12} weight="bold" color={colors.white} numberOfLines={1} style={{ flex: 1 }}>
-            {selectedVeg.name_si} ({selectedVeg.name_en})
+            {vegLabel(selectedVeg)}
           </Txt>
           <ChevronDown size={14} color={colors.emerald[400]} />
         </Pressable>
@@ -77,9 +78,9 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
           <Image source={imageSource(selectedVeg.image)} style={styles.image} />
           <View style={{ flex: 1 }}>
             <Txt size={17} weight="bold" color={colors.white}>
-              {selectedVeg.name_si} <Txt size={12} color={colors.emerald[300]}>({selectedVeg.name_en})</Txt>
+              {localized(selectedVeg, 'name', language)} {language !== 'en' && <Txt size={12} color={colors.emerald[300]}>({selectedVeg.name_en})</Txt>}
             </Txt>
-            <Txt size={12} color={alpha(colors.emerald[200], 0.9)}>{selectedVeg.description_si}</Txt>
+            <Txt size={12} color={alpha(colors.emerald[200], 0.9)}>{localized(selectedVeg, 'description', language)}</Txt>
           </View>
         </View>
 
@@ -87,13 +88,13 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
         {cheapestMarket && (
           <View style={styles.insight}>
             <View style={{ flex: 1 }}>
-              <Txt size={10} color={colors.amber[300]}>අඩුම මිල ඇති මධ්‍යස්ථානය:</Txt>
+              <Txt size={10} color={colors.amber[300]}>{t('cheapest_market', language)}</Txt>
               <Txt size={13} weight="extrabold" color={colors.white}>
-                {cheapestMarket.market_name_si} ({formatPrice(cheapestMarket.price_avg, language)})
+                {marketName(cheapestMarket.market_id, language, cheapestMarket)} ({formatPrice(cheapestMarket.price_avg, language)})
               </Txt>
             </View>
             <View style={styles.saving}>
-              <Txt size={12} weight="bold" color={colors.emerald[950]}>-රු. {priceDifference} වාසියක්!</Txt>
+              <Txt size={12} weight="bold" color={colors.emerald[950]}>{t('saving_amount', language).replace('{amount}', `${currency(language)} ${priceDifference}`)}</Txt>
             </View>
           </View>
         )}
@@ -117,33 +118,33 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
               {isCheapest && (
                 <View style={styles.cheapestBadge}>
                   <Sparkles size={11} color={colors.emerald[950]} />
-                  <Txt size={10} weight="extrabold" color={colors.emerald[950]}>හොඳම මිල (Cheapest)</Txt>
+                  <Txt size={10} weight="extrabold" color={colors.emerald[950]}>{t('best_price', language)}</Txt>
                 </View>
               )}
 
               <View style={[styles.row, { marginBottom: 10, marginTop: 4 }]}>
                 <Building2 size={16} color={isCheapest ? colors.amber[400] : colors.emerald[400]} />
-                <Txt size={14} weight="bold" color={colors.white}>{record.market_name_si}</Txt>
+                <Txt size={14} weight="bold" color={colors.white}>{marketName(record.market_id, language, record)}</Txt>
               </View>
 
               <View style={{ gap: 8, marginBottom: 12 }}>
                 <View style={styles.avgBox}>
-                  <Txt size={12} color={colors.emerald[200]}>සාමාන්‍ය තොග මිල:</Txt>
+                  <Txt size={12} color={colors.emerald[200]}>{t('wholesale_avg', language)}</Txt>
                   <Txt size={14} weight="extrabold" color={colors.white} sans>{formatPrice(record.price_avg, language)}</Txt>
                 </View>
                 <View style={styles.spread}>
-                  <Txt size={12} color={alpha(colors.emerald[200], 0.9)}>තොග පරාසය:</Txt>
-                  <Txt size={12} weight="medium" color={alpha(colors.emerald[200], 0.9)} sans>රු. {record.price_min} - {record.price_max}</Txt>
+                  <Txt size={12} color={alpha(colors.emerald[200], 0.9)}>{t('wholesale_range', language)}</Txt>
+                  <Txt size={12} weight="medium" color={alpha(colors.emerald[200], 0.9)} sans>{currency(language)} {record.price_min} - {record.price_max}</Txt>
                 </View>
                 <View style={styles.spread}>
-                  <Txt size={12} color={alpha(colors.emerald[200], 0.9)}>සපයා ඇති සල්ලර මිල:</Txt>
+                  <Txt size={12} color={alpha(colors.emerald[200], 0.9)}>{t('retail_est', language)}</Txt>
                   <Txt size={12} weight="semibold" color={colors.white} sans>{formatPrice(record.price_retail_avg, language)}</Txt>
                 </View>
               </View>
 
               <View style={[styles.spread, styles.cardFooter]}>
-                <Txt size={10} color={colors.emerald[400]}>මුලාශ්‍රය: {record.source_name}</Txt>
-                <Txt size={10} color={colors.emerald[400]} sans>{record.reported_at}</Txt>
+                <Txt size={10} color={colors.emerald[400]}>{t('source_label', language)}: {record.source_name}</Txt>
+                <Txt size={10} color={colors.emerald[400]} sans>{record.reported_date ? formatDate(record.reported_date, language) : record.reported_at}</Txt>
               </View>
             </View>
           );
@@ -152,9 +153,9 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
 
       <SelectSheet
         visible={isPickerOpen}
-        title="එළවළු තෝරන්න:"
+        title={t('select_vegetable', language)}
         selected={selectedVeg.id}
-        options={vegetables.map(v => ({ value: v.id, label: `${v.name_si} (${v.name_en})` }))}
+        options={vegetables.map(v => ({ value: v.id, label: vegLabel(v) }))}
         onSelect={setSelectedVegId}
         onClose={() => setIsPickerOpen(false)}
       />

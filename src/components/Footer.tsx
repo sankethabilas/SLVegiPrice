@@ -36,7 +36,7 @@ export const Footer: React.FC<FooterProps> = ({ language, onOpenAbout }) => {
             className="flex items-center gap-1.5 text-amber-400 hover:text-amber-300 font-bold"
           >
             <ShieldCheck className="w-4 h-4" />
-            <span>දත්ත මූලාශ්‍ර සහ පාරදෘශ්‍යභාවය</span>
+            <span>{t('footer_sources_link', language)}</span>
           </button>
           
           <div className="text-emerald-400 text-[11px] flex items-center gap-1">

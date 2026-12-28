@@ -3,7 +3,7 @@ import { Animated, Easing, Pressable, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Bell, ChevronDown, CloudRain, Database, Eye, RefreshCw, ShoppingBag, Sparkles, Sprout, Tag, User } from 'lucide-react-native';
-import { Language, MARKETS, t } from '../shared';
+import { Language, localized, MARKETS, t } from '../shared';
 import { alpha, colors, shadow } from '../theme';
 import { SelectSheet } from './SelectSheet';
 import { AuthSheet } from './AuthSheet';
@@ -89,7 +89,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Eye size={12} color={isAccessibilityMode ? colors.emerald[950] : colors.emerald[200]} />
             <Txt size={11} weight="bold" color={isAccessibilityMode ? colors.emerald[950] : colors.emerald[200]}>
-              {isAccessibilityMode ? 'ලොකු අකුරු (ලෙස)' : 'සාමාන්‍ය අකුරු'}
+              {isAccessibilityMode ? t('large_text_on', language) : t('normal_text', language)}
             </Txt>
           </Pressable>
 
@@ -126,7 +126,7 @@ export const Header: React.FC<HeaderProps> = ({
         <Pressable onPress={() => setIsMarketPickerOpen(true)} style={styles.marketButton}>
           <Txt size={12} sans>📍</Txt>
           <Txt size={12} weight="bold" color={colors.white} numberOfLines={1} style={{ flexShrink: 1 }}>
-            {selectedMarketId === 'all' ? t('all_markets', language) : selectedMarket?.name_si}
+            {selectedMarketId === 'all' ? t('all_markets', language) : localized(selectedMarket, 'name', language)}
           </Txt>
           <ChevronDown size={14} color={colors.emerald[400]} />
         </Pressable>
@@ -201,11 +201,11 @@ export const Header: React.FC<HeaderProps> = ({
 
       <SelectSheet
         visible={isMarketPickerOpen}
-        title="තෝරාගත් වෙළඳපොල:"
+        title={t('selected_market', language)}
         selected={selectedMarketId}
         options={[
           { value: 'all', label: t('all_markets', language) },
-          ...markets.map(m => ({ value: m.id, label: m.name_si, badge: m.isMajorHub ? 'මධ්‍යස්ථානය' : undefined }))
+          ...markets.map(m => ({ value: m.id, label: localized(m, 'name', language), badge: m.isMajorHub ? t('major_hub', language) : undefined }))
         ]}
         onSelect={setSelectedMarketId}
         onClose={() => setIsMarketPickerOpen(false)}

@@ -1,6 +1,7 @@
 // Formatting utilities for Sri Lanka Vegetable Price Web App
 import { Language, PriceRecord, Vegetable } from '../types';
 import { t } from './translations';
+import { MARKETS } from '../data/mockData';
 
 function median(values: number[]): number {
   const sorted = [...values].sort((a, b) => a - b);
@@ -38,19 +39,51 @@ export function daysSince(isoDate: string): number {
   return Math.round((Date.parse(todaySL) - Date.parse(isoDate)) / 86400000);
 }
 
-export function formatPrice(amount: number, language: string = 'si'): string {
-  const formatted = amount.toFixed(2);
-  if (language === 'en') {
-    return `Rs. ${formatted}`;
-  } else if (language === 'ta') {
-    return `ரூ. ${formatted}`;
-  }
-  // Sinhala default
-  return `රු. ${formatted}`;
+const CURRENCY: Record<Language, string> = { si: 'රු.', en: 'Rs.', ta: 'ரூ.' };
+
+export function currency(language: string = 'si'): string {
+  return CURRENCY[language as Language] ?? CURRENCY.si;
 }
 
-export function formatPriceShort(amount: number): string {
-  return `රු. ${Math.round(amount)}`;
+export function formatPrice(amount: number, language: string = 'si'): string {
+  return `${currency(language)} ${amount.toFixed(2)}`;
+}
+
+// Picks obj.<field>_<lang>, falling back to English, then Sinhala (e.g. name_ta -> name_en -> name_si)
+export function localized(obj: object | undefined, field: string, language: Language): string {
+  const o = (obj ?? {}) as Record<string, unknown>;
+  return String(o[`${field}_${language}`] || o[`${field}_en`] || o[`${field}_si`] || '');
+}
+
+export function marketName(marketId: string, language: Language, record?: PriceRecord): string {
+  const market = MARKETS.find(m => m.id === marketId);
+  if (market) return localized(market, 'name', language);
+  return record ? localized({ name_si: record.market_name_si, name_en: record.market_name_en }, 'name', language) : marketId;
+}
+
+// Units come from the data as 'kg' or Sinhala 'මිටිය' (bunch, for gotukola)
+export function unitLabel(unit: string, language: Language): string {
+  return unit === 'kg' ? 'kg' : t('unit_bunch', language);
+}
+
+// Fixed month names rather than Intl: Hermes (mobile) may ship without si/ta locale data
+const MONTHS: Record<Language, string[]> = {
+  si: ['ජනවාරි', 'පෙබරවාරි', 'මාර්තු', 'අප්‍රේල්', 'මැයි', 'ජූනි', 'ජූලි', 'අගෝස්තු', 'සැප්තැම්බර්', 'ඔක්තෝබර්', 'නොවැම්බර්', 'දෙසැම්බර්'],
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  ta: ['ஜனவரி', 'பிப்ரவரி', 'மார்ச்', 'ஏப்ரல்', 'மே', 'ஜூன்', 'ஜூலை', 'ஆகஸ்ட்', 'செப்டம்பர்', 'அக்டோபர்', 'நவம்பர்', 'டிசம்பர்']
+};
+
+// "2026-12-28" -> "දෙසැම්බර් 28" / "December 28" / "டிசம்பர் 28"
+export function formatDate(isoDate: string, language: Language): string {
+  const [, month, day] = isoDate.split('-').map(Number);
+  if (!month || !day) return isoDate;
+  return `${MONTHS[language][month - 1]} ${day}`;
+}
+
+// Header label for the price date: "අද (දෙසැම්බර් 28)" when it is today, else just the date
+export function formatReportDate(isoDate: string, language: Language): string {
+  const date = formatDate(isoDate, language);
+  return daysSince(isoDate) === 0 ? t('today_label', language).replace('{date}', date) : date;
 }
 
 export function formatPercentChange(change: number): string {
@@ -78,17 +111,4 @@ export function calculateChangePercentage(current: number, previous: number): {
   const formatted = `${isUp ? '+' : ''}${percent}%`;
   
   return { percent, formatted, isUp, isNeutral };
-}
-
-export function getTodaySinhalaDate(): string {
-  const now = new Date();
-  const year = now.getFullYear();
-  const monthNames = [
-    'ජනවාරි', 'පෙබරවාරි', 'මාර්තු', 'අප්‍රේල්', 'මැයි', 'ජූනි',
-    'ජූලි', 'අගෝස්තු', 'සැප්තැම්බර්', 'ඔක්තෝබර්', 'නොවැම්බර්', 'දෙසැම්බර්'
-  ];
-  const month = monthNames[now.getMonth()];
-  const day = now.getDate();
-  
-  return `${year} ${month} ${day}`;
 }
