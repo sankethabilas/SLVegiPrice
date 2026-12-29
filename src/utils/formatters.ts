@@ -106,9 +106,9 @@ export function defaultComparisonDate(veg: Vegetable): string | undefined {
   return best;
 }
 
-// Units come from the data as 'kg' or Sinhala 'මිටිය' (bunch, for gotukola)
+// Units come from the data as 'kg' / '1 kg', or Sinhala 'මිටිය' / '1 මිටිය (bundle)' for gotukola
 export function unitLabel(unit: string, language: Language): string {
-  return unit === 'kg' ? 'kg' : t('unit_bunch', language);
+  return unit.includes('kg') ? 'kg' : t('unit_bunch', language);
 }
 
 // Fixed month names rather than Intl: Hermes (mobile) may ship without si/ta locale data
