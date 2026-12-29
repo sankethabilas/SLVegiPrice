@@ -1,8 +1,18 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Language } from '../types';
 import { LogIn, UserPlus, X } from 'lucide-react';
 import { t } from '../utils/translations';
 import { authClient } from '../utils/auth';
+
+// "{terms}" / "{privacy}" in the text become links to the legal pages (opened by App from the URL hash)
+const withLegalLinks = (text: string, language: Language, onClick: () => void) =>
+  text.split(/(\{terms\}|\{privacy\})/).map((part, i) =>
+    part === '{terms}' || part === '{privacy}' ? (
+      <a key={i} href={part === '{terms}' ? '#terms' : '#privacy'} onClick={onClick} className="underline font-bold text-emerald-800 dark:text-emerald-300">
+        {t(part === '{terms}' ? 'footer_terms' : 'footer_privacy', language)}
+      </a>
+    ) : part
+  );
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -12,9 +22,9 @@ interface AuthModalProps {
 
 type Mode = 'sign_in' | 'sign_up';
 
-// Better Auth reports a failed fetch with no HTTP status
+// Better Auth reports a failed fetch with no HTTP status, or a proxy 5xx when server/ is down
 const errorKey = (mode: Mode, status?: number) =>
-  !status ? 'auth_network_error' : mode === 'sign_in' ? 'auth_error' : 'auth_signup_error';
+  !status || status >= 500 ? 'auth_network_error' : mode === 'sign_in' ? 'auth_error' : 'auth_signup_error';
 
 export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, language }) => {
   const [mode, setMode] = useState<Mode>('sign_in');
@@ -23,6 +33,13 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, language 
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [isBusy, setIsBusy] = useState(false);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -71,23 +88,23 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, language 
         onClick={(e) => e.stopPropagation()}
         className="bg-white dark:bg-slate-900 rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-800 font-sinhala relative"
       >
-        <button onClick={onClose} aria-label="Close" className="absolute top-5 right-5 text-slate-400 hover:text-slate-600 dark:hover:text-white">
+        <button autoFocus onClick={onClose} aria-label={t('close', language)} className="absolute top-5 right-5 text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white">
           <X className="w-5 h-5" />
         </button>
 
-        <h3 id="auth-title" className="text-xl font-black text-slate-900 dark:text-white mb-4">
+        <h2 id="auth-title" className="text-xl font-black text-slate-900 dark:text-white mb-4">
           {t(`auth_${mode}`, language)}
-        </h3>
+        </h2>
 
-        <div className="grid grid-cols-2 gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl mb-5" role="tablist">
+        <div className="grid grid-cols-2 gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-2xl mb-5">
           {(['sign_in', 'sign_up'] as Mode[]).map((m) => (
             <button
               key={m}
-              role="tab"
-              aria-selected={mode === m}
+              type="button"
+              aria-pressed={mode === m}
               onClick={() => { setMode(m); setError(null); }}
               className={`flex items-center justify-center gap-2 py-2 rounded-xl text-sm font-bold transition-colors ${
-                mode === m ? 'bg-emerald-600 text-white shadow' : 'text-slate-600 dark:text-slate-300'
+                mode === m ? 'bg-emerald-700 text-white shadow' : 'text-slate-600 dark:text-slate-300'
               }`}
             >
               {m === 'sign_in' ? <LogIn className="w-4 h-4" /> : <UserPlus className="w-4 h-4" />}
@@ -130,8 +147,15 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, language 
               aria-label={t('auth_password', language)}
               className={inputClass}
             />
-            {mode === 'sign_up' && <p className="text-xs text-slate-500 mt-1 px-1">{t('auth_password_hint', language)}</p>}
+            {mode === 'sign_up' && <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 px-1">{t('auth_password_hint', language)}</p>}
           </div>
+
+          {mode === 'sign_up' && (
+            <label className="flex items-start gap-2 px-1 text-xs text-slate-700 dark:text-slate-300">
+              <input required type="checkbox" className="mt-0.5 w-4 h-4 shrink-0 accent-emerald-700" />
+              <span>{withLegalLinks(t('auth_agree', language), language, onClose)}</span>
+            </label>
+          )}
 
           {error && (
             <p role="alert" className="text-sm text-red-700 dark:text-red-300 bg-red-50 dark:bg-red-950/40 border border-red-300 dark:border-red-800 rounded-2xl px-3 py-2">
@@ -142,25 +166,29 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, language 
           <button
             type="submit"
             disabled={isBusy}
-            className="w-full py-3 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-60 text-white font-bold rounded-2xl shadow transition-colors"
+            className="w-full py-3 bg-emerald-700 hover:bg-emerald-800 disabled:opacity-60 text-white font-bold rounded-2xl shadow transition-colors"
           >
             {t(`auth_${mode}`, language)}
           </button>
         </form>
 
-        <div className="flex items-center gap-3 my-4 text-xs text-slate-400">
+        <div className="flex items-center gap-3 my-4 text-xs text-slate-600 dark:text-slate-400">
           <span className="flex-1 h-px bg-slate-200 dark:bg-slate-700" />
           {t('auth_or', language)}
           <span className="flex-1 h-px bg-slate-200 dark:bg-slate-700" />
         </div>
 
         <button
+          type="button"
           onClick={google}
           className="w-full flex items-center justify-center gap-3 py-3 border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-800 dark:text-white font-bold rounded-2xl transition-colors"
         >
           <span className="text-lg font-black font-sans text-blue-600" aria-hidden>G</span>
           {t('auth_google', language)}
         </button>
+        <p className="text-xs text-slate-600 dark:text-slate-400 mt-3 text-center">
+          {withLegalLinks(t('auth_google_consent', language), language, onClose)}
+        </p>
       </div>
     </div>
   );

@@ -16,8 +16,11 @@ export {
   defaultComparisonDate,
   pricedMarketCount,
   formatPercentChange,
+  forecastFor,
+  forecastLabel,
   calculateChangePercentage
 } from '../../src/utils/formatters';
 export type { DayPrice } from '../../src/utils/formatters';
 export { MARKETS, CATEGORIES, OFFICIAL_SOURCES, MOCK_VEGETABLES } from '../../src/data/mockData';
 export * from '../../src/utils/weather';
+export * from '../../src/utils/legal';

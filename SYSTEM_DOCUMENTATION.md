@@ -11,9 +11,7 @@
 
 ## 1. Executive Summary
 
-**SLVegiPrice ("අද එළවළු මිල")** is an open-source, mobile-first agricultural price intelligence web application and automated ETL data pipeline tailored for the Sri Lankan economy. It empowers Sri Lankan consumers, farming communities, small retail vendors, and commercial buyers by democratizing daily wholesale and retail vegetable price information across major Dedicated Economic Centres (DECs).
-
-The platform bridges a persistent information asymmetry in Sri Lanka's domestic food supply chain by ingesting official daily price bulletins from government institutes, normalising and enriching the data, estimating realistic retail prices, visualizing temporal price trends, facilitating multi-market arbitrage comparisons, and enabling crowdsourced community spot reporting.
+**SLVegiPrice ("අද එළවළු මිල")** is an open-s  
 
 ### Core Objectives
 1. **Price Transparency:** Deliver transparent wholesale and estimated retail pricing for common domestic vegetables.

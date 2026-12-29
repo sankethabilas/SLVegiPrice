@@ -170,7 +170,7 @@ export const MarketComparison: React.FC<MarketComparisonProps> = ({
                   <Building2 className="w-4 h-4 text-slate-500" />
                   <h4 className="font-bold text-sm text-slate-300 font-sinhala">{marketName(record.market_id, language, record)}</h4>
                 </div>
-                <p className="text-xs text-slate-400 font-sinhala">{t('no_price_this_day', language)}</p>
+                <p className="text-xs text-slate-500 font-sinhala">{t('no_price_this_day', language)}</p>
               </div>
             );
           }

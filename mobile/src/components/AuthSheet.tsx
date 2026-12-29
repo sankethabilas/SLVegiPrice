@@ -15,9 +15,9 @@ interface AuthSheetProps {
 
 type Mode = 'sign_in' | 'sign_up';
 
-// Better Auth reports a failed fetch with no HTTP status
+// Better Auth reports a failed fetch with no HTTP status, or a proxy 5xx when server/ is down
 const errorKey = (mode: Mode, status?: number) =>
-  !status ? 'auth_network_error' : mode === 'sign_in' ? 'auth_error' : 'auth_signup_error';
+  !status || status >= 500 ? 'auth_network_error' : mode === 'sign_in' ? 'auth_error' : 'auth_signup_error';
 
 // Bottom sheet: sign in / sign up form, or the account and sign out when signed in
 export const AuthSheet: React.FC<AuthSheetProps> = ({ visible, onClose, language }) => {

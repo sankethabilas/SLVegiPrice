@@ -1,8 +1,9 @@
 import React from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Linking, Pressable, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ShieldCheck } from 'lucide-react-native';
-import { Language, t } from '../shared';
+import { CONTACT_EMAIL, Language, LEGAL_DOCS, LIVE_SITE_URL, OPERATOR_NAME, t } from '../shared';
+import { SITE_URL } from '../data';
 import { alpha, colors } from '../theme';
 import { Txt } from './Txt';
 
@@ -33,7 +34,28 @@ export const Footer: React.FC<FooterProps> = ({ language, onOpenAbout }) => {
         <ShieldCheck size={16} color={colors.amber[400]} />
         <Txt size={12} weight="bold" color={colors.amber[400]}>{t('footer_sources_link', language)}</Txt>
       </Pressable>
-      <Txt size={11} color={colors.emerald[400]}>{t('footer_rights', language)}</Txt>
+      <Txt size={12} color={alpha(colors.emerald[300], 0.8)} style={{ textAlign: 'center' }}>
+        {t('footer_not_affiliated', language)}
+      </Txt>
+      <Pressable onPress={() => Linking.openURL(`mailto:${CONTACT_EMAIL}`)} accessibilityRole="link">
+        <Txt size={12} color={alpha(colors.emerald[300], 0.8)} style={{ textAlign: 'center' }}>
+          {t('footer_operator', language).replace('{name}', OPERATOR_NAME)} · {CONTACT_EMAIL}
+        </Txt>
+      </Pressable>
+
+      {/* Legal pages live on the website (English) */}
+      <View style={[styles.row, { flexWrap: 'wrap', justifyContent: 'center', columnGap: 16 }]}>
+        {LEGAL_DOCS.map((doc) => (
+          <Pressable
+            key={doc}
+            accessibilityRole="link"
+            onPress={() => Linking.openURL(`${(SITE_URL ?? LIVE_SITE_URL).replace(/\/$/, '')}/#${doc}`)}
+          >
+            <Txt size={12} color={colors.emerald[200]} style={{ textDecorationLine: 'underline' }}>{t(`footer_${doc}`, language)}</Txt>
+          </Pressable>
+        ))}
+      </View>
+      <Txt size={11} color={colors.emerald[400]}>© {new Date().getFullYear()} {OPERATOR_NAME}. {t('footer_rights', language)}</Txt>
     </View>
   );
 };

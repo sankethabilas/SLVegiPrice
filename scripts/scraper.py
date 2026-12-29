@@ -66,20 +66,21 @@ SL_TZ = timezone(timedelta(hours=5, minutes=30))
 # Only wholesale prices are published; retail is shown as an estimate ("Estimated Retail" column)
 RETAIL_MARKUP = 1.25
 
-# Catalog vegetable id -> product name used by the Dambulla DEC API
+# Catalog vegetable id -> product names used by the Dambulla DEC API, in order of preference.
+# Local and imported big onion are separate series: the first name found is used, never both.
 DAMBULLA_PRODUCT_NAMES = {
-    "carrot": "Nuwaraeliya Carrot",
-    "beans": "Beans",
-    "leeks": "Leeks",
-    "cabbage": "Cabbage",
-    "brinjal": "Brinjal",
-    "ladies_finger": "Lady's Fingers",
-    "tomato": "Tomato",
-    "potato_local": "Potatoes - Nuwaraeliya",
-    "big_onion": "Big Onion Lanka",
-    "green_chilli": "Green Chili",
-    "lime": "Lime",
-    "gotukola": "Gotukola",
+    "carrot": ["Nuwaraeliya Carrot"],
+    "beans": ["Beans"],
+    "leeks": ["Leeks"],
+    "cabbage": ["Cabbage"],
+    "brinjal": ["Brinjal"],
+    "ladies_finger": ["Lady's Fingers"],
+    "tomato": ["Tomato"],
+    "potato_local": ["Potatoes - Nuwaraeliya"],
+    "big_onion": ["Big Onion Lanka", "Big Onion Import"],
+    "green_chilli": ["Green Chili"],
+    "lime": ["Lime"],
+    "gotukola": ["Gotukola"],
 }
 
 # Catalog vegetable id -> GoviSaviya item names, in order of preference
@@ -92,7 +93,7 @@ GOVISAVIYA_ITEM_NAMES = {
     "ladies_finger": ["Ladies Fingers"],
     "tomato": ["Tomato"],
     "potato_local": ["Potato (Nuwaraeliya)", "Potato (Welimada)"],
-    "big_onion": ["Big-onion Local"],
+    "big_onion": ["Big-onion Local", "B'Onion Imported"],
     "green_chilli": ["Green Chillies"],
     "lime": ["Lime"],
     "gotukola": [],
@@ -314,7 +315,7 @@ class VegetablePriceScraper:
             return []
 
         for v in VEGETABLE_CATALOG:
-            row = products.get(DAMBULLA_PRODUCT_NAMES[v["id"]].lower())
+            row = next((products[n.lower()] for n in DAMBULLA_PRODUCT_NAMES[v["id"]] if n.lower() in products), None)
             if not row:
                 logger.warning(f"No Dambulla DEC price for {v['name_en']} on {report_date}")
                 continue
@@ -344,7 +345,9 @@ class VegetablePriceScraper:
                 "meta": {
                     "vegetable_id": v["id"],
                     "market_id": "dambulla",
-                    "source": "Dambulla DEC"
+                    "source": "Dambulla DEC",
+                    # Which product series was used, so the forecast trains on the same one
+                    "product_name": row["product"]["name"].strip()
                 },
                 "price_min": p_min,
                 "price_max": p_max,
@@ -539,6 +542,7 @@ class VegetablePriceScraper:
                 "unit": "kg" if snap["meta"]["vegetable_id"] != "gotukola" else "මිටිය",
                 "source": "official",
                 "source_name": snap["meta"]["source"],
+                **({"product_name": snap["meta"]["product_name"]} if snap["meta"].get("product_name") else {}),
                 "reported_at": date_si(self.market_dates[m_id]) if m_id in self.market_dates else time_str,
                 # ISO date so the apps can show it in any language
                 "reported_date": self.market_dates.get(m_id, report_date),

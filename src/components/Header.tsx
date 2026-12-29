@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Language, Market } from '../types';
 import { MARKETS } from '../data/mockData';
-import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, Database, CloudRain, Sprout, Tag, User, LogOut } from 'lucide-react';
+import { ShoppingBag, Bell, RefreshCw, ChevronDown, Sparkles, Eye, CloudRain, Sprout, Tag, User, LogOut } from 'lucide-react';
 import { t } from '../utils/translations';
 import { localized } from '../utils/formatters';
-import { authClient } from '../utils/auth';
+import { AUTH_ENABLED, authClient } from '../utils/auth';
 import { AuthModal } from './AuthModal';
 
 export type AppView = 'prices' | 'weather' | 'guides';
@@ -66,14 +66,7 @@ export const Header: React.FC<HeaderProps> = ({
           </span>
           <span className="font-semibold text-[11px] font-sinhala">
             {t('live_status', language)}: <strong className="text-white">{lastUpdatedTime}</strong>
-          </span>
-
-          {/* MongoDB badge */}
-          <span className="bg-emerald-800/90 text-amber-300 text-[10px] font-extrabold px-2 py-0.5 rounded-full border border-emerald-600/80 flex items-center gap-1">
-            <Database className="w-3 h-3 text-emerald-400" />
-            MongoDB Time-Series
-          </span>
-        </div>
+          </span>        </div>
 
         <div className="flex items-center gap-3">
           {/* Accessibility Large Text Toggle */}
@@ -101,7 +94,7 @@ export const Header: React.FC<HeaderProps> = ({
       </div>
 
       {/* Main Header Container */}
-      <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <div className="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         
         {/* Brand Logo & Title */}
         <div className="flex items-center gap-3">
@@ -238,7 +231,7 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
               )}
             </div>
-          ) : (
+          ) : AUTH_ENABLED && (
             <button
               onClick={() => setIsAuthOpen(true)}
               className="flex items-center gap-1.5 px-3 py-2 bg-emerald-900/90 hover:bg-emerald-800 text-emerald-100 text-xs font-bold rounded-xl border border-emerald-700/80 transition-colors"

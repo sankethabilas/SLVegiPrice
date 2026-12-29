@@ -1,0 +1,3 @@
+# Extra packages for scripts/forecast/experiments.py and FORECAST_USE_CRAN=1 (on top of requirements.txt)
+holidays==0.111
+pyreadr==0.5.9

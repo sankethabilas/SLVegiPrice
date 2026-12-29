@@ -55,9 +55,9 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
               <ShoppingBag className="w-5 h-5 text-amber-400" />
             </div>
             <div>
-              <h3 className="font-extrabold text-base font-sinhala">
+              <h2 className="font-extrabold text-base font-sinhala">
                 {t('shopping_title', language)}
-              </h3>
+              </h2>
               <p className="text-xs text-emerald-200 font-sinhala">
                 {t('share_market', language)}: {localized(selectedMarket, 'name', language)}
               </p>
@@ -74,7 +74,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
         {/* Content List */}
         <div className="p-4 flex-1 overflow-y-auto space-y-3 font-sinhala">
           {items.length === 0 ? (
-            <div className="py-12 text-center text-slate-400 space-y-3">
+            <div className="py-12 text-center text-slate-500 space-y-3">
               <Calculator className="w-12 h-12 mx-auto text-slate-300 dark:text-slate-700" />
               <p className="text-sm">{t('empty_list', language)}</p>
             </div>

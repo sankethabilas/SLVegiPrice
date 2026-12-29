@@ -37,6 +37,8 @@ export interface PriceRecord {
   reported_date?: string;
   // Recent daily average prices at this market, used to compare markets on the same day
   history?: { date: string; price: number }[];
+  // Market's own product name, when a vegetable has more than one (e.g. "Big Onion Import")
+  product_name?: string;
 }
 
 export interface Vegetable {
@@ -59,35 +61,27 @@ export interface Vegetable {
   }[];
 }
 
-export interface UserReport {
-  id: string;
-  vegetable_id: string;
-  vegetable_name_si: string;
-  market_id: string;
-  market_name_si: string;
+// Expected wholesale price h days after base_date (public/data/forecasts.json, from scripts/forecast/predict.py)
+export interface ForecastPoint {
+  h: number;
+  date: string;
   price: number;
-  unit: string;
-  reporter_type: 'shopper' | 'vendor' | 'farmer';
-  reporter_name: string;
-  reporter_streak?: number;
-  timestamp: string;
-  verified: boolean;
-  upvotes: number;
-  isOutlier?: boolean;
+  low: number;
+  high: number;
+  typical_error_pct: number;
+  // Not accurate enough for a single price yet: show the range only
+  range_only?: boolean;
 }
 
-export interface PriceAlert {
-  id: string;
-  vegetable_id: string;
-  vegetable_name_si: string;
-  target_price: number;
+export interface ForecastItem {
+  base_price: number;
+  forecasts: ForecastPoint[];
+}
+
+export interface ForecastBundle {
+  base_date: string;
   market_id: string;
-  market_name_si: string;
-  condition: 'below' | 'above';
-  notify_channel: 'whatsapp' | 'sms' | 'email';
-  contact: string;
-  active: boolean;
-  created_at: string;
+  items: Record<string, ForecastItem>;
 }
 
 export interface ShoppingItem {

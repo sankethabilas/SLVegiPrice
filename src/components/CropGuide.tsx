@@ -66,7 +66,7 @@ export const CropGuide: React.FC<CropGuideProps> = ({ vegetables, language, isAc
               aria-pressed={v.id === veg?.id}
               className={`shrink-0 flex items-center gap-2 pl-1 pr-3 py-1 rounded-2xl border text-sm font-bold transition-all ${
                 v.id === veg?.id
-                  ? 'bg-emerald-600 border-emerald-600 text-white shadow'
+                  ? 'bg-emerald-700 border-emerald-700 text-white shadow'
                   : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-emerald-400'
               }`}
             >
@@ -90,7 +90,7 @@ export const CropGuide: React.FC<CropGuideProps> = ({ vegetables, language, isAc
             <img src={veg.image} alt="" className="w-14 h-14 rounded-2xl object-cover bg-white border border-slate-200 dark:border-slate-700" />
             <div>
               <h3 className={`${big ? 'text-2xl' : 'text-lg'} font-black text-slate-900 dark:text-white`}>{vegName(veg)}</h3>
-              <p className="text-xs text-slate-500 dark:text-slate-400">{t('guide_credit', language)}</p>
+              <p className="text-xs text-slate-600 dark:text-slate-400">{t('guide_credit', language)}</p>
             </div>
           </div>
 

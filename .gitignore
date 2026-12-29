@@ -38,3 +38,13 @@ android/app/src/main/assets/public
 ios/App/Pods
 ios/App/App/public
 ios/DerivedData
+
+# WhatsApp bot session keys and settings (never commit)
+whatsapp-bot/auth/
+whatsapp-bot/state.json
+
+# Python bytecode
+__pycache__/
+
+# Downloaded forecast inputs (CRAN data is GPL-3: keep it out of the repo)
+data/external/

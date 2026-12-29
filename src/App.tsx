@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { App as CapacitorApp } from '@capacitor/app';
-import { Language, Category, Vegetable, ShoppingItem } from './types';
+import { Language, Category, Vegetable, ShoppingItem, ForecastBundle } from './types';
 import { MOCK_VEGETABLES } from './data/mockData';
 import { Header, AppView } from './components/Header';
 import { WeatherForecast } from './components/WeatherForecast';
@@ -13,7 +13,9 @@ import { PriceTrendChart } from './components/PriceTrendChart';
 import { ShoppingListDrawer } from './components/ShoppingListDrawer';
 import { AboutDataModal } from './components/AboutDataModal';
 import { Footer } from './components/Footer';
-import { daysSince, formatReportDate, getDisplayPrice } from './utils/formatters';
+import { LegalPage } from './components/LegalPage';
+import { LEGAL_DOCS, type LegalDoc } from './utils/legal';
+import { daysSince, forecastFor, formatReportDate, getDisplayPrice } from './utils/formatters';
 import { t } from './utils/translations';
 import { DATA_BASE_URL } from './utils/dataSource';
 import { isNative } from './utils/native';
@@ -21,6 +23,12 @@ import { ArrowRightLeft, AlertTriangle } from 'lucide-react';
 
 // Show a warning when the newest official prices are older than this many days
 const STALE_AFTER_DAYS = 2;
+
+// #privacy, #terms, #cookies open the legal pages, so they can be linked to
+const legalDocFromHash = (): LegalDoc | null => {
+  const hash = window.location.hash.slice(1);
+  return (LEGAL_DOCS as string[]).includes(hash) ? (hash as LegalDoc) : null;
+};
 
 interface PriceMeta {
   report_date?: string;
@@ -40,7 +48,22 @@ export function App() {
   // Modals & Panels State
   const [isShoppingListOpen, setIsShoppingListOpen] = useState<boolean>(false);
   const [isAboutModalOpen, setIsAboutModalOpen] = useState<boolean>(false);
-  
+  const [legalDoc, setLegalDoc] = useState<LegalDoc | null>(legalDocFromHash);
+
+  useEffect(() => {
+    const onHashChange = () => setLegalDoc(legalDocFromHash());
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const closeLegal = () => {
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+    setLegalDoc(null);
+  };
+
+  // Screen readers pick the voice from <html lang>
+  useEffect(() => { document.documentElement.lang = language; }, [language]);
+
   // Selected Vegetable for Detailed Views (Trends / Compare)
   const [trendVeg, setTrendVeg] = useState<Vegetable | null>(null);
   const [compareVeg, setCompareVeg] = useState<Vegetable | null>(null);
@@ -51,6 +74,7 @@ export function App() {
   const [shoppingItems, setShoppingItems] = useState<ShoppingItem[]>([]);
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
   const [meta, setMeta] = useState<PriceMeta | null>(null);
+  const [forecasts, setForecasts] = useState<ForecastBundle | null>(null);
 
   // Filtered Vegetables
   const filteredVegetables = useMemo(() => {
@@ -103,8 +127,19 @@ export function App() {
     setShoppingItems(shoppingItems.filter(item => item.vegetable_id !== vegId));
   };
 
+  // Price forecasts are optional: a missing or broken forecasts.json just hides them
+  const fetchForecasts = async () => {
+    try {
+      const res = await fetch(`${DATA_BASE_URL}/forecasts.json?t=${Date.now()}`);
+      setForecasts(res.ok ? await res.json() : null);
+    } catch {
+      setForecasts(null);
+    }
+  };
+
   // Fetch live prices from public JSON endpoint or scraper sync
   const fetchLivePrices = async () => {
+    fetchForecasts();
     try {
       const [res, metaRes] = await Promise.all([
         fetch(`${DATA_BASE_URL}/prices.json?t=${Date.now()}`),
@@ -135,15 +170,22 @@ export function App() {
     setTimeout(() => setIsRefreshing(false), 800);
   };
 
-  // Android back button: close the topmost open panel first, otherwise leave the app
-  const closeTopPanel = useRef<() => boolean>(() => false);
-  closeTopPanel.current = () => {
+  // Android back button and Escape: close the topmost open panel first; back also returns to prices, then leaves the app
+  const closeTopPanel = useRef<(includeView?: boolean) => boolean>(() => false);
+  closeTopPanel.current = (includeView = true) => {
+    if (legalDoc) { closeLegal(); return true; }
     if (isShoppingListOpen) { setIsShoppingListOpen(false); return true; }
     if (isAboutModalOpen) { setIsAboutModalOpen(false); return true; }
     if (trendVeg) { setTrendVeg(null); return true; }
-    if (view !== 'prices') { setView('prices'); return true; }
+    if (includeView && view !== 'prices') { setView('prices'); return true; }
     return false;
   };
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => { if (e.key === 'Escape') closeTopPanel.current(false); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   useEffect(() => {
     if (!isNative) return;
@@ -219,6 +261,7 @@ export function App() {
           <PriceTrendChart
             vegetable={trendVeg}
             language={language}
+            forecast={forecastFor(forecasts, trendVeg)}
             onClose={() => setTrendVeg(null)}
           />
         )}
@@ -233,7 +276,7 @@ export function App() {
           </div>
           <button
             onClick={() => setShowCompareSection(!showCompareSection)}
-            className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow transition-all"
+            className="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs rounded-xl shadow transition-all"
           >
             {showCompareSection ? t('hide', language) : t('compare_show', language)}
           </button>
@@ -282,6 +325,8 @@ export function App() {
         onClose={() => setIsAboutModalOpen(false)}
         language={language}
       />
+
+      <LegalPage doc={legalDoc} onClose={closeLegal} />
 
       {/* App Footer */}
       <Footer

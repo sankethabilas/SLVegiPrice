@@ -1,5 +1,5 @@
 import type { ImageSourcePropType } from 'react-native';
-import type { CropGuide, Vegetable } from './shared';
+import type { CropGuide, ForecastBundle, Vegetable } from './shared';
 import bundledPrices from '../../public/data/prices.json';
 import bundledMeta from '../../public/data/meta.json';
 import bundledGuides from '../../public/data/crop_guides.json';
@@ -36,6 +36,16 @@ export async function fetchPublishedPrices(): Promise<{ vegetables: Vegetable[] 
   }
   const meta = metaRes.ok ? ((await metaRes.json()) as PriceMeta) : null;
   return { vegetables, meta };
+}
+
+// No bundled copy: an old forecast would be wrong, so without a live file the app shows none
+export async function fetchForecasts(): Promise<ForecastBundle | null> {
+  try {
+    const res = await fetch(`${DATA_BASE_URL}/forecasts.json?t=${Date.now()}`);
+    return res.ok ? ((await res.json()) as ForecastBundle) : null;
+  } catch {
+    return null;
+  }
 }
 
 export async function fetchCropGuides(): Promise<CropGuide[] | null> {

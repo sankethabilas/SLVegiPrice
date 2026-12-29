@@ -4,3 +4,6 @@ import { createAuthClient } from 'better-auth/react';
 export const authClient = createAuthClient({
   baseURL: import.meta.env.VITE_API_URL ?? window.location.origin
 });
+
+// Production builds offer sign-in only when they are pointed at a deployed auth server
+export const AUTH_ENABLED = import.meta.env.DEV || !!import.meta.env.VITE_API_URL;

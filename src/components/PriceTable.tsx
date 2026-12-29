@@ -55,9 +55,9 @@ export const PriceTable: React.FC<PriceTableProps> = ({
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-4 mb-6">
         <div>
           <div className="flex items-center gap-2">
-            <h3 className="text-xl font-black text-slate-900 dark:text-white">
+            <h2 className="text-xl font-black text-slate-900 dark:text-white">
               {t('table_title', language)}
-            </h3>
+            </h2>
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
             {t('table_subtitle', language)}
@@ -70,7 +70,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
             onClick={() => setViewMode('card')}
             className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
               viewMode === 'card'
-                ? 'bg-emerald-600 text-white shadow-md'
+                ? 'bg-emerald-700 text-white shadow-md'
                 : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
             }`}
           >
@@ -80,7 +80,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
             onClick={() => setViewMode('table')}
             className={`px-3 py-1.5 text-xs font-bold rounded-xl transition-all ${
               viewMode === 'table'
-                ? 'bg-emerald-600 text-white shadow-md'
+                ? 'bg-emerald-700 text-white shadow-md'
                 : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'
             }`}
           >
@@ -125,9 +125,9 @@ export const PriceTable: React.FC<PriceTableProps> = ({
                       className="w-14 h-14 rounded-2xl object-cover border-2 border-emerald-500/40 shadow-sm"
                     />
                     <div>
-                      <h4 className="font-extrabold text-base text-slate-900 dark:text-white">
+                      <h3 className="font-extrabold text-base text-slate-900 dark:text-white">
                         {localized(veg, 'name', language)}
-                      </h4>
+                      </h3>
                       {language !== 'en' && (
                         <span className="text-xs text-slate-500 dark:text-slate-400 font-sans block">
                           {veg.name_en}
@@ -201,7 +201,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
                       className={`p-2 rounded-xl text-xs font-bold flex items-center gap-1 transition-colors ${
                         isInCart
                           ? 'bg-amber-500 text-emerald-950'
-                          : 'bg-emerald-600 text-white hover:bg-emerald-700'
+                          : 'bg-emerald-700 text-white hover:bg-emerald-800'
                       }`}
                       title={isInCart ? t('in_list', language) : t('add_to_list', language)}
                     >
@@ -276,7 +276,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
                         <img src={veg.image} alt={localized(veg, 'name', language)} className="w-10 h-10 rounded-xl object-cover border border-slate-200" />
                         <div>
                           <div className="font-bold text-slate-900 dark:text-white text-sm">{localized(veg, 'name', language)}</div>
-                          {language !== 'en' && <div className="text-slate-400 font-sans text-[11px]">{veg.name_en}</div>}
+                          {language !== 'en' && <div className="text-slate-500 font-sans text-[11px]">{veg.name_en}</div>}
                         </div>
                       </div>
                     </td>
@@ -304,7 +304,7 @@ export const PriceTable: React.FC<PriceTableProps> = ({
                       <div className="flex items-center justify-end gap-1.5">
                         <button
                           onClick={() => onAddToShoppingList(veg)}
-                          className={`p-1.5 rounded-lg text-xs font-bold ${isInCart ? 'bg-amber-500 text-emerald-950' : 'bg-emerald-600 text-white'}`}
+                          className={`p-1.5 rounded-lg text-xs font-bold ${isInCart ? 'bg-amber-500 text-emerald-950' : 'bg-emerald-700 text-white'}`}
                         >
                           <ShoppingBag className="w-3.5 h-3.5" />
                         </button>
