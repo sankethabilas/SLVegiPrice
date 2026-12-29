@@ -1,0 +1,3 @@
+# Data files written by the scraper and forecast scripts: same bytes on every OS
+data/** text eol=lf
+public/data/*.json text eol=lf

@@ -1,0 +1,5 @@
+# Forecast pipeline (scripts/forecast). Python 3.11+
+requests==2.34.2
+numpy==2.2.3
+pandas==3.0.0
+lightgbm==4.7.0
