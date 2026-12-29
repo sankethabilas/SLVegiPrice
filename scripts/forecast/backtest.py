@@ -47,9 +47,9 @@ def bootstrap_interval(rows, h, n=2000, seed=0):
     return round(float(lo), 2), round(float(hi), 2)
 
 
-def run_backtest(df=None):
+def run_backtest(df=None, exog=None):
     df = load_history() if df is None else df
-    panel = build_panel(df)
+    panel = build_panel(df, exog=exog)
     panel["ma7"] = moving_average_7(panel)
     veg_by_product = {pid: veg for veg, pid in catalog_products(df).items()}
     last_date = panel["date"].max()
@@ -112,7 +112,9 @@ def run_backtest(df=None):
 
 
 def main():
-    out = run_backtest()
+    from predict import USE_CRAN, load_training_history
+    out = run_backtest(load_training_history())
+    out["uses_cran"] = USE_CRAN
     os.makedirs(os.path.dirname(BACKTEST_JSON), exist_ok=True)
     with open(BACKTEST_JSON, "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)

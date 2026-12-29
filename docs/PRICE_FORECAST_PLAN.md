@@ -1,6 +1,6 @@
 # Vegetable price forecast: data check and implementation plan
 
-Date: 2026-12-29. Status: Phases 1-3 built (scripts/forecast, data/history, forecasts.json and the app UI). Phase 4 in progress.
+Date: 2026-12-29. Status: Phases 1-3 built (scripts/forecast, data/history, forecasts.json and the app UI). Phase 4 tested; results at the end of section 8.
 
 ## 1. Goal
 
@@ -199,6 +199,29 @@ Test one change at a time. Keep it only if the backtest improves.
 3. Public holidays and festival periods, such as Avurudu, Vesak and Christmas.
 4. Fuel prices (source still to be found).
 5. Peliyagoda and other markets, once about a year of our own HARTI data exists.
+
+**Results (2026-12-29)**, from `scripts/forecast/experiments.py`, saved in `data/forecast/experiments.json`.
+Average percentage error of the model, same monthly backtest as section 5:
+
+| Change | Mean | +1 day | +2 days | +3 days | +7 days | +30 days | Decision |
+|---|---|---|---|---|---|---|---|
+| None (baseline) | 16.92 | 11.49 | 12.93 | 13.97 | 17.61 | 28.62 | |
+| Holidays and festivals | 16.91 | 11.48 | 12.98 | 13.92 | 17.67 | 28.51 | Rejected: no gain |
+| Rainfall, 4 growing areas | 16.77 | 11.49 | 12.99 | 13.94 | 17.35 | 28.10 | Rejected: small gain, needs a second live data feed |
+| CRAN history 2016-2025 | **16.29** | **11.22** | 12.82 | 13.81 | 17.21 | **26.38** | **Kept, switched off** (see below) |
+| CRAN + rainfall | 16.28 | 11.23 | 12.75 | 13.77 | 17.10 | 26.54 | Rejected: same as CRAN alone |
+
+- **CRAN data matches the Dambulla API.** Over 153 to 194 shared days per vegetable, the median ratio is 1.00
+  and 93% to 100% of CRAN prices fall inside the API's min-max range (potato: 73%). It covers 9 of our 12
+  vegetables (not leeks, okra or gotukola).
+- **With CRAN, +30 days passes one of its two release checks.** Its improvement interval is 2.1 to 14.9 points,
+  above zero. Only 74% of real prices fell in its range (the rule needs 75%), so it stays range-only.
+- **CRAN is behind a switch.** `FORECAST_USE_CRAN=1` turns it on (needs `requirements-experiments.txt`).
+  It stays off until the maintainer (Thiyanga S. Talagala, ttalagala@sjp.ac.lk) agrees to forecasts built
+  from the GPL-3 data being published. Raw data is cached in `data/external/`, which is not committed.
+- **Fuel prices: not tested.** No dated price history was found, only news items and gazette notices.
+- **Other markets: not yet possible.** HARTI history in `data/history/harti.csv` started on 2026-12-29;
+  revisit around December 2027.
 
 ## 9. Release rules
 

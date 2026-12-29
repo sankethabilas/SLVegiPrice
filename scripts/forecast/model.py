@@ -6,7 +6,7 @@ One LightGBM model per horizon and quantile. Targets are log(price[t+h] / price[
 import lightgbm as lgb
 import numpy as np
 
-from features import FEATURES
+from features import feature_columns
 
 QUANTILES = {"low": 0.1, "mid": 0.5, "high": 0.9}
 # Share of real prices the widened range should contain
@@ -29,15 +29,17 @@ PARAMS = {
 def fit(train, h):
     """Fits the three quantile models for horizon h on rows with a known target."""
     rows = train[train[f"target_{h}"].notna()]
+    cols = feature_columns(rows)
     return {
-        name: lgb.LGBMRegressor(objective="quantile", alpha=alpha, **PARAMS).fit(rows[FEATURES], rows[f"target_{h}"])
+        name: lgb.LGBMRegressor(objective="quantile", alpha=alpha, **PARAMS).fit(rows[cols], rows[f"target_{h}"])
         for name, alpha in QUANTILES.items()
     }
 
 
 def predict(models, rows):
     """Returns (low, mid, high) log-returns, sorted so low <= mid <= high."""
-    preds = np.column_stack([models[name].predict(rows[FEATURES]) for name in ("low", "mid", "high")])
+    cols = models["mid"].feature_name_
+    preds = np.column_stack([models[name].predict(rows[cols]) for name in ("low", "mid", "high")])
     preds.sort(axis=1)
     return preds[:, 0], preds[:, 1], preds[:, 2]
 

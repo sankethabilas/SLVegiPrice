@@ -112,5 +112,37 @@ class StoreTests(unittest.TestCase):
         self.assertIsNone(store.dambulla_row(1, "A", "2026-01-01", 0, 5))
 
 
+try:
+    import exog  # noqa: E402  (needs requirements-experiments.txt)
+except ImportError:
+    exog = None
+
+
+@unittest.skipIf(exog is None, "experiment packages not installed")
+class ExogTests(unittest.TestCase):
+    def test_rain_sums_end_the_day_before(self):
+        days = pd.date_range("2026-01-01", periods=10, freq="D")
+        rain = pd.DataFrame({"x": [0, 0, 0, 0, 0, 100, 0, 0, 0, 0]}, index=days, dtype=float)
+        feats = exog.rain_features(rain)
+        self.assertEqual(feats.loc["2026-01-06", "x_rain_x_3"], 0)  # rain on the 6th is not known on the 6th
+        self.assertEqual(feats.loc["2026-01-07", "x_rain_x_3"], 100)
+
+    def test_holiday_distances(self):
+        h = exog.holiday_features("2026-04-01", "2026-04-30")
+        self.assertEqual(h.loc["2026-04-10", "x_to_avurudu"], 3)  # 13 April is the day before New Year
+        self.assertEqual(h.loc["2026-04-15", "x_since_avurudu"], 1)
+        self.assertFalse(h.isna().any().any())
+
+    def test_cran_rows_only_before_api_history(self):
+        api = pd.DataFrame({"product_id": [6, 6], "product_name": ["Nuwaraeliya Carrot"] * 2,
+                            "date": pd.to_datetime(["2025-05-05", "2025-05-06"]),
+                            "min_price": [100, 110], "max_price": [120, 130], "price": [110, 120]})
+        cran = pd.DataFrame({"item": ["Carrot"] * 3, "date": pd.to_datetime(["2025-05-03", "2025-05-04", "2025-05-05"]),
+                             "price": [90, 95, 999]})
+        out = exog.with_cran_history(api, cran)
+        self.assertEqual(list(out["price"]), [90, 95, 110, 120])
+        self.assertTrue(out.loc[:1, "min_price"].isna().all())
+
+
 if __name__ == "__main__":
     unittest.main()

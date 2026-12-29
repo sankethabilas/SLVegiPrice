@@ -37,6 +37,18 @@ LONG_HORIZON = 30
 MIN_LONG_COVERAGE = 0.75
 LIVE_WINDOW_DAYS = 30
 LIVE_MIN_DAYS = 10
+# Phase 4: adding 2016-2025 Dambulla prices from the CRAN vegetablesSriLanka package (GPL-3) lowered the
+# backtest error at every horizon (data/forecast/experiments.json). Off until its maintainer agrees to
+# forecasts built from it being published; set FORECAST_USE_CRAN=1 to turn it on (needs pyreadr).
+USE_CRAN = os.environ.get("FORECAST_USE_CRAN") == "1"
+
+
+def load_training_history():
+    df = load_history()
+    if USE_CRAN:
+        import exog
+        df = exog.with_cran_history(df)
+    return df
 
 
 def read_json(path):
@@ -48,10 +60,12 @@ def load_backtest(df):
     """Reuses backtest.json for a week, then re-runs it on the latest history."""
     if os.path.exists(BACKTEST_JSON):
         bt = read_json(BACKTEST_JSON)
-        if datetime.now(timezone.utc) - datetime.fromisoformat(bt["generated_at"]) < BACKTEST_MAX_AGE:
+        fresh = datetime.now(timezone.utc) - datetime.fromisoformat(bt["generated_at"]) < BACKTEST_MAX_AGE
+        if fresh and bt.get("uses_cran", False) == USE_CRAN:
             return bt
     logger.info("Backtest is missing or older than %s, re-running it", BACKTEST_MAX_AGE)
     bt = run_backtest(df)
+    bt["uses_cran"] = USE_CRAN
     os.makedirs(os.path.dirname(BACKTEST_JSON), exist_ok=True)
     with open(BACKTEST_JSON, "w", encoding="utf-8") as f:
         json.dump(bt, f, indent=2)
@@ -102,7 +116,7 @@ def target_date(base_date, h):
 
 
 def input_hash():
-    digest = hashlib.sha256()
+    digest = hashlib.sha256(b"cran" if USE_CRAN else b"")
     for path in (DAMBULLA_CSV, os.path.abspath(__file__)):
         with open(path, "rb") as f:
             digest.update(f.read())
@@ -115,7 +129,7 @@ def main():
         logger.info("History unchanged since the last forecast, nothing to do")
         return 0
 
-    df = load_history()
+    df = load_training_history()
     products = catalog_products(df)
     ours = df[df["product_id"].isin(products.values())]
     base_date = ours["date"].max()

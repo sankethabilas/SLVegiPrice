@@ -67,10 +67,17 @@ def _wide(df, column, dates):
     return df.pivot_table(index="date", columns="product_id", values=column, aggfunc="mean").reindex(dates)
 
 
-def build_panel(df, as_of=None):
+def feature_columns(panel):
+    """Base features plus any date-level extras (columns named x_*, see exog.py)."""
+    return FEATURES + sorted(c for c in panel.columns if c.startswith("x_"))
+
+
+def build_panel(df, as_of=None, exog=None):
     """
     Returns a long frame with one row per product and observed market day: the features, the observed
     price and `target_{h}` = log(price[t+h] / price[t]) when day t+h has a real price (else NaN).
+    `exog` is an optional frame indexed by date whose x_* columns are added as features; each value
+    must only use information known on that date.
     """
     if as_of is not None:
         df = df[df["date"] <= pd.Timestamp(as_of)]
@@ -119,6 +126,9 @@ def build_panel(df, as_of=None):
     long["doy_sin"] = np.sin(2 * np.pi * doy / 365.25)
     long["doy_cos"] = np.cos(2 * np.pi * doy / 365.25)
     long["product"] = long["product_id"].astype("category")
+    if exog is not None:
+        for col in exog.columns:
+            long[col] = long["date"].map(exog[col])
     return long.sort_values(["date", "product_id"]).reset_index(drop=True)
 
 

@@ -1,0 +1,302 @@
+{
+  "baseline": {
+    "1": {
+      "mape_naive": 12.28,
+      "mape_model": 11.49,
+      "improvement": 0.79,
+      "improvement_ci95": [
+        0.19,
+        1.32
+      ],
+      "direction_hit_rate": 0.682,
+      "coverage_widened": 0.801
+    },
+    "2": {
+      "mape_naive": 13.73,
+      "mape_model": 12.93,
+      "improvement": 0.8,
+      "improvement_ci95": [
+        0.18,
+        1.3
+      ],
+      "direction_hit_rate": 0.651,
+      "coverage_widened": 0.811
+    },
+    "3": {
+      "mape_naive": 15.46,
+      "mape_model": 13.97,
+      "improvement": 1.49,
+      "improvement_ci95": [
+        0.99,
+        1.98
+      ],
+      "direction_hit_rate": 0.652,
+      "coverage_widened": 0.797
+    },
+    "7": {
+      "mape_naive": 18.95,
+      "mape_model": 17.61,
+      "improvement": 1.34,
+      "improvement_ci95": [
+        0.48,
+        2.15
+      ],
+      "direction_hit_rate": 0.621,
+      "coverage_widened": 0.792
+    },
+    "30": {
+      "mape_naive": 33.82,
+      "mape_model": 28.62,
+      "improvement": 5.19,
+      "improvement_ci95": [
+        -0.51,
+        12.96
+      ],
+      "direction_hit_rate": 0.637,
+      "coverage_widened": 0.739
+    },
+    "mean_mape": 16.924,
+    "seconds": 95,
+    "run_at": "2026-12-29T11:01:58+00:00"
+  },
+  "holidays": {
+    "1": {
+      "mape_naive": 12.28,
+      "mape_model": 11.48,
+      "improvement": 0.8,
+      "improvement_ci95": [
+        0.18,
+        1.34
+      ],
+      "direction_hit_rate": 0.678,
+      "coverage_widened": 0.809
+    },
+    "2": {
+      "mape_naive": 13.73,
+      "mape_model": 12.98,
+      "improvement": 0.75,
+      "improvement_ci95": [
+        0.12,
+        1.25
+      ],
+      "direction_hit_rate": 0.648,
+      "coverage_widened": 0.808
+    },
+    "3": {
+      "mape_naive": 15.46,
+      "mape_model": 13.92,
+      "improvement": 1.54,
+      "improvement_ci95": [
+        1.04,
+        2.02
+      ],
+      "direction_hit_rate": 0.659,
+      "coverage_widened": 0.809
+    },
+    "7": {
+      "mape_naive": 18.95,
+      "mape_model": 17.67,
+      "improvement": 1.27,
+      "improvement_ci95": [
+        0.37,
+        2.17
+      ],
+      "direction_hit_rate": 0.625,
+      "coverage_widened": 0.796
+    },
+    "30": {
+      "mape_naive": 33.82,
+      "mape_model": 28.51,
+      "improvement": 5.31,
+      "improvement_ci95": [
+        -0.79,
+        13.38
+      ],
+      "direction_hit_rate": 0.616,
+      "coverage_widened": 0.723
+    },
+    "mean_mape": 16.912,
+    "seconds": 91,
+    "run_at": "2026-12-29T11:03:29+00:00"
+  },
+  "rain": {
+    "1": {
+      "mape_naive": 12.28,
+      "mape_model": 11.49,
+      "improvement": 0.79,
+      "improvement_ci95": [
+        0.18,
+        1.31
+      ],
+      "direction_hit_rate": 0.677,
+      "coverage_widened": 0.804
+    },
+    "2": {
+      "mape_naive": 13.73,
+      "mape_model": 12.99,
+      "improvement": 0.74,
+      "improvement_ci95": [
+        0.09,
+        1.27
+      ],
+      "direction_hit_rate": 0.665,
+      "coverage_widened": 0.811
+    },
+    "3": {
+      "mape_naive": 15.46,
+      "mape_model": 13.94,
+      "improvement": 1.52,
+      "improvement_ci95": [
+        1.02,
+        2.0
+      ],
+      "direction_hit_rate": 0.662,
+      "coverage_widened": 0.803
+    },
+    "7": {
+      "mape_naive": 18.95,
+      "mape_model": 17.35,
+      "improvement": 1.59,
+      "improvement_ci95": [
+        0.8,
+        2.38
+      ],
+      "direction_hit_rate": 0.658,
+      "coverage_widened": 0.798
+    },
+    "30": {
+      "mape_naive": 33.82,
+      "mape_model": 28.1,
+      "improvement": 5.71,
+      "improvement_ci95": [
+        0.12,
+        12.94
+      ],
+      "direction_hit_rate": 0.632,
+      "coverage_widened": 0.731
+    },
+    "mean_mape": 16.774,
+    "seconds": 121,
+    "run_at": "2026-12-29T11:05:30+00:00"
+  },
+  "cran": {
+    "1": {
+      "mape_naive": 12.28,
+      "mape_model": 11.22,
+      "improvement": 1.07,
+      "improvement_ci95": [
+        0.61,
+        1.49
+      ],
+      "direction_hit_rate": 0.686,
+      "coverage_widened": 0.804
+    },
+    "2": {
+      "mape_naive": 13.73,
+      "mape_model": 12.82,
+      "improvement": 0.91,
+      "improvement_ci95": [
+        0.37,
+        1.38
+      ],
+      "direction_hit_rate": 0.657,
+      "coverage_widened": 0.808
+    },
+    "3": {
+      "mape_naive": 15.46,
+      "mape_model": 13.81,
+      "improvement": 1.65,
+      "improvement_ci95": [
+        1.19,
+        2.12
+      ],
+      "direction_hit_rate": 0.668,
+      "coverage_widened": 0.814
+    },
+    "7": {
+      "mape_naive": 18.95,
+      "mape_model": 17.21,
+      "improvement": 1.74,
+      "improvement_ci95": [
+        0.97,
+        2.45
+      ],
+      "direction_hit_rate": 0.649,
+      "coverage_widened": 0.797
+    },
+    "30": {
+      "mape_naive": 33.82,
+      "mape_model": 26.38,
+      "improvement": 7.44,
+      "improvement_ci95": [
+        2.05,
+        15.14
+      ],
+      "direction_hit_rate": 0.684,
+      "coverage_widened": 0.736
+    },
+    "mean_mape": 16.288,
+    "seconds": 101,
+    "run_at": "2026-12-29T11:07:11+00:00"
+  },
+  "cran+rain": {
+    "1": {
+      "mape_naive": 12.28,
+      "mape_model": 11.23,
+      "improvement": 1.06,
+      "improvement_ci95": [
+        0.6,
+        1.48
+      ],
+      "direction_hit_rate": 0.683,
+      "coverage_widened": 0.812
+    },
+    "2": {
+      "mape_naive": 13.73,
+      "mape_model": 12.75,
+      "improvement": 0.99,
+      "improvement_ci95": [
+        0.41,
+        1.47
+      ],
+      "direction_hit_rate": 0.651,
+      "coverage_widened": 0.81
+    },
+    "3": {
+      "mape_naive": 15.46,
+      "mape_model": 13.77,
+      "improvement": 1.69,
+      "improvement_ci95": [
+        1.22,
+        2.15
+      ],
+      "direction_hit_rate": 0.653,
+      "coverage_widened": 0.806
+    },
+    "7": {
+      "mape_naive": 18.95,
+      "mape_model": 17.1,
+      "improvement": 1.84,
+      "improvement_ci95": [
+        1.14,
+        2.49
+      ],
+      "direction_hit_rate": 0.654,
+      "coverage_widened": 0.8
+    },
+    "30": {
+      "mape_naive": 33.82,
+      "mape_model": 26.54,
+      "improvement": 7.28,
+      "improvement_ci95": [
+        2.1,
+        14.89
+      ],
+      "direction_hit_rate": 0.685,
+      "coverage_widened": 0.742
+    },
+    "mean_mape": 16.278,
+    "seconds": 160,
+    "run_at": "2026-12-29T11:10:11+00:00"
+  }
+}
