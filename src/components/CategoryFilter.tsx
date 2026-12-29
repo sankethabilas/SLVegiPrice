@@ -3,6 +3,7 @@ import { Category, Language } from '../types';
 import { CATEGORIES } from '../data/mockData';
 import { Search } from 'lucide-react';
 import { t } from '../utils/translations';
+import { localized } from '../utils/formatters';
 
 interface CategoryFilterProps {
   selectedCategory: Category;
@@ -34,12 +35,12 @@ export const CategoryFilter: React.FC<CategoryFilterProps> = ({
               onClick={() => setSelectedCategory(cat.id)}
               className={`px-3.5 py-2 rounded-xl text-xs font-bold font-sinhala whitespace-nowrap transition-all flex items-center gap-1.5 shadow-sm border ${
                 isSelected
-                  ? 'bg-emerald-600 text-white border-emerald-700 shadow-md ring-2 ring-emerald-400/50'
+                  ? 'bg-emerald-700 text-white border-emerald-800 shadow-md ring-2 ring-emerald-400/50'
                   : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-emerald-50 dark:hover:bg-slate-700'
               }`}
             >
               <span>{cat.icon}</span>
-              <span>{language === 'en' ? cat.label_en : cat.label_si}</span>
+              <span>{localized(cat, 'label', language)}</span>
             </button>
           );
         })}
@@ -58,7 +59,7 @@ export const CategoryFilter: React.FC<CategoryFilterProps> = ({
         {searchQuery && (
           <button
             onClick={() => setSearchQuery('')}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+            className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-500 hover:text-slate-600 dark:hover:text-slate-200"
           >
             ✕
           </button>

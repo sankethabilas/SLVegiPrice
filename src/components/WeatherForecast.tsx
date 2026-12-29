@@ -194,7 +194,7 @@ export const WeatherForecast: React.FC<WeatherForecastProps> = ({ language, isAc
           <button
             onClick={locate}
             disabled={isLocating}
-            className="flex items-center justify-center gap-2 px-4 py-3 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-60 text-white font-bold text-sm rounded-2xl shadow transition-colors"
+            className="flex items-center justify-center gap-2 px-4 py-3 bg-emerald-700 hover:bg-emerald-800 disabled:opacity-60 text-white font-bold text-sm rounded-2xl shadow transition-colors"
           >
             <LocateFixed className={`w-4 h-4 ${isLocating ? 'animate-pulse' : ''}`} />
             {isLocating ? t('weather_locating', language) : t('weather_use_location', language)}
@@ -230,6 +230,9 @@ export const WeatherForecast: React.FC<WeatherForecastProps> = ({ language, isAc
             )}
           </div>
         </div>
+        <p className="text-xs text-slate-600 dark:text-slate-400">
+          {t('weather_location_privacy', language)} <a href="#privacy" className="underline">{t('footer_privacy', language)}</a>
+        </p>
 
         {locationError && (
           <p className="flex items-start gap-2 text-sm text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 rounded-2xl px-3 py-2">
@@ -316,7 +319,7 @@ export const WeatherForecast: React.FC<WeatherForecastProps> = ({ language, isAc
                     onClick={() => setDayTab(i)}
                     className={`px-2 py-2.5 rounded-2xl text-sm font-bold border-2 transition-colors ${
                       dayTab === i
-                        ? 'bg-emerald-600 border-emerald-600 text-white'
+                        ? 'bg-emerald-700 border-emerald-700 text-white'
                         : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'
                     }`}
                   >

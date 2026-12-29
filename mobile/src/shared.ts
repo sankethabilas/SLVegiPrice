@@ -5,8 +5,20 @@ export {
   getDisplayPrice,
   daysSince,
   formatPrice,
+  currency,
+  localized,
+  marketName,
+  formatDate,
+  formatReportDate,
+  unitLabel,
+  priceOnDate,
+  comparisonDates,
+  defaultComparisonDate,
+  pricedMarketCount,
   formatPercentChange,
   calculateChangePercentage
 } from '../../src/utils/formatters';
+export type { DayPrice } from '../../src/utils/formatters';
 export { MARKETS, CATEGORIES, OFFICIAL_SOURCES, MOCK_VEGETABLES } from '../../src/data/mockData';
 export * from '../../src/utils/weather';
+export * from '../../src/utils/legal';

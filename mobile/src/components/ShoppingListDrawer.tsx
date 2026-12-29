@@ -2,7 +2,7 @@ import React from 'react';
 import { Modal, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Calculator, Minus, Plus, Share2, ShoppingBag, Trash2, X } from 'lucide-react-native';
-import { formatPrice, Language, MARKETS, ShoppingItem, t } from '../shared';
+import { formatPrice, Language, localized, MARKETS, ShoppingItem, t, unitLabel } from '../shared';
 import { colors, shadow } from '../theme';
 import { Txt } from './Txt';
 
@@ -34,10 +34,10 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
   // Phones can't print the page, so the list is shared as text instead
   const handleShare = () => {
     const lines = items.map(item =>
-      `• ${item.name_si} – ${item.quantity} ${item.unit} × ${formatPrice(item.pricePerUnit, language)} = ${formatPrice(item.quantity * item.pricePerUnit, language)}`
+      `• ${localized(item, 'name', language)} – ${item.quantity} ${unitLabel(item.unit, language)} × ${formatPrice(item.pricePerUnit, language)} = ${formatPrice(item.quantity * item.pricePerUnit, language)}`
     );
     Share.share({
-      message: `🛒 *${t('shopping_title', language)}* (${selectedMarket.name_si})\n${lines.join('\n')}\n💰 ${t('est_total', language)}: ${formatPrice(totalCost, language)}`
+      message: `🛒 *${t('shopping_title', language)}* (${localized(selectedMarket, 'name', language)})\n${lines.join('\n')}\n💰 ${t('est_total', language)}: ${formatPrice(totalCost, language)}`
     });
   };
 
@@ -53,7 +53,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
             </View>
             <View>
               <Txt size={16} weight="extrabold" color={colors.white}>{t('shopping_title', language)}</Txt>
-              <Txt size={12} color={colors.emerald[200]}>වෙළඳපොල: {selectedMarket.name_si}</Txt>
+              <Txt size={12} color={colors.emerald[200]}>{t('share_market', language)}: {localized(selectedMarket, 'name', language)}</Txt>
             </View>
           </View>
           <Pressable onPress={onClose} hitSlop={10} style={{ padding: 6 }}>
@@ -73,8 +73,8 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
               return (
                 <View key={item.vegetable_id} style={styles.item}>
                   <View style={{ flex: 1 }}>
-                    <Txt size={14} weight="bold">{item.name_si}</Txt>
-                    <Txt size={12} color={colors.slate[500]} sans>{formatPrice(item.pricePerUnit, language)} / {item.unit}</Txt>
+                    <Txt size={14} weight="bold">{localized(item, 'name', language)}</Txt>
+                    <Txt size={12} color={colors.slate[500]} sans>{formatPrice(item.pricePerUnit, language)} / {unitLabel(item.unit, language)}</Txt>
                   </View>
 
                   {/* Quantity Stepper */}
@@ -93,7 +93,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
                   {/* Subtotal & Delete */}
                   <View style={{ alignItems: 'flex-end' }}>
                     <Txt size={14} weight="extrabold" sans>{formatPrice(itemTotal, language)}</Txt>
-                    <Pressable onPress={() => onRemoveItem(item.vegetable_id)} hitSlop={8} style={{ marginTop: 4 }} accessibilityLabel="ඉවත් කරන්න">
+                    <Pressable onPress={() => onRemoveItem(item.vegetable_id)} hitSlop={8} style={{ marginTop: 4 }} accessibilityLabel={t('remove', language)}>
                       <Trash2 size={15} color={colors.red[400]} />
                     </Pressable>
                   </View>
@@ -113,7 +113,7 @@ export const ShoppingListDrawer: React.FC<ShoppingListDrawerProps> = ({
               </View>
               <Pressable onPress={handleShare} style={styles.shareButton}>
                 <Share2 size={16} color={colors.emerald[950]} />
-                <Txt size={12} weight="bold" color={colors.emerald[950]}>බෙදාගන්න</Txt>
+                <Txt size={12} weight="bold" color={colors.emerald[950]}>{t('share', language)}</Txt>
               </Pressable>
             </View>
 

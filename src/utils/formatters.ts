@@ -1,6 +1,7 @@
 // Formatting utilities for Sri Lanka Vegetable Price Web App
 import { Language, PriceRecord, Vegetable } from '../types';
 import { t } from './translations';
+import { MARKETS } from '../data/mockData';
 
 function median(values: number[]): number {
   const sorted = [...values].sort((a, b) => a - b);
@@ -38,19 +39,96 @@ export function daysSince(isoDate: string): number {
   return Math.round((Date.parse(todaySL) - Date.parse(isoDate)) / 86400000);
 }
 
-export function formatPrice(amount: number, language: string = 'si'): string {
-  const formatted = amount.toFixed(2);
-  if (language === 'en') {
-    return `Rs. ${formatted}`;
-  } else if (language === 'ta') {
-    return `ரூ. ${formatted}`;
-  }
-  // Sinhala default
-  return `රු. ${formatted}`;
+const CURRENCY: Record<Language, string> = { si: 'රු.', en: 'Rs.', ta: 'ரூ.' };
+
+export function currency(language: string = 'si'): string {
+  return CURRENCY[language as Language] ?? CURRENCY.si;
 }
 
-export function formatPriceShort(amount: number): string {
-  return `රු. ${Math.round(amount)}`;
+export function formatPrice(amount: number, language: string = 'si'): string {
+  return `${currency(language)} ${amount.toFixed(2)}`;
+}
+
+// Picks obj.<field>_<lang>, falling back to English, then Sinhala (e.g. name_ta -> name_en -> name_si)
+export function localized(obj: object | undefined, field: string, language: Language): string {
+  const o = (obj ?? {}) as Record<string, unknown>;
+  return String(o[`${field}_${language}`] || o[`${field}_en`] || o[`${field}_si`] || '');
+}
+
+export function marketName(marketId: string, language: Language, record?: PriceRecord): string {
+  const market = MARKETS.find(m => m.id === marketId);
+  if (market) return localized(market, 'name', language);
+  return record ? localized({ name_si: record.market_name_si, name_en: record.market_name_en }, 'name', language) : marketId;
+}
+
+// Same markup the scraper uses for the estimated retail price
+const RETAIL_MARKUP = 1.25;
+
+export interface DayPrice {
+  avg: number;
+  retail: number;
+  min?: number;
+  max?: number;
+}
+
+// A market's price on a given day: the full record on its own report date, else the daily average from its history
+export function priceOnDate(record: PriceRecord, date: string): DayPrice | undefined {
+  if (date === record.reported_date) {
+    return { avg: record.price_avg, retail: record.price_retail_avg, min: record.price_min, max: record.price_max };
+  }
+  const point = record.history?.find(h => h.date === date);
+  return point ? { avg: point.price, retail: Math.round(point.price * RETAIL_MARKUP * 100) / 100 } : undefined;
+}
+
+export function pricedMarketCount(veg: Vegetable, date: string): number {
+  return veg.prices.filter(p => priceOnDate(p, date)).length;
+}
+
+// Up to 7 most recent days on which any market has a price for this vegetable, newest first
+export function comparisonDates(veg: Vegetable): string[] {
+  const dates = new Set<string>();
+  for (const p of veg.prices) {
+    if (p.reported_date) dates.add(p.reported_date);
+    p.history?.forEach(h => dates.add(h.date));
+  }
+  return [...dates].sort().reverse().slice(0, 7);
+}
+
+// The newest day on which more than half of the markets have prices; else the day with the most markets
+export function defaultComparisonDate(veg: Vegetable): string | undefined {
+  const dates = comparisonDates(veg);
+  const shared = dates.find(date => pricedMarketCount(veg, date) * 2 > veg.prices.length);
+  if (shared) return shared;
+  let best: string | undefined;
+  for (const date of dates) {
+    if (!best || pricedMarketCount(veg, date) > pricedMarketCount(veg, best)) best = date;
+  }
+  return best;
+}
+
+// Units come from the data as 'kg' / '1 kg', or Sinhala 'මිටිය' / '1 මිටිය (bundle)' for gotukola
+export function unitLabel(unit: string, language: Language): string {
+  return unit.includes('kg') ? 'kg' : t('unit_bunch', language);
+}
+
+// Fixed month names rather than Intl: Hermes (mobile) may ship without si/ta locale data
+const MONTHS: Record<Language, string[]> = {
+  si: ['ජනවාරි', 'පෙබරවාරි', 'මාර්තු', 'අප්‍රේල්', 'මැයි', 'ජූනි', 'ජූලි', 'අගෝස්තු', 'සැප්තැම්බර්', 'ඔක්තෝබර්', 'නොවැම්බර්', 'දෙසැම්බර්'],
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  ta: ['ஜனவரி', 'பிப்ரவரி', 'மார்ச்', 'ஏப்ரல்', 'மே', 'ஜூன்', 'ஜூலை', 'ஆகஸ்ட்', 'செப்டம்பர்', 'அக்டோபர்', 'நவம்பர்', 'டிசம்பர்']
+};
+
+// "2026-12-28" -> "දෙසැම්බර් 28" / "December 28" / "டிசம்பர் 28"
+export function formatDate(isoDate: string, language: Language): string {
+  const [, month, day] = isoDate.split('-').map(Number);
+  if (!month || !day) return isoDate;
+  return `${MONTHS[language][month - 1]} ${day}`;
+}
+
+// Header label for the price date: "අද (දෙසැම්බර් 28)" when it is today, else just the date
+export function formatReportDate(isoDate: string, language: Language): string {
+  const date = formatDate(isoDate, language);
+  return daysSince(isoDate) === 0 ? t('today_label', language).replace('{date}', date) : date;
 }
 
 export function formatPercentChange(change: number): string {
@@ -78,17 +156,4 @@ export function calculateChangePercentage(current: number, previous: number): {
   const formatted = `${isUp ? '+' : ''}${percent}%`;
   
   return { percent, formatted, isUp, isNeutral };
-}
-
-export function getTodaySinhalaDate(): string {
-  const now = new Date();
-  const year = now.getFullYear();
-  const monthNames = [
-    'ජනවාරි', 'පෙබරවාරි', 'මාර්තු', 'අප්‍රේල්', 'මැයි', 'ජූනි',
-    'ජූලි', 'අගෝස්තු', 'සැප්තැම්බර්', 'ඔක්තෝබර්', 'නොවැම්බර්', 'දෙසැම්බර්'
-  ];
-  const month = monthNames[now.getMonth()];
-  const day = now.getDate();
-  
-  return `${year} ${month} ${day}`;
 }

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { Search } from 'lucide-react-native';
-import { Category, CATEGORIES, Language, t } from '../shared';
+import { Category, CATEGORIES, Language, localized, t } from '../shared';
 import { colors, shadow, sinhalaFont } from '../theme';
 import { Txt } from './Txt';
 
@@ -35,7 +35,7 @@ export const CategoryFilter: React.FC<CategoryFilterProps> = ({
             >
               <Txt size={12} sans>{cat.icon}</Txt>
               <Txt size={12} weight="bold" color={isSelected ? colors.white : colors.slate[700]}>
-                {language === 'en' ? cat.label_en : cat.label_si}
+                {localized(cat, 'label', language)}
               </Txt>
             </Pressable>
           );

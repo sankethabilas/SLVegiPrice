@@ -1,6 +1,7 @@
 import React from 'react';
 import { Vegetable, Language } from '../types';
-import { formatPrice } from '../utils/formatters';
+import { currency, formatDate, formatPrice, localized } from '../utils/formatters';
+import { t } from '../utils/translations';
 import { LineChart, Calendar, TrendingUp, TrendingDown, Info, X } from 'lucide-react';
 import { ResponsiveContainer, AreaChart, Area, XAxis, YAxis, Tooltip, CartesianGrid, ReferenceLine } from 'recharts';
 
@@ -32,14 +33,14 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
         <div className="flex items-center gap-3">
           <img
             src={vegetable.image}
-            alt={vegetable.name_si}
+            alt={localized(vegetable, 'name', language)}
             className="w-14 h-14 rounded-2xl object-cover border-2 border-emerald-500 shadow-md"
           />
           <div>
             <div className="flex items-center gap-2">
-              <h3 className="text-lg font-extrabold text-slate-900 dark:text-white font-sinhala">
-                {vegetable.name_si} ({vegetable.name_en}) - මිල ප්‍රවණතාවය
-              </h3>
+              <h2 className="text-lg font-extrabold text-slate-900 dark:text-white font-sinhala">
+                {localized(vegetable, 'name', language)} - {t('chart_title', language)}
+              </h2>
               {onClose && (
                 <button onClick={onClose} className="text-slate-400 hover:text-slate-600 sm:hidden">
                   <X className="w-5 h-5" />
@@ -47,7 +48,7 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
               )}
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400 font-sinhala">
-              පසුගිය දිනවල දෛනික සාමාන්‍ය තොග මිල වෙනස්වීම් විශ්ලේෂණය
+              {t('chart_subtitle', language)}
             </p>
           </div>
         </div>
@@ -56,8 +57,8 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
         <div className="flex items-center gap-2 bg-slate-100 dark:bg-slate-800 p-1.5 rounded-2xl border border-slate-200 dark:border-slate-700">
           <Calendar className="w-4 h-4 text-emerald-600 dark:text-emerald-400 ml-1" />
           {/* TODO: add a 30-day range once longer history is published (plan Phase 2) */}
-          <span className="px-3 py-1 text-xs font-bold rounded-xl bg-emerald-600 text-white shadow-md">
-            පසුගිය දින {vegetable.history.length} (Last {vegetable.history.length} Days)
+          <span className="px-3 py-1 text-xs font-bold rounded-xl bg-emerald-700 text-white shadow-md">
+            {t('chart_last_days', language).replace('{n}', String(vegetable.history.length))}
           </span>
         </div>
       </div>
@@ -65,30 +66,30 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
       {/* Stats Summary Cards */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6 font-sinhala">
         <div className="bg-slate-50 dark:bg-slate-800/80 p-3 rounded-2xl border border-slate-200/80 dark:border-slate-700">
-          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">අද සජීවී මිල:</span>
+          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">{t('chart_today', language)}</span>
           <span className="text-base font-extrabold text-emerald-700 dark:text-emerald-400 font-sans">
             {formatPrice(latestPrice, language)}
           </span>
         </div>
 
         <div className="bg-slate-50 dark:bg-slate-800/80 p-3 rounded-2xl border border-slate-200/80 dark:border-slate-700">
-          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">අවම මිල (Low):</span>
+          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">{t('chart_low', language)}</span>
           <span className="text-base font-bold text-slate-800 dark:text-slate-100 font-sans">
-            රු. {minPrice}
+            {currency(language)} {minPrice}
           </span>
         </div>
 
         <div className="bg-slate-50 dark:bg-slate-800/80 p-3 rounded-2xl border border-slate-200/80 dark:border-slate-700">
-          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">උපරිම මිල (High):</span>
+          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">{t('chart_high', language)}</span>
           <span className="text-base font-bold text-slate-800 dark:text-slate-100 font-sans">
-            රු. {maxPrice}
+            {currency(language)} {maxPrice}
           </span>
         </div>
 
         <div className="bg-slate-50 dark:bg-slate-800/80 p-3 rounded-2xl border border-slate-200/80 dark:border-slate-700">
-          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">මස සාමාන්‍යය:</span>
+          <span className="text-[11px] text-slate-500 dark:text-slate-400 block">{t('chart_average', language)}</span>
           <span className="text-base font-bold text-slate-800 dark:text-slate-100 font-sans">
-            රු. {avgPrice}
+            {currency(language)} {avgPrice}
           </span>
         </div>
       </div>
@@ -105,7 +106,8 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
             </defs>
             <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#e2e8f0" />
             <XAxis 
-              dataKey="date_si" 
+              dataKey="date"
+              tickFormatter={(date) => formatDate(date, language)}
               tick={{ fontSize: 11, fill: '#64748b' }}
               tickLine={false}
               axisLine={false}
@@ -115,15 +117,15 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
               tick={{ fontSize: 11, fill: '#64748b' }}
               tickLine={false}
               axisLine={false}
-              tickFormatter={(val) => `රු.${val}`}
+              tickFormatter={(val) => `${currency(language)}${val}`}
             />
             <Tooltip
               content={({ active, payload, label }) => {
                 if (active && payload && payload.length) {
                   return (
                     <div className="bg-slate-900 text-white p-3 rounded-xl shadow-xl text-xs font-sinhala border border-slate-700">
-                      <div className="text-emerald-400 font-bold mb-1">{label}</div>
-                      <div>සාමාන්‍ය මිල: <strong className="text-white">රු. {payload[0].value} / kg</strong></div>
+                      <div className="text-emerald-400 font-bold mb-1">{formatDate(String(label), language)}</div>
+                      <div>{t('chart_avg_price', language)} <strong className="text-white">{currency(language)} {payload[0].value} / kg</strong></div>
                     </div>
                   );
                 }
@@ -139,19 +141,19 @@ export const PriceTrendChart: React.FC<PriceTrendChartProps> = ({
               fill="url(#colorPrice)" 
               activeDot={{ r: 6, fill: '#059669', stroke: '#ffffff', strokeWidth: 2 }}
             />
-            <ReferenceLine y={avgPrice} stroke="#f59e0b" strokeDasharray="3 3" label={{ value: `මධ්‍යන්‍යය: රු.${avgPrice}`, fill: '#f59e0b', fontSize: 10 }} />
+            <ReferenceLine y={avgPrice} stroke="#f59e0b" strokeDasharray="3 3" label={{ value: `${t('chart_mean', language)} ${currency(language)}${avgPrice}`, fill: '#f59e0b', fontSize: 10 }} />
           </AreaChart>
         </ResponsiveContainer>
       </div>
 
       <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 flex items-center justify-between font-sinhala">
-        <span>* දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානයේ (නැතහොත් HARTI) දෛනික සාමාන්‍ය තොග මිල ඇසුරිනි.</span>
+        <span>* {t('chart_footnote', language)}</span>
         {onClose && (
           <button
             onClick={onClose}
             className="px-3 py-1 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-700 dark:text-slate-300 font-bold rounded-lg"
           >
-            වසා දමන්න
+            {t('close', language)}
           </button>
         )}
       </div>

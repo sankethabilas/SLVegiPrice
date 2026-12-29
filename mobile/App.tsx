@@ -13,7 +13,7 @@ import {
   NotoSansSinhala_900Black,
 } from '@expo-google-fonts/noto-sans-sinhala';
 import { AlertTriangle, ArrowRightLeft } from 'lucide-react-native';
-import { Category, daysSince, getDisplayPrice, Language, ShoppingItem, t, Vegetable } from './src/shared';
+import { Category, daysSince, formatReportDate, getDisplayPrice, Language, ShoppingItem, t, Vegetable } from './src/shared';
 import { BUNDLED_META, BUNDLED_VEGETABLES, fetchPublishedPrices, PriceMeta } from './src/data';
 import { alpha, colors, shadow } from './src/theme';
 import { TextScaleContext, Txt } from './src/components/Txt';
@@ -102,6 +102,7 @@ export default function App() {
         vegetable_id: veg.id,
         name_si: veg.name_si,
         name_en: veg.name_en,
+        name_ta: veg.name_ta,
         unit: veg.unit,
         quantity: 1,
         pricePerUnit: priceRecord.price_retail_avg
@@ -179,7 +180,7 @@ export default function App() {
             onOpenShoppingList={() => setIsShoppingListOpen(true)}
             onRefreshData={handleRefreshData}
             isRefreshing={isRefreshing}
-            lastUpdatedTime={meta?.label_si ?? t('loading_prices', language)}
+            lastUpdatedTime={meta?.report_date ? formatReportDate(meta.report_date, language) : t('loading_prices', language)}
             isAccessibilityMode={isAccessibilityMode}
             setIsAccessibilityMode={setIsAccessibilityMode}
           />
@@ -200,7 +201,7 @@ export default function App() {
                     <View style={styles.staleWarning}>
                       <AlertTriangle size={16} color={colors.amber[900]} style={{ marginTop: 2 }} />
                       <Txt size={13} color={colors.amber[900]} style={{ flex: 1 }}>
-                        {t('stale_warning', language).replace('{date}', meta.label_si ?? meta.report_date)}
+                        {t('stale_warning', language).replace('{date}', formatReportDate(meta.report_date, language))}
                       </Txt>
                     </View>
                   )}
@@ -227,12 +228,12 @@ export default function App() {
                     <View style={[styles.row, { flex: 1 }]}>
                       <ArrowRightLeft size={20} color={colors.emerald[600]} />
                       <Txt size={13} weight="bold" color={colors.slate[800]} style={{ flex: 1 }}>
-                        වෙළඳපොලවල් සංසන්දන පුවරුව (Market Comparison Matrix)
+                        {t('compare_matrix_title', language)}
                       </Txt>
                     </View>
                     <Pressable onPress={() => setShowCompareSection(!showCompareSection)} style={styles.compareButton}>
                       <Txt size={12} weight="bold" color={colors.white}>
-                        {showCompareSection ? 'සඟවන්න' : 'සංසන්දනය බලන්න'}
+                        {showCompareSection ? t('hide', language) : t('compare_show', language)}
                       </Txt>
                     </Pressable>
                   </View>

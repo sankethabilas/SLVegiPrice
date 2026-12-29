@@ -2,7 +2,7 @@ import React from 'react';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Sparkles, TrendingDown, TrendingUp } from 'lucide-react-native';
-import { calculateChangePercentage, formatPrice, getDisplayPrice, Language, t, Vegetable } from '../shared';
+import { calculateChangePercentage, formatPrice, getDisplayPrice, Language, localized, t, Vegetable } from '../shared';
 import { alpha, colors } from '../theme';
 import { Txt } from './Txt';
 
@@ -54,7 +54,7 @@ export const TopMoversTicker: React.FC<TopMoversProps> = ({
         <View>
           <View style={styles.row}>
             <Txt size={12} weight="bold" color={colors.white}>
-              {language === 'en' ? veg.name_en : veg.name_si}
+              {localized(veg, 'name', language)}
             </Txt>
             <View style={[styles.changeBadge, { backgroundColor: alpha(accent[500], 0.3) }]}>
               <Txt size={10} weight="extrabold" color={accent[300]} sans>{change.formatted}</Txt>

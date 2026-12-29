@@ -13,7 +13,9 @@ import { PriceTrendChart } from './components/PriceTrendChart';
 import { ShoppingListDrawer } from './components/ShoppingListDrawer';
 import { AboutDataModal } from './components/AboutDataModal';
 import { Footer } from './components/Footer';
-import { daysSince, getDisplayPrice } from './utils/formatters';
+import { LegalPage } from './components/LegalPage';
+import { LEGAL_DOCS, type LegalDoc } from './utils/legal';
+import { daysSince, formatReportDate, getDisplayPrice } from './utils/formatters';
 import { t } from './utils/translations';
 import { DATA_BASE_URL } from './utils/dataSource';
 import { isNative } from './utils/native';
@@ -21,6 +23,12 @@ import { ArrowRightLeft, AlertTriangle } from 'lucide-react';
 
 // Show a warning when the newest official prices are older than this many days
 const STALE_AFTER_DAYS = 2;
+
+// #privacy, #terms, #cookies open the legal pages, so they can be linked to
+const legalDocFromHash = (): LegalDoc | null => {
+  const hash = window.location.hash.slice(1);
+  return (LEGAL_DOCS as string[]).includes(hash) ? (hash as LegalDoc) : null;
+};
 
 interface PriceMeta {
   report_date?: string;
@@ -40,7 +48,22 @@ export function App() {
   // Modals & Panels State
   const [isShoppingListOpen, setIsShoppingListOpen] = useState<boolean>(false);
   const [isAboutModalOpen, setIsAboutModalOpen] = useState<boolean>(false);
-  
+  const [legalDoc, setLegalDoc] = useState<LegalDoc | null>(legalDocFromHash);
+
+  useEffect(() => {
+    const onHashChange = () => setLegalDoc(legalDocFromHash());
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const closeLegal = () => {
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+    setLegalDoc(null);
+  };
+
+  // Screen readers pick the voice from <html lang>
+  useEffect(() => { document.documentElement.lang = language; }, [language]);
+
   // Selected Vegetable for Detailed Views (Trends / Compare)
   const [trendVeg, setTrendVeg] = useState<Vegetable | null>(null);
   const [compareVeg, setCompareVeg] = useState<Vegetable | null>(null);
@@ -84,6 +107,7 @@ export function App() {
         vegetable_id: veg.id,
         name_si: veg.name_si,
         name_en: veg.name_en,
+        name_ta: veg.name_ta,
         unit: veg.unit,
         quantity: 1, // default 1kg
         pricePerUnit: priceRecord.price_retail_avg
@@ -134,15 +158,22 @@ export function App() {
     setTimeout(() => setIsRefreshing(false), 800);
   };
 
-  // Android back button: close the topmost open panel first, otherwise leave the app
-  const closeTopPanel = useRef<() => boolean>(() => false);
-  closeTopPanel.current = () => {
+  // Android back button and Escape: close the topmost open panel first; back also returns to prices, then leaves the app
+  const closeTopPanel = useRef<(includeView?: boolean) => boolean>(() => false);
+  closeTopPanel.current = (includeView = true) => {
+    if (legalDoc) { closeLegal(); return true; }
     if (isShoppingListOpen) { setIsShoppingListOpen(false); return true; }
     if (isAboutModalOpen) { setIsAboutModalOpen(false); return true; }
     if (trendVeg) { setTrendVeg(null); return true; }
-    if (view !== 'prices') { setView('prices'); return true; }
+    if (includeView && view !== 'prices') { setView('prices'); return true; }
     return false;
   };
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => { if (e.key === 'Escape') closeTopPanel.current(false); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   useEffect(() => {
     if (!isNative) return;
@@ -174,7 +205,7 @@ export function App() {
         onOpenAbout={() => setIsAboutModalOpen(true)}
         onRefreshData={handleRefreshData}
         isRefreshing={isRefreshing}
-        lastUpdatedTime={meta?.label_si ?? t('loading_prices', language)}
+        lastUpdatedTime={meta?.report_date ? formatReportDate(meta.report_date, language) : t('loading_prices', language)}
         isAccessibilityMode={isAccessibilityMode}
         setIsAccessibilityMode={setIsAccessibilityMode}
       />
@@ -191,7 +222,7 @@ export function App() {
         {isStale && meta?.report_date && (
           <div className="mb-4 flex items-start gap-2 bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-800 rounded-2xl px-4 py-3 text-sm">
             <AlertTriangle className="w-4 h-4 mt-0.5 shrink-0" />
-            <span>{t('stale_warning', language).replace('{date}', meta.label_si ?? meta.report_date)}</span>
+            <span>{t('stale_warning', language).replace('{date}', formatReportDate(meta.report_date, language))}</span>
           </div>
         )}
         
@@ -227,14 +258,14 @@ export function App() {
           <div className="flex items-center gap-2">
             <ArrowRightLeft className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
             <span className="font-bold text-sm text-slate-800 dark:text-slate-100">
-              වෙළඳපොලවල් සංසන්දන පුවරුව (Market Comparison Matrix)
+              {t('compare_matrix_title', language)}
             </span>
           </div>
           <button
             onClick={() => setShowCompareSection(!showCompareSection)}
-            className="px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl shadow transition-all"
+            className="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs rounded-xl shadow transition-all"
           >
-            {showCompareSection ? 'සඟවන්න' : 'සංසන්දනය බලන්න'}
+            {showCompareSection ? t('hide', language) : t('compare_show', language)}
           </button>
         </div>
 
@@ -281,6 +312,8 @@ export function App() {
         onClose={() => setIsAboutModalOpen(false)}
         language={language}
       />
+
+      <LegalPage doc={legalDoc} onClose={closeLegal} />
 
       {/* App Footer */}
       <Footer

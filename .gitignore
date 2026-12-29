@@ -38,3 +38,7 @@ android/app/src/main/assets/public
 ios/App/Pods
 ios/App/App/public
 ios/DerivedData
+
+# WhatsApp bot session keys and settings (never commit)
+whatsapp-bot/auth/
+whatsapp-bot/state.json

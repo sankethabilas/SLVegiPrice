@@ -33,6 +33,10 @@ export interface PriceRecord {
   source: 'official' | 'crowdsourced';
   source_name: string;
   reported_at: string;
+  // ISO date of this market's prices; reported_at is the same date as a Sinhala label
+  reported_date?: string;
+  // Recent daily average prices at this market, used to compare markets on the same day
+  history?: { date: string; price: number }[];
 }
 
 export interface Vegetable {
@@ -44,6 +48,8 @@ export interface Vegetable {
   unit: string;
   image: string;
   description_si: string;
+  description_en?: string;
+  description_ta?: string;
   in_season_months?: number[];
   prices: PriceRecord[];
   history: {
@@ -53,41 +59,11 @@ export interface Vegetable {
   }[];
 }
 
-export interface UserReport {
-  id: string;
-  vegetable_id: string;
-  vegetable_name_si: string;
-  market_id: string;
-  market_name_si: string;
-  price: number;
-  unit: string;
-  reporter_type: 'shopper' | 'vendor' | 'farmer';
-  reporter_name: string;
-  reporter_streak?: number;
-  timestamp: string;
-  verified: boolean;
-  upvotes: number;
-  isOutlier?: boolean;
-}
-
-export interface PriceAlert {
-  id: string;
-  vegetable_id: string;
-  vegetable_name_si: string;
-  target_price: number;
-  market_id: string;
-  market_name_si: string;
-  condition: 'below' | 'above';
-  notify_channel: 'whatsapp' | 'sms' | 'email';
-  contact: string;
-  active: boolean;
-  created_at: string;
-}
-
 export interface ShoppingItem {
   vegetable_id: string;
   name_si: string;
   name_en: string;
+  name_ta: string;
   unit: string;
   quantity: number;
   pricePerUnit: number;
