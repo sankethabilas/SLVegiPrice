@@ -42,6 +42,14 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ isOpen, onClose,
               </Txt>
             </View>
 
+            {/* How the price forecast works and how far to trust it */}
+            <View style={[styles.schedule, { marginTop: 12, backgroundColor: colors.sky[50], borderColor: colors.sky[200] }]}>
+              <Txt size={14} weight="bold" color={colors.sky[800]}>{t('about_forecast_title', language)}</Txt>
+              <Txt size={12} color={colors.slate[700]} style={{ lineHeight: 20 }}>
+                {t('about_forecast_body', language)}
+              </Txt>
+            </View>
+
             {/* Official Sources List */}
             <Txt size={14} weight="bold" style={{ marginTop: 16, marginBottom: 10 }}>{t('about_sources_title', language)}</Txt>
             <View style={{ gap: 12 }}>

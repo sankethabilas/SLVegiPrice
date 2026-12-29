@@ -13,8 +13,8 @@ import {
   NotoSansSinhala_900Black,
 } from '@expo-google-fonts/noto-sans-sinhala';
 import { AlertTriangle, ArrowRightLeft } from 'lucide-react-native';
-import { Category, daysSince, formatReportDate, getDisplayPrice, Language, ShoppingItem, t, Vegetable } from './src/shared';
-import { BUNDLED_META, BUNDLED_VEGETABLES, fetchPublishedPrices, PriceMeta } from './src/data';
+import { Category, daysSince, ForecastBundle, forecastFor, formatReportDate, getDisplayPrice, Language, ShoppingItem, t, Vegetable } from './src/shared';
+import { BUNDLED_META, BUNDLED_VEGETABLES, fetchForecasts, fetchPublishedPrices, PriceMeta } from './src/data';
 import { alpha, colors, shadow } from './src/theme';
 import { TextScaleContext, Txt } from './src/components/Txt';
 import { AppView, Header } from './src/components/Header';
@@ -66,6 +66,7 @@ export default function App() {
   const [shoppingItems, setShoppingItems] = useState<ShoppingItem[]>([]);
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
   const [meta, setMeta] = useState<PriceMeta | null>(BUNDLED_META);
+  const [forecasts, setForecasts] = useState<ForecastBundle | null>(null);
 
   const scrollRef = useRef<ScrollViewInstance>(null);
   const compareY = useRef(0);
@@ -123,6 +124,7 @@ export default function App() {
 
   // Fetch the prices the scheduled scraper publishes
   const fetchLivePrices = async () => {
+    fetchForecasts().then(setForecasts);
     try {
       const { vegetables: live, meta: liveMeta } = await fetchPublishedPrices();
       if (live) setVegetables(live);
@@ -269,7 +271,7 @@ export default function App() {
           </ScrollView>
 
           {/* Price trend sheet (Android back button closes it) */}
-          <PriceTrendChart vegetable={trendVeg} language={language} onClose={() => setTrendVeg(null)} />
+          <PriceTrendChart vegetable={trendVeg} language={language} forecast={trendVeg ? forecastFor(forecasts, trendVeg) : undefined} onClose={() => setTrendVeg(null)} />
 
           {/* Shopping List */}
           <ShoppingListDrawer

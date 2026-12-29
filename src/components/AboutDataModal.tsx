@@ -64,6 +64,12 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({
             </p>
           </div>
 
+          {/* How the price forecast works and how far to trust it */}
+          <div className="bg-sky-50 dark:bg-slate-800/80 p-4 rounded-2xl border border-sky-200 dark:border-slate-700 space-y-2">
+            <h3 className="font-bold text-sm text-sky-900 dark:text-sky-200">{t('about_forecast_title', language)}</h3>
+            <p className="leading-relaxed">{t('about_forecast_body', language)}</p>
+          </div>
+
           {/* Official Sources List */}
           <h3 className="font-bold text-sm text-slate-900 dark:text-white pt-2">
             {t('about_sources_title', language)}

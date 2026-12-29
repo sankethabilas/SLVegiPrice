@@ -42,3 +42,6 @@ ios/DerivedData
 # WhatsApp bot session keys and settings (never commit)
 whatsapp-bot/auth/
 whatsapp-bot/state.json
+
+# Python bytecode
+__pycache__/

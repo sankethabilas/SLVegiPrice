@@ -1,5 +1,5 @@
 // Formatting utilities for Sri Lanka Vegetable Price Web App
-import { Language, PriceRecord, Vegetable } from '../types';
+import { ForecastBundle, ForecastItem, Language, PriceRecord, Vegetable } from '../types';
 import { t } from './translations';
 import { MARKETS } from '../data/mockData';
 
@@ -129,6 +129,22 @@ export function formatDate(isoDate: string, language: Language): string {
 export function formatReportDate(isoDate: string, language: Language): string {
   const date = formatDate(isoDate, language);
   return daysSince(isoDate) === 0 ? t('today_label', language).replace('{date}', date) : date;
+}
+
+// A vegetable's forecast, only while it was made from the same market price date the app shows
+export function forecastFor(bundle: ForecastBundle | null | undefined, veg: Vegetable): ForecastItem | undefined {
+  const item = bundle?.items[veg.id];
+  if (!bundle || !item?.forecasts.length) return undefined;
+  const market = veg.prices.find(p => p.market_id === bundle.market_id);
+  return market?.reported_date === bundle.base_date ? item : undefined;
+}
+
+// "Tomorrow", "+2 days", "Next week", "Next month"
+export function forecastLabel(h: number, language: Language): string {
+  if (h === 1) return t('forecast_tomorrow', language);
+  if (h === 7) return t('forecast_next_week', language);
+  if (h >= 28) return t('forecast_next_month', language);
+  return t('forecast_in_days', language).replace('{n}', String(h));
 }
 
 export function formatPercentChange(change: number): string {

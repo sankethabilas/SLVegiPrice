@@ -101,6 +101,12 @@ const TERMS: Section[] = [
     ]
   },
   {
+    h: 'Price forecasts',
+    body: [
+      'Price forecasts are estimates made by a statistical model from past Dambulla wholesale prices. They are not advice to buy, sell, plant or store, and they are not a guarantee. Real prices often fall outside the range shown, and sudden events such as floods, import bans or fuel price changes cannot be predicted. We are not responsible for any loss from decisions based on a forecast.'
+    ]
+  },
+  {
     h: 'Weather forecasts',
     body: [
       <>Forecasts come from <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a> and can be wrong. Do not rely on them for safety. For official weather warnings, follow the Department of Meteorology and the Disaster Management Centre of Sri Lanka.</>

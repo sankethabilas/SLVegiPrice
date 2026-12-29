@@ -1,4 +1,5 @@
 import 'dotenv/config';
+import { readFile } from 'node:fs/promises';
 import express from 'express';
 import cors from 'cors';
 import { toNodeHandler } from 'better-auth/node';
@@ -37,6 +38,16 @@ app.get('/api/data/meta.json', async (_req, res) => {
 // Seeded from public/data/crop_guides.json by `npm run seed:guides`
 app.get('/api/data/crop_guides.json', async (_req, res) => {
   res.json(await db.collection('crop_guides').find({}, { projection: { _id: 0 } }).toArray());
+});
+
+// Written by scripts/forecast/predict.py into the repo, not MongoDB; 404 lets the apps hide forecasts
+const FORECASTS_FILE = new URL('../../public/data/forecasts.json', import.meta.url);
+app.get('/api/data/forecasts.json', async (_req, res) => {
+  try {
+    res.type('json').send(await readFile(FORECASTS_FILE, 'utf8'));
+  } catch {
+    res.status(404).json({ error: 'No forecasts yet' });
+  }
 });
 
 app.listen(PORT, '0.0.0.0', () => {

@@ -168,6 +168,8 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     about_subtitle: '"අද එළවළු මිල" හි දත්ත ලැබෙන්නේ කොහෙන්ද සහ යාවත්කාලීන වන්නේ කෙසේද',
     about_schedule_title: 'යාවත්කාලීන වන ආකාරය:',
     about_schedule_body: 'නිල මූලාශ්‍ර (දඹුල්ල විශේෂිත ආර්ථික මධ්‍යස්ථානය සහ HARTI) දිනකට වරක් නව තොග මිල නිකුත් කරයි. අපගේ ස්වයංක්‍රීය පද්ධතිය පැයෙන් පැයට මෙම මූලාශ්‍ර පරීක්ෂා කර නව මිල ලැබුණු විගස ප්‍රකාශයට පත් කරයි. සෑම වෙළඳපොලකම මිල දිනය එහි සඳහන් වේ; දින 10 කට වඩා පැරණි මිල ඇති වෙළඳපොලවල් පෙන්වනු නොලැබේ. සල්ලර මිල යනු තොග මිල × 1.25 ලෙස ගණනය කළ ඇස්තමේන්තුවකි.',
+    about_forecast_title: 'මිල පුරෝකථන ගණනය කරන ආකාරය',
+    about_forecast_body: 'දඹුල්ල තොග මිල පුරෝකථන, 2025 මැයි සිට දඹුල්ල දෛනික මිල ගණන් මත පුහුණු කළ සංඛ්‍යාන ආකෘතියකින් (LightGBM) ලැබේ. නව මිල ලැබෙන සෑම විටම එය නැවත පුහුණු කෙරේ. පසුගිය මාසවල පරීක්ෂාවේදී, හෙට සඳහා සාමාන්‍යයෙන් 12% ක් පමණ සහ ලබන සතිය සඳහා 18% ක් පමණ දෝෂයක් තිබුණි. ලබන මාසය තවමත් විශ්වාසදායක නොවන නිසා පරාසයක් ලෙස පමණක් පෙන්වයි. පෙන්වන පරාසය තුළ සැබෑ මිල දස වතාවකින් අට වතාවක් පමණ වැටේ. නවතම මිලෙන් සාදා නැති විට, හෝ "අද මිලම" යන අනුමානයට වඩා හොඳ නොවන විට පුරෝකථන සඟවනු ලැබේ.',
     about_sources_title: 'දත්ත මූලාශ්‍ර:',
     source_frequency: 'සංඛ්‍යාතය',
     freq_daily: 'දිනපතා',
@@ -229,7 +231,18 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     today: 'අද',
     yesterday: 'ඊයේ',
     no_price_this_day: 'මෙම දිනයට මිල නොමැත',
-    markets_count: 'වෙළඳපොල {n}'
+    markets_count: 'වෙළඳපොල {n}',
+    forecast_title: 'මිල පුරෝකථනය (දඹුල්ල, තොග)',
+    forecast_estimate: 'ඇස්තමේන්තුව',
+    forecast_tomorrow: 'හෙට',
+    forecast_in_days: 'දින {n}කින්',
+    forecast_next_week: 'ලබන සතිය',
+    forecast_next_month: 'ලබන මාසය',
+    forecast_low_confidence: 'අඩු විශ්වාසනීයත්වය',
+    forecast_range: 'විය හැකි පරාසය',
+    forecast_typical_error: 'සාමාන්‍යයෙන් ±{n}% ඇතුළත',
+    forecast_legend: 'පුරෝකථනය',
+    forecast_note: 'පසුගිය දඹුල්ල මිල ගණන් ඇසුරින් කළ ඇස්තමේන්තුවකි, සහතිකයක් නොවේ. ගංවතුර, ආනයන තහනම් හෝ ඉන්ධන මිල වෙනස්වීම් වැනි හදිසි සිදුවීම් පුරෝකථනය කළ නොහැක.'
   },
   en: {
     app_title: 'Ada Vegi Price',
@@ -390,6 +403,8 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     about_subtitle: 'Where the data in "Today\'s Vegetable Prices" comes from and how it is updated',
     about_schedule_title: 'Update schedule:',
     about_schedule_body: 'The official sources (Dambulla Dedicated Economic Centre and HARTI) publish new wholesale prices once a day. Our automated system checks them every hour and publishes new prices as soon as they appear. Each market shows the date of its prices; markets with prices older than 10 days are hidden. Retail price is an estimate calculated as wholesale price × 1.25.',
+    about_forecast_title: 'How price forecasts are made',
+    about_forecast_body: 'Dambulla wholesale forecasts come from a statistical model (LightGBM) trained on daily Dambulla prices since May 2025. It is retrained whenever new prices arrive. Tested on past months, it was usually off by about 12% for tomorrow and 18% for next week. Next month is shown as a range only, because it is not reliable yet. The range shown should contain the real price about 8 times in 10. Forecasts are hidden when they were not made from the latest price, or when they stop beating the guess "same price as today".',
     about_sources_title: 'Data sources:',
     source_frequency: 'Frequency',
     freq_daily: 'Daily',
@@ -451,7 +466,18 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     today: 'Today',
     yesterday: 'Yesterday',
     no_price_this_day: 'No price for this day',
-    markets_count: '{n} markets'
+    markets_count: '{n} markets',
+    forecast_title: 'Price forecast (Dambulla, wholesale)',
+    forecast_estimate: 'Estimate',
+    forecast_tomorrow: 'Tomorrow',
+    forecast_in_days: '+{n} days',
+    forecast_next_week: 'Next week',
+    forecast_next_month: 'Next month',
+    forecast_low_confidence: 'Low confidence',
+    forecast_range: 'Likely range',
+    forecast_typical_error: 'Usually within ±{n}%',
+    forecast_legend: 'Forecast',
+    forecast_note: 'An estimate from past Dambulla prices, not a guarantee. Sudden events such as floods, import bans or fuel price changes cannot be predicted.'
   },
   ta: {
     app_title: 'இன்றைய காய்கறி விலை',
@@ -613,6 +639,8 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     about_subtitle: '"இன்றைய காய்கறி விலை" தரவு எங்கிருந்து வருகிறது, எப்படி புதுப்பிக்கப்படுகிறது',
     about_schedule_title: 'புதுப்பிப்பு அட்டவணை:',
     about_schedule_body: 'அதிகாரப்பூர்வ மூலங்கள் (தம்புள்ள சிறப்பு பொருளாதார மையம் மற்றும் HARTI) நாளுக்கு ஒருமுறை புதிய மொத்த விலைகளை வெளியிடுகின்றன. எங்கள் தானியங்கி அமைப்பு ஒவ்வொரு மணி நேரமும் அவற்றைச் சரிபார்த்து, புதிய விலைகள் வந்தவுடன் வெளியிடுகிறது. ஒவ்வொரு சந்தையும் அதன் விலைகளின் தேதியைக் காட்டுகிறது; 10 நாட்களுக்கு மேல் பழைய விலைகள் உள்ள சந்தைகள் காட்டப்படாது. சில்லறை விலை என்பது மொத்த விலை × 1.25 எனக் கணக்கிடப்பட்ட மதிப்பீடு ஆகும்.',
+    about_forecast_title: 'விலை முன்னறிவிப்புகள் எப்படிச் செய்யப்படுகின்றன',
+    about_forecast_body: 'தம்புள்ள மொத்த விலை முன்னறிவிப்புகள், 2025 மே முதல் உள்ள தம்புள்ள தினசரி விலைகளில் பயிற்சி பெற்ற புள்ளியியல் மாதிரியிலிருந்து (LightGBM) வருகின்றன. புதிய விலைகள் வரும்போதெல்லாம் அது மீண்டும் பயிற்சி பெறுகிறது. கடந்த மாதங்களில் சோதித்தபோது, நாளைக்குப் பொதுவாக சுமார் 12% மற்றும் அடுத்த வாரத்திற்கு சுமார் 18% பிழை இருந்தது. அடுத்த மாதம் இன்னும் நம்பகமானதாக இல்லாததால் வரம்பாக மட்டுமே காட்டப்படுகிறது. காட்டப்படும் வரம்பில் உண்மையான விலை 10 இல் சுமார் 8 முறை இருக்கும். சமீபத்திய விலையிலிருந்து செய்யப்படாதபோது, அல்லது "இன்றைய விலையே" என்ற ஊகத்தை விட சிறப்பாக இல்லாதபோது முன்னறிவிப்புகள் மறைக்கப்படும்.',
     about_sources_title: 'தரவு மூலங்கள்:',
     source_frequency: 'அதிர்வெண்',
     freq_daily: 'தினசரி',
@@ -674,7 +702,18 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     today: 'இன்று',
     yesterday: 'நேற்று',
     no_price_this_day: 'இந்த நாளுக்கு விலை இல்லை',
-    markets_count: '{n} சந்தைகள்'
+    markets_count: '{n} சந்தைகள்',
+    forecast_title: 'விலை முன்னறிவிப்பு (தம்புள்ள, மொத்த விலை)',
+    forecast_estimate: 'மதிப்பீடு',
+    forecast_tomorrow: 'நாளை',
+    forecast_in_days: '{n} நாட்களில்',
+    forecast_next_week: 'அடுத்த வாரம்',
+    forecast_next_month: 'அடுத்த மாதம்',
+    forecast_low_confidence: 'குறைந்த நம்பகத்தன்மை',
+    forecast_range: 'சாத்தியமான வரம்பு',
+    forecast_typical_error: 'பொதுவாக ±{n}% க்குள்',
+    forecast_legend: 'முன்னறிவிப்பு',
+    forecast_note: 'கடந்த தம்புள்ள விலைகளின் அடிப்படையிலான மதிப்பீடு, உத்தரவாதம் அல்ல. வெள்ளம், இறக்குமதித் தடை அல்லது எரிபொருள் விலை மாற்றம் போன்ற திடீர் நிகழ்வுகளை முன்கூட்டியே கணிக்க முடியாது.'
   }
 };
 

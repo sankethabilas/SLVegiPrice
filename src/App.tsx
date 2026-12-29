@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { App as CapacitorApp } from '@capacitor/app';
-import { Language, Category, Vegetable, ShoppingItem } from './types';
+import { Language, Category, Vegetable, ShoppingItem, ForecastBundle } from './types';
 import { MOCK_VEGETABLES } from './data/mockData';
 import { Header, AppView } from './components/Header';
 import { WeatherForecast } from './components/WeatherForecast';
@@ -15,7 +15,7 @@ import { AboutDataModal } from './components/AboutDataModal';
 import { Footer } from './components/Footer';
 import { LegalPage } from './components/LegalPage';
 import { LEGAL_DOCS, type LegalDoc } from './utils/legal';
-import { daysSince, formatReportDate, getDisplayPrice } from './utils/formatters';
+import { daysSince, forecastFor, formatReportDate, getDisplayPrice } from './utils/formatters';
 import { t } from './utils/translations';
 import { DATA_BASE_URL } from './utils/dataSource';
 import { isNative } from './utils/native';
@@ -74,6 +74,7 @@ export function App() {
   const [shoppingItems, setShoppingItems] = useState<ShoppingItem[]>([]);
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
   const [meta, setMeta] = useState<PriceMeta | null>(null);
+  const [forecasts, setForecasts] = useState<ForecastBundle | null>(null);
 
   // Filtered Vegetables
   const filteredVegetables = useMemo(() => {
@@ -126,8 +127,19 @@ export function App() {
     setShoppingItems(shoppingItems.filter(item => item.vegetable_id !== vegId));
   };
 
+  // Price forecasts are optional: a missing or broken forecasts.json just hides them
+  const fetchForecasts = async () => {
+    try {
+      const res = await fetch(`${DATA_BASE_URL}/forecasts.json?t=${Date.now()}`);
+      setForecasts(res.ok ? await res.json() : null);
+    } catch {
+      setForecasts(null);
+    }
+  };
+
   // Fetch live prices from public JSON endpoint or scraper sync
   const fetchLivePrices = async () => {
+    fetchForecasts();
     try {
       const [res, metaRes] = await Promise.all([
         fetch(`${DATA_BASE_URL}/prices.json?t=${Date.now()}`),
@@ -249,6 +261,7 @@ export function App() {
           <PriceTrendChart
             vegetable={trendVeg}
             language={language}
+            forecast={forecastFor(forecasts, trendVeg)}
             onClose={() => setTrendVeg(null)}
           />
         )}

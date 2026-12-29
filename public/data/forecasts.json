@@ -1,0 +1,560 @@
+{
+  "base_date": "2026-12-29",
+  "market_id": "dambulla",
+  "generated_at": "2026-12-29T09:49:05+00:00",
+  "input_hash": "137c9a0737d2277f",
+  "items": {
+    "cabbage": {
+      "base_price": 215,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 301,
+          "low": 215,
+          "high": 335,
+          "typical_error_pct": 13
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 293,
+          "low": 223,
+          "high": 408,
+          "typical_error_pct": 15
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 279,
+          "low": 223,
+          "high": 371,
+          "typical_error_pct": 17
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 271,
+          "low": 188,
+          "high": 416,
+          "typical_error_pct": 22
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 198,
+          "low": 107,
+          "high": 370,
+          "typical_error_pct": 38,
+          "range_only": true
+        }
+      ]
+    },
+    "beans": {
+      "base_price": 615,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 678,
+          "low": 529,
+          "high": 851,
+          "typical_error_pct": 14
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 635,
+          "low": 474,
+          "high": 878,
+          "typical_error_pct": 15
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 660,
+          "low": 453,
+          "high": 926,
+          "typical_error_pct": 16
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 595,
+          "low": 379,
+          "high": 1159,
+          "typical_error_pct": 19
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 423,
+          "low": 272,
+          "high": 1017,
+          "typical_error_pct": 29,
+          "range_only": true
+        }
+      ]
+    },
+    "carrot": {
+      "base_price": 800,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 765,
+          "low": 660,
+          "high": 943,
+          "typical_error_pct": 12
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 762,
+          "low": 601,
+          "high": 950,
+          "typical_error_pct": 14
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 727,
+          "low": 570,
+          "high": 989,
+          "typical_error_pct": 15
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 691,
+          "low": 496,
+          "high": 1051,
+          "typical_error_pct": 18
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 474,
+          "low": 246,
+          "high": 959,
+          "typical_error_pct": 30,
+          "range_only": true
+        }
+      ]
+    },
+    "tomato": {
+      "base_price": 205,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 206,
+          "low": 164,
+          "high": 260,
+          "typical_error_pct": 12
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 204,
+          "low": 160,
+          "high": 266,
+          "typical_error_pct": 15
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 200,
+          "low": 154,
+          "high": 289,
+          "typical_error_pct": 17
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 195,
+          "low": 138,
+          "high": 312,
+          "typical_error_pct": 25
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 138,
+          "low": 54,
+          "high": 468,
+          "typical_error_pct": 42,
+          "range_only": true
+        }
+      ]
+    },
+    "potato_local": {
+      "base_price": 425,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 421,
+          "low": 386,
+          "high": 448,
+          "typical_error_pct": 6
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 418,
+          "low": 387,
+          "high": 447,
+          "typical_error_pct": 6
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 413,
+          "low": 372,
+          "high": 445,
+          "typical_error_pct": 6
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 425,
+          "low": 371,
+          "high": 444,
+          "typical_error_pct": 8
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 316,
+          "low": 265,
+          "high": 500,
+          "typical_error_pct": 15,
+          "range_only": true
+        }
+      ]
+    },
+    "leeks": {
+      "base_price": 475,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 502,
+          "low": 396,
+          "high": 651,
+          "typical_error_pct": 13
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 527,
+          "low": 428,
+          "high": 660,
+          "typical_error_pct": 15
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 498,
+          "low": 409,
+          "high": 670,
+          "typical_error_pct": 15
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 480,
+          "low": 365,
+          "high": 733,
+          "typical_error_pct": 17
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 331,
+          "low": 183,
+          "high": 668,
+          "typical_error_pct": 23,
+          "range_only": true
+        }
+      ]
+    },
+    "ladies_finger": {
+      "base_price": 135,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 148,
+          "low": 119,
+          "high": 182,
+          "typical_error_pct": 16
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 156,
+          "low": 113,
+          "high": 193,
+          "typical_error_pct": 19
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 163,
+          "low": 110,
+          "high": 193,
+          "typical_error_pct": 19
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 153,
+          "low": 97,
+          "high": 215,
+          "typical_error_pct": 23
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 174,
+          "low": 51,
+          "high": 238,
+          "typical_error_pct": 34,
+          "range_only": true
+        }
+      ]
+    },
+    "brinjal": {
+      "base_price": 575,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 569,
+          "low": 489,
+          "high": 687,
+          "typical_error_pct": 13
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 581,
+          "low": 464,
+          "high": 742,
+          "typical_error_pct": 13
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 572,
+          "low": 456,
+          "high": 702,
+          "typical_error_pct": 16
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 518,
+          "low": 333,
+          "high": 776,
+          "typical_error_pct": 19
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 251,
+          "low": 147,
+          "high": 945,
+          "typical_error_pct": 28,
+          "range_only": true
+        }
+      ]
+    },
+    "lime": {
+      "base_price": 190,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 188,
+          "low": 164,
+          "high": 223,
+          "typical_error_pct": 11
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 187,
+          "low": 152,
+          "high": 243,
+          "typical_error_pct": 12
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 186,
+          "low": 153,
+          "high": 255,
+          "typical_error_pct": 14
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 166,
+          "low": 132,
+          "high": 257,
+          "typical_error_pct": 21
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 101,
+          "low": 68,
+          "high": 458,
+          "typical_error_pct": 38,
+          "range_only": true
+        }
+      ]
+    },
+    "gotukola": {
+      "base_price": 55,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 35,
+          "low": 31,
+          "high": 56,
+          "typical_error_pct": 8
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 36,
+          "low": 33,
+          "high": 53,
+          "typical_error_pct": 8
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 33,
+          "low": 29,
+          "high": 54,
+          "typical_error_pct": 7
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 36,
+          "low": 28,
+          "high": 59,
+          "typical_error_pct": 8
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 40,
+          "low": 25,
+          "high": 76,
+          "typical_error_pct": 10,
+          "range_only": true
+        }
+      ]
+    },
+    "green_chilli": {
+      "base_price": 485,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 561,
+          "low": 433,
+          "high": 718,
+          "typical_error_pct": 13
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 578,
+          "low": 425,
+          "high": 804,
+          "typical_error_pct": 16
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 607,
+          "low": 447,
+          "high": 811,
+          "typical_error_pct": 18
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 576,
+          "low": 426,
+          "high": 958,
+          "typical_error_pct": 22
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 362,
+          "low": 204,
+          "high": 1230,
+          "typical_error_pct": 35,
+          "range_only": true
+        }
+      ]
+    },
+    "big_onion": {
+      "base_price": 165,
+      "forecasts": [
+        {
+          "h": 1,
+          "date": "2026-12-30",
+          "price": 167,
+          "low": 157,
+          "high": 188,
+          "typical_error_pct": 6
+        },
+        {
+          "h": 2,
+          "date": "2026-12-31",
+          "price": 168,
+          "low": 154,
+          "high": 199,
+          "typical_error_pct": 6
+        },
+        {
+          "h": 3,
+          "date": "2027-01-01",
+          "price": 167,
+          "low": 147,
+          "high": 198,
+          "typical_error_pct": 7
+        },
+        {
+          "h": 7,
+          "date": "2027-01-05",
+          "price": 163,
+          "low": 153,
+          "high": 214,
+          "typical_error_pct": 9
+        },
+        {
+          "h": 30,
+          "date": "2027-01-28",
+          "price": 166,
+          "low": 137,
+          "high": 238,
+          "typical_error_pct": 19,
+          "range_only": true
+        }
+      ]
+    }
+  }
+}

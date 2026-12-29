@@ -16,6 +16,8 @@ export {
   defaultComparisonDate,
   pricedMarketCount,
   formatPercentChange,
+  forecastFor,
+  forecastLabel,
   calculateChangePercentage
 } from '../../src/utils/formatters';
 export type { DayPrice } from '../../src/utils/formatters';
