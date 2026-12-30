@@ -136,80 +136,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_ta": "முக்கியமாக நுவரெலியா மற்றும் கெப்பெட்டிபொல பகுதிகளிலிருந்து வழங்கப்படுகிறது.",
     "prices": [
       {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 700.0,
-        "price_max": 900.0,
-        "price_avg": 800.0,
-        "price_retail_avg": 1000.0,
-        "prev_day_avg": 950,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Nuwaraeliya Carrot",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 655
-          },
-          {
-            "date": "2026-12-07",
-            "price": 575
-          },
-          {
-            "date": "2026-12-08",
-            "price": 600
-          },
-          {
-            "date": "2026-12-10",
-            "price": 640
-          },
-          {
-            "date": "2026-12-11",
-            "price": 600
-          },
-          {
-            "date": "2026-12-15",
-            "price": 475
-          },
-          {
-            "date": "2026-12-16",
-            "price": 585
-          },
-          {
-            "date": "2026-12-17",
-            "price": 615
-          },
-          {
-            "date": "2026-12-18",
-            "price": 550
-          },
-          {
-            "date": "2026-12-21",
-            "price": 550
-          },
-          {
-            "date": "2026-12-22",
-            "price": 625
-          },
-          {
-            "date": "2026-12-23",
-            "price": 625
-          },
-          {
-            "date": "2026-12-28",
-            "price": 950
-          },
-          {
-            "date": "2026-12-29",
-            "price": 800
-          }
-        ]
-      },
-      {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
         "market_name_en": "Peliyagoda",
@@ -796,39 +722,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 525,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 615,
+        "price": 550,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 550,
+        "price": 525,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 525,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 575,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 550,
+        "price": 625,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
         "price": 625,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 625,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 950,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 800,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -844,80 +770,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Comes from the Bandarawela, Welimada and Kandy areas.",
     "description_ta": "பண்டாரவளை, வெலிமடை மற்றும் கண்டி பகுதிகளிலிருந்து வருகிறது.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 480.0,
-        "price_max": 750.0,
-        "price_avg": 615.0,
-        "price_retail_avg": 768.75,
-        "prev_day_avg": 675,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Beans",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 290
-          },
-          {
-            "date": "2026-12-07",
-            "price": 300
-          },
-          {
-            "date": "2026-12-08",
-            "price": 375
-          },
-          {
-            "date": "2026-12-10",
-            "price": 575
-          },
-          {
-            "date": "2026-12-11",
-            "price": 575
-          },
-          {
-            "date": "2026-12-15",
-            "price": 675
-          },
-          {
-            "date": "2026-12-16",
-            "price": 600
-          },
-          {
-            "date": "2026-12-17",
-            "price": 705
-          },
-          {
-            "date": "2026-12-18",
-            "price": 675
-          },
-          {
-            "date": "2026-12-21",
-            "price": 1025
-          },
-          {
-            "date": "2026-12-22",
-            "price": 1000
-          },
-          {
-            "date": "2026-12-23",
-            "price": 950
-          },
-          {
-            "date": "2026-12-28",
-            "price": 675
-          },
-          {
-            "date": "2026-12-29",
-            "price": 615
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -1505,39 +1357,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 850,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 705,
+        "price": 850,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 675,
+        "price": 750,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 1150,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1150,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 1025,
+        "price": 1100,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 1000,
+        "price": 1050,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 950,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 675,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 615,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -1553,80 +1405,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Mostly Nuwara Eliya produce.",
     "description_ta": "பெரும்பாலும் நுவரெலியா விளைபொருள்.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 450.0,
-        "price_max": 500.0,
-        "price_avg": 475.0,
-        "price_retail_avg": 593.75,
-        "prev_day_avg": 615,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Leeks",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 335
-          },
-          {
-            "date": "2026-12-07",
-            "price": 315
-          },
-          {
-            "date": "2026-12-08",
-            "price": 315
-          },
-          {
-            "date": "2026-12-10",
-            "price": 415
-          },
-          {
-            "date": "2026-12-11",
-            "price": 350
-          },
-          {
-            "date": "2026-12-15",
-            "price": 425
-          },
-          {
-            "date": "2026-12-16",
-            "price": 405
-          },
-          {
-            "date": "2026-12-17",
-            "price": 465
-          },
-          {
-            "date": "2026-12-18",
-            "price": 325
-          },
-          {
-            "date": "2026-12-21",
-            "price": 375
-          },
-          {
-            "date": "2026-12-22",
-            "price": 410
-          },
-          {
-            "date": "2026-12-23",
-            "price": 605
-          },
-          {
-            "date": "2026-12-28",
-            "price": 615
-          },
-          {
-            "date": "2026-12-29",
-            "price": 475
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -2214,8 +1992,13 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 325,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 465,
+        "price": 325,
         "date_si": "දෙසැම්බර් 17"
       },
       {
@@ -2224,29 +2007,24 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "date_si": "දෙසැම්බර් 18"
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-19",
+        "price": 310,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
         "price": 375,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
+        "date": "2026-12-21",
+        "price": 365,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 410,
-        "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 605,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 615,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
         "price": 475,
-        "date_si": "දෙසැම්බර් 29"
+        "date_si": "දෙසැම්බර් 22"
       }
     ]
   },
@@ -2262,80 +2040,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Sent to the central markets from Nuwara Eliya and Bandarawela.",
     "description_ta": "நுவரெலியா மற்றும் பண்டாரவளையிலிருந்து மத்திய சந்தைகளுக்கு அனுப்பப்படுகிறது.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 180.0,
-        "price_max": 250.0,
-        "price_avg": 215.0,
-        "price_retail_avg": 268.75,
-        "prev_day_avg": 275,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Cabbage",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 475
-          },
-          {
-            "date": "2026-12-07",
-            "price": 400
-          },
-          {
-            "date": "2026-12-08",
-            "price": 350
-          },
-          {
-            "date": "2026-12-10",
-            "price": 450
-          },
-          {
-            "date": "2026-12-11",
-            "price": 425
-          },
-          {
-            "date": "2026-12-15",
-            "price": 475
-          },
-          {
-            "date": "2026-12-16",
-            "price": 475
-          },
-          {
-            "date": "2026-12-17",
-            "price": 450
-          },
-          {
-            "date": "2026-12-18",
-            "price": 450
-          },
-          {
-            "date": "2026-12-21",
-            "price": 525
-          },
-          {
-            "date": "2026-12-22",
-            "price": 525
-          },
-          {
-            "date": "2026-12-23",
-            "price": 425
-          },
-          {
-            "date": "2026-12-28",
-            "price": 275
-          },
-          {
-            "date": "2026-12-29",
-            "price": 215
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -2923,14 +2627,29 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 525,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 450,
+        "price": 475,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 450,
+        "price": 525,
         "date_si": "දෙසැම්බර් 18"
+      },
+      {
+        "date": "2026-12-19",
+        "price": 475,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 525,
+        "date_si": "දෙසැම්බර් 20"
       },
       {
         "date": "2026-12-21",
@@ -2939,23 +2658,8 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       },
       {
         "date": "2026-12-22",
-        "price": 525,
+        "price": 575,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 425,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 275,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 215,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -2971,80 +2675,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Grown in the Anuradhapura, Kurunegala and Monaragala areas.",
     "description_ta": "அனுராதபுரம், குருநாகல் மற்றும் மொனராகலை பகுதிகளில் விளைவிக்கப்படுகிறது.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 550.0,
-        "price_max": 600.0,
-        "price_avg": 575.0,
-        "price_retail_avg": 718.75,
-        "prev_day_avg": 725,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Brinjal",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 255
-          },
-          {
-            "date": "2026-12-07",
-            "price": 285
-          },
-          {
-            "date": "2026-12-08",
-            "price": 240
-          },
-          {
-            "date": "2026-12-10",
-            "price": 380
-          },
-          {
-            "date": "2026-12-11",
-            "price": 375
-          },
-          {
-            "date": "2026-12-15",
-            "price": 395
-          },
-          {
-            "date": "2026-12-16",
-            "price": 500
-          },
-          {
-            "date": "2026-12-17",
-            "price": 575
-          },
-          {
-            "date": "2026-12-18",
-            "price": 425
-          },
-          {
-            "date": "2026-12-21",
-            "price": 550
-          },
-          {
-            "date": "2026-12-22",
-            "price": 575
-          },
-          {
-            "date": "2026-12-23",
-            "price": 550
-          },
-          {
-            "date": "2026-12-28",
-            "price": 725
-          },
-          {
-            "date": "2026-12-29",
-            "price": 575
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -3559,39 +3189,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 500,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 575,
+        "price": 500,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 425,
+        "price": 550,
         "date_si": "දෙසැම්බර් 18"
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-19",
         "price": 550,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 550,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
+        "date": "2026-12-21",
+        "price": 525,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 575,
+        "price": 650,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 550,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 725,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 575,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -3607,80 +3237,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Supplied fresh every day from low-country farming areas.",
     "description_ta": "தாழ்நில விவசாயப் பகுதிகளிலிருந்து தினமும் புதிதாக வழங்கப்படுகிறது.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 120.0,
-        "price_max": 150.0,
-        "price_avg": 135.0,
-        "price_retail_avg": 168.75,
-        "prev_day_avg": 175,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Lady's Fingers",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 32
-          },
-          {
-            "date": "2026-12-07",
-            "price": 38
-          },
-          {
-            "date": "2026-12-08",
-            "price": 38
-          },
-          {
-            "date": "2026-12-10",
-            "price": 110
-          },
-          {
-            "date": "2026-12-11",
-            "price": 58
-          },
-          {
-            "date": "2026-12-15",
-            "price": 90
-          },
-          {
-            "date": "2026-12-16",
-            "price": 155
-          },
-          {
-            "date": "2026-12-17",
-            "price": 160
-          },
-          {
-            "date": "2026-12-18",
-            "price": 165
-          },
-          {
-            "date": "2026-12-21",
-            "price": 225
-          },
-          {
-            "date": "2026-12-22",
-            "price": 155
-          },
-          {
-            "date": "2026-12-23",
-            "price": 165
-          },
-          {
-            "date": "2026-12-28",
-            "price": 175
-          },
-          {
-            "date": "2026-12-29",
-            "price": 135
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -4122,39 +3678,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 140,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 160,
+        "price": 135,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 165,
+        "price": 125,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 135,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 200,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 225,
+        "price": 205,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 155,
+        "price": 225,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 165,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 175,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 135,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -4170,80 +3726,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Comes from the Suriyawewa, Keppetipola and Suriyakanda areas.",
     "description_ta": "சூரியவெவ, கெப்பெட்டிபொல மற்றும் சூரியகந்த பகுதிகளிலிருந்து வருகிறது.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 180.0,
-        "price_max": 230.0,
-        "price_avg": 205.0,
-        "price_retail_avg": 256.25,
-        "prev_day_avg": 190,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Tomato",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 525
-          },
-          {
-            "date": "2026-12-07",
-            "price": 390
-          },
-          {
-            "date": "2026-12-08",
-            "price": 500
-          },
-          {
-            "date": "2026-12-10",
-            "price": 610
-          },
-          {
-            "date": "2026-12-11",
-            "price": 600
-          },
-          {
-            "date": "2026-12-15",
-            "price": 275
-          },
-          {
-            "date": "2026-12-16",
-            "price": 275
-          },
-          {
-            "date": "2026-12-17",
-            "price": 195
-          },
-          {
-            "date": "2026-12-18",
-            "price": 190
-          },
-          {
-            "date": "2026-12-21",
-            "price": 265
-          },
-          {
-            "date": "2026-12-22",
-            "price": 260
-          },
-          {
-            "date": "2026-12-23",
-            "price": 290
-          },
-          {
-            "date": "2026-12-28",
-            "price": 190
-          },
-          {
-            "date": "2026-12-29",
-            "price": 205
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -4831,39 +4313,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 325,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 195,
+        "price": 275,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 190,
+        "price": 275,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 225,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 225,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 265,
+        "price": 275,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 260,
+        "price": 390,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 290,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 190,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 205,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -4879,80 +4361,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Potato harvest from Nuwara Eliya and Welimada.",
     "description_ta": "நுவரெலியா மற்றும் வெலிமடை உருளைக்கிழங்கு அறுவடை.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 420.0,
-        "price_max": 430.0,
-        "price_avg": 425.0,
-        "price_retail_avg": 531.25,
-        "prev_day_avg": 445,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Potatoes - Nuwaraeliya",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-02",
-            "price": 340
-          },
-          {
-            "date": "2026-12-03",
-            "price": 325
-          },
-          {
-            "date": "2026-12-04",
-            "price": 325
-          },
-          {
-            "date": "2026-12-05",
-            "price": 355
-          },
-          {
-            "date": "2026-12-07",
-            "price": 340
-          },
-          {
-            "date": "2026-12-08",
-            "price": 385
-          },
-          {
-            "date": "2026-12-11",
-            "price": 365
-          },
-          {
-            "date": "2026-12-16",
-            "price": 410
-          },
-          {
-            "date": "2026-12-17",
-            "price": 385
-          },
-          {
-            "date": "2026-12-18",
-            "price": 395
-          },
-          {
-            "date": "2026-12-21",
-            "price": 410
-          },
-          {
-            "date": "2026-12-22",
-            "price": 390
-          },
-          {
-            "date": "2026-12-28",
-            "price": 445
-          },
-          {
-            "date": "2026-12-29",
-            "price": 425
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -5473,33 +4881,33 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       },
       {
         "date": "2026-12-17",
-        "price": 385,
+        "price": 405,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 395,
+        "price": 385,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 380,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 400,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 410,
+        "price": 405,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 390,
+        "price": 415,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 445,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 425,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -5515,80 +4923,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "From Dambulla, plus onions imported from India/Pakistan.",
     "description_ta": "தம்புள்ள மற்றும் இந்தியா/பாகிஸ்தானிலிருந்து இறக்குமதி செய்யப்பட்ட வெங்காயம்.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 160.0,
-        "price_max": 170.0,
-        "price_avg": 165.0,
-        "price_retail_avg": 206.25,
-        "prev_day_avg": 170,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Big Onion Import",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 275
-          },
-          {
-            "date": "2026-12-07",
-            "price": 205
-          },
-          {
-            "date": "2026-12-08",
-            "price": 220
-          },
-          {
-            "date": "2026-12-10",
-            "price": 178
-          },
-          {
-            "date": "2026-12-11",
-            "price": 188
-          },
-          {
-            "date": "2026-12-15",
-            "price": 212
-          },
-          {
-            "date": "2026-12-16",
-            "price": 225
-          },
-          {
-            "date": "2026-12-17",
-            "price": 218
-          },
-          {
-            "date": "2026-12-18",
-            "price": 185
-          },
-          {
-            "date": "2026-12-21",
-            "price": 190
-          },
-          {
-            "date": "2026-12-22",
-            "price": 175
-          },
-          {
-            "date": "2026-12-23",
-            "price": 190
-          },
-          {
-            "date": "2026-12-28",
-            "price": 170
-          },
-          {
-            "date": "2026-12-29",
-            "price": 165
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -6030,39 +5364,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-14",
+        "price": 185,
+        "date_si": "දෙසැම්බර් 14"
+      },
+      {
+        "date": "2026-12-15",
+        "price": 200,
+        "date_si": "දෙසැම්බර් 15"
+      },
+      {
+        "date": "2026-12-16",
+        "price": 200,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 218,
+        "price": 205,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 185,
+        "price": 195,
         "date_si": "දෙසැම්බර් 18"
       },
       {
         "date": "2026-12-21",
-        "price": 190,
+        "price": 165,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 175,
+        "price": 160,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 190,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 170,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 165,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -6078,80 +5412,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Quality chillies from Puttalam, Thambuttegama and Jaffna.",
     "description_ta": "புத்தளம், தம்புத்தேகம மற்றும் யாழ்ப்பாணத்திலிருந்து வரும் தரமான மிளகாய்.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 450.0,
-        "price_max": 520.0,
-        "price_avg": 485.0,
-        "price_retail_avg": 606.25,
-        "prev_day_avg": 700,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Green Chili",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 755
-          },
-          {
-            "date": "2026-12-07",
-            "price": 725
-          },
-          {
-            "date": "2026-12-08",
-            "price": 525
-          },
-          {
-            "date": "2026-12-10",
-            "price": 875
-          },
-          {
-            "date": "2026-12-11",
-            "price": 675
-          },
-          {
-            "date": "2026-12-15",
-            "price": 775
-          },
-          {
-            "date": "2026-12-16",
-            "price": 825
-          },
-          {
-            "date": "2026-12-17",
-            "price": 825
-          },
-          {
-            "date": "2026-12-18",
-            "price": 765
-          },
-          {
-            "date": "2026-12-21",
-            "price": 850
-          },
-          {
-            "date": "2026-12-22",
-            "price": 825
-          },
-          {
-            "date": "2026-12-23",
-            "price": 800
-          },
-          {
-            "date": "2026-12-28",
-            "price": 700
-          },
-          {
-            "date": "2026-12-29",
-            "price": 485
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -6666,39 +5926,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 850,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 825,
+        "price": 750,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 765,
+        "price": 500,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 750,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 750,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 850,
+        "price": 750,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 825,
+        "price": 650,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 800,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 700,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 485,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   },
@@ -6714,80 +5974,6 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     "description_en": "Supplied from Monaragala, Bibile and Hambantota.",
     "description_ta": "மொனராகலை, பிபிலை மற்றும் அம்பாந்தோட்டையிலிருந்து வழங்கப்படுகிறது.",
     "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 180.0,
-        "price_max": 200.0,
-        "price_avg": 190.0,
-        "price_retail_avg": 237.5,
-        "prev_day_avg": 225,
-        "unit": "kg",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Lime",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 775
-          },
-          {
-            "date": "2026-12-07",
-            "price": 675
-          },
-          {
-            "date": "2026-12-08",
-            "price": 575
-          },
-          {
-            "date": "2026-12-10",
-            "price": 625
-          },
-          {
-            "date": "2026-12-11",
-            "price": 675
-          },
-          {
-            "date": "2026-12-15",
-            "price": 275
-          },
-          {
-            "date": "2026-12-16",
-            "price": 255
-          },
-          {
-            "date": "2026-12-17",
-            "price": 190
-          },
-          {
-            "date": "2026-12-18",
-            "price": 225
-          },
-          {
-            "date": "2026-12-21",
-            "price": 300
-          },
-          {
-            "date": "2026-12-22",
-            "price": 210
-          },
-          {
-            "date": "2026-12-23",
-            "price": 210
-          },
-          {
-            "date": "2026-12-28",
-            "price": 225
-          },
-          {
-            "date": "2026-12-29",
-            "price": 190
-          }
-        ]
-      },
       {
         "market_id": "peliyagoda",
         "market_name_si": "පෑලියගොඩ (මැනිං වෙළඳපොල)",
@@ -7229,164 +6415,39 @@ export const MOCK_VEGETABLES: Vegetable[] = [
     ],
     "history": [
       {
+        "date": "2026-12-16",
+        "price": 350,
+        "date_si": "දෙසැම්බර් 16"
+      },
+      {
         "date": "2026-12-17",
-        "price": 190,
+        "price": 275,
         "date_si": "දෙසැම්බර් 17"
       },
       {
         "date": "2026-12-18",
-        "price": 225,
+        "price": 275,
         "date_si": "දෙසැම්බර් 18"
       },
       {
+        "date": "2026-12-19",
+        "price": 275,
+        "date_si": "දෙසැම්බර් 19"
+      },
+      {
+        "date": "2026-12-20",
+        "price": 275,
+        "date_si": "දෙසැම්බර් 20"
+      },
+      {
         "date": "2026-12-21",
-        "price": 300,
+        "price": 375,
         "date_si": "දෙසැම්බර් 21"
       },
       {
         "date": "2026-12-22",
-        "price": 210,
+        "price": 375,
         "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 210,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 225,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 190,
-        "date_si": "දෙසැම්බර් 29"
-      }
-    ]
-  },
-  {
-    "id": "gotukola",
-    "name_si": "ගොටුකොළ",
-    "name_en": "Gotukola",
-    "name_ta": "வல்லாரை",
-    "category": "leafy_greens",
-    "unit": "1 මිටිය (bundle)",
-    "image": "/images/gotukola.png",
-    "description_si": "ගම්පහ සහ කළුතර ප්‍රදේශවල නැවුම් පළා.",
-    "description_en": "Fresh greens from the Gampaha and Kalutara areas.",
-    "description_ta": "கம்பஹா மற்றும் களுத்துறை பகுதிகளின் புதிய கீரை.",
-    "prices": [
-      {
-        "market_id": "dambulla",
-        "market_name_si": "දඹුල්ල",
-        "market_name_en": "Dambulla",
-        "price_min": 50.0,
-        "price_max": 60.0,
-        "price_avg": 55.0,
-        "price_retail_avg": 68.75,
-        "prev_day_avg": 32,
-        "unit": "මිටිය",
-        "source": "official",
-        "source_name": "Dambulla DEC",
-        "product_name": "Gotukola",
-        "reported_at": "දෙසැම්බර් 29",
-        "reported_date": "2026-12-29",
-        "history": [
-          {
-            "date": "2026-12-05",
-            "price": 38
-          },
-          {
-            "date": "2026-12-07",
-            "price": 28
-          },
-          {
-            "date": "2026-12-08",
-            "price": 38
-          },
-          {
-            "date": "2026-12-10",
-            "price": 32
-          },
-          {
-            "date": "2026-12-11",
-            "price": 32
-          },
-          {
-            "date": "2026-12-15",
-            "price": 32
-          },
-          {
-            "date": "2026-12-16",
-            "price": 32
-          },
-          {
-            "date": "2026-12-17",
-            "price": 32
-          },
-          {
-            "date": "2026-12-18",
-            "price": 32
-          },
-          {
-            "date": "2026-12-21",
-            "price": 32
-          },
-          {
-            "date": "2026-12-22",
-            "price": 32
-          },
-          {
-            "date": "2026-12-23",
-            "price": 35
-          },
-          {
-            "date": "2026-12-28",
-            "price": 32
-          },
-          {
-            "date": "2026-12-29",
-            "price": 55
-          }
-        ]
-      }
-    ],
-    "history": [
-      {
-        "date": "2026-12-17",
-        "price": 32,
-        "date_si": "දෙසැම්බර් 17"
-      },
-      {
-        "date": "2026-12-18",
-        "price": 32,
-        "date_si": "දෙසැම්බර් 18"
-      },
-      {
-        "date": "2026-12-21",
-        "price": 32,
-        "date_si": "දෙසැම්බර් 21"
-      },
-      {
-        "date": "2026-12-22",
-        "price": 32,
-        "date_si": "දෙසැම්බර් 22"
-      },
-      {
-        "date": "2026-12-23",
-        "price": 35,
-        "date_si": "දෙසැම්බර් 23"
-      },
-      {
-        "date": "2026-12-28",
-        "price": 32,
-        "date_si": "දෙසැම්බර් 28"
-      },
-      {
-        "date": "2026-12-29",
-        "price": 55,
-        "date_si": "දෙසැම්බර් 29"
       }
     ]
   }
