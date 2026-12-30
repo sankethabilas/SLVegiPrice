@@ -538,6 +538,7 @@ product_id,product_name,date,min_price,max_price
 1,Cabbage,2026-12-23,420,430
 1,Cabbage,2026-12-28,200,350
 1,Cabbage,2026-12-29,180,250
+1,Cabbage,2026-12-30,200,250
 2,Cauliflower,2025-05-05,390,400
 2,Cauliflower,2025-05-07,500,550
 2,Cauliflower,2025-05-08,500,550
@@ -1046,6 +1047,7 @@ product_id,product_name,date,min_price,max_price
 2,Cauliflower,2026-12-23,580,600
 2,Cauliflower,2026-12-28,500,510
 2,Cauliflower,2026-12-29,250,300
+2,Cauliflower,2026-12-30,600,650
 4,Beans,2025-05-05,640,650
 4,Beans,2025-05-07,650,750
 4,Beans,2025-05-08,600,700
@@ -1584,6 +1586,7 @@ product_id,product_name,date,min_price,max_price
 4,Beans,2026-12-23,900,1000
 4,Beans,2026-12-28,600,750
 4,Beans,2026-12-29,480,750
+4,Beans,2026-12-30,600,800
 6,Nuwaraeliya Carrot,2025-05-05,600,650
 6,Nuwaraeliya Carrot,2025-05-07,650,750
 6,Nuwaraeliya Carrot,2025-05-08,600,700
@@ -2123,6 +2126,7 @@ product_id,product_name,date,min_price,max_price
 6,Nuwaraeliya Carrot,2026-12-23,600,650
 6,Nuwaraeliya Carrot,2026-12-28,800,1100
 6,Nuwaraeliya Carrot,2026-12-29,700,900
+6,Nuwaraeliya Carrot,2026-12-30,600,800
 8,Beetroot - Nuwaraeliya,2025-05-05,350,400
 8,Beetroot - Nuwaraeliya,2025-05-07,300,350
 8,Beetroot - Nuwaraeliya,2025-05-08,340,350
@@ -2601,6 +2605,7 @@ product_id,product_name,date,min_price,max_price
 8,Beetroot - Nuwaraeliya,2026-12-23,450,500
 8,Beetroot - Nuwaraeliya,2026-12-28,450,460
 8,Beetroot - Nuwaraeliya,2026-12-29,450,460
+8,Beetroot - Nuwaraeliya,2026-12-30,400,410
 9,Beetroot Cut - Malsiripura,2025-05-08,420,450
 9,Beetroot Cut - Malsiripura,2025-05-19,350,360
 9,Beetroot Cut - Malsiripura,2025-05-20,350,400
@@ -3007,6 +3012,7 @@ product_id,product_name,date,min_price,max_price
 9,Beetroot Cut - Malsiripura,2026-12-23,450,500
 9,Beetroot Cut - Malsiripura,2026-12-28,580,650
 9,Beetroot Cut - Malsiripura,2026-12-29,400,450
+9,Beetroot Cut - Malsiripura,2026-12-30,350,400
 10,Beetroot Cut - Puththalama,2025-05-05,250,300
 10,Beetroot Cut - Puththalama,2025-05-07,400,480
 10,Beetroot Cut - Puththalama,2025-05-08,390,400
@@ -3506,6 +3512,7 @@ product_id,product_name,date,min_price,max_price
 10,Beetroot Cut - Puththalama,2026-12-23,450,500
 10,Beetroot Cut - Puththalama,2026-12-28,580,650
 10,Beetroot Cut - Puththalama,2026-12-29,400,450
+10,Beetroot Cut - Puththalama,2026-12-30,350,400
 11,Tomato,2025-05-05,650,700
 11,Tomato,2025-05-07,600,700
 11,Tomato,2025-05-08,740,750
@@ -4047,6 +4054,7 @@ product_id,product_name,date,min_price,max_price
 11,Tomato,2026-12-23,280,300
 11,Tomato,2026-12-28,180,200
 11,Tomato,2026-12-29,180,230
+11,Tomato,2026-12-30,180,250
 13,Raddish,2025-05-05,150,200
 13,Raddish,2025-05-07,100,130
 13,Raddish,2025-05-08,120,130
@@ -4584,6 +4592,7 @@ product_id,product_name,date,min_price,max_price
 13,Raddish,2026-12-23,100,120
 13,Raddish,2026-12-28,80,100
 13,Raddish,2026-12-29,100,120
+13,Raddish,2026-12-30,60,70
 14,Cucumber,2025-05-05,70,80
 14,Cucumber,2025-05-07,60,70
 14,Cucumber,2025-05-08,50,60
@@ -5124,6 +5133,7 @@ product_id,product_name,date,min_price,max_price
 14,Cucumber,2026-12-23,100,120
 14,Cucumber,2026-12-28,60,90
 14,Cucumber,2026-12-29,70,90
+14,Cucumber,2026-12-30,70,80
 15,Potatoes - Nuwaraeliya,2025-05-05,280,300
 15,Potatoes - Nuwaraeliya,2025-05-07,230,250
 15,Potatoes - Nuwaraeliya,2025-05-08,220,240
@@ -5595,6 +5605,7 @@ product_id,product_name,date,min_price,max_price
 15,Potatoes - Nuwaraeliya,2026-12-22,380,400
 15,Potatoes - Nuwaraeliya,2026-12-28,440,450
 15,Potatoes - Nuwaraeliya,2026-12-29,420,430
+15,Potatoes - Nuwaraeliya,2026-12-30,400,430
 18,Potatoes - Walimada,2025-05-07,210,220
 18,Potatoes - Walimada,2025-05-19,220,230
 18,Potatoes - Walimada,2025-05-20,220,230
@@ -5943,6 +5954,7 @@ product_id,product_name,date,min_price,max_price
 18,Potatoes - Walimada,2026-12-18,350,370
 18,Potatoes - Walimada,2026-12-22,350,360
 18,Potatoes - Walimada,2026-12-29,220,230
+18,Potatoes - Walimada,2026-12-30,380,400
 19,Leeks,2025-05-05,180,200
 19,Leeks,2025-05-07,150,180
 19,Leeks,2025-05-08,150,160
@@ -6479,6 +6491,7 @@ product_id,product_name,date,min_price,max_price
 19,Leeks,2026-12-23,600,610
 19,Leeks,2026-12-28,580,650
 19,Leeks,2026-12-29,450,500
+19,Leeks,2026-12-30,500,510
 20,Potatoes - Import,2025-05-05,180,200
 20,Potatoes - Import,2025-05-07,175,185
 20,Potatoes - Import,2025-05-08,180,190
@@ -7015,6 +7028,7 @@ product_id,product_name,date,min_price,max_price
 20,Potatoes - Import,2026-12-23,350,400
 20,Potatoes - Import,2026-12-28,150,270
 20,Potatoes - Import,2026-12-29,230,240
+20,Potatoes - Import,2026-12-30,220,240
 21,Ridge Gourd,2025-05-05,300,330
 21,Ridge Gourd,2025-05-07,100,130
 21,Ridge Gourd,2025-05-08,300,350
@@ -7555,6 +7569,7 @@ product_id,product_name,date,min_price,max_price
 21,Ridge Gourd,2026-12-23,380,400
 21,Ridge Gourd,2026-12-28,350,380
 21,Ridge Gourd,2026-12-29,350,400
+21,Ridge Gourd,2026-12-30,350,400
 22,Lady's Fingers,2025-05-05,250,300
 22,Lady's Fingers,2025-05-07,230,250
 22,Lady's Fingers,2025-05-08,250,300
@@ -8096,6 +8111,7 @@ product_id,product_name,date,min_price,max_price
 22,Lady's Fingers,2026-12-23,150,180
 22,Lady's Fingers,2026-12-28,170,180
 22,Lady's Fingers,2026-12-29,120,150
+22,Lady's Fingers,2026-12-30,130,150
 23,Snake Gourd,2025-05-05,250,300
 23,Snake Gourd,2025-05-07,220,240
 23,Snake Gourd,2025-05-08,250,280
@@ -8634,6 +8650,7 @@ product_id,product_name,date,min_price,max_price
 23,Snake Gourd,2026-12-23,220,250
 23,Snake Gourd,2026-12-28,200,280
 23,Snake Gourd,2026-12-29,270,300
+23,Snake Gourd,2026-12-30,200,250
 24,Bitter Gourd,2025-05-05,380,420
 24,Bitter Gourd,2025-05-07,400,450
 24,Bitter Gourd,2025-05-08,280,480
@@ -9175,6 +9192,7 @@ product_id,product_name,date,min_price,max_price
 24,Bitter Gourd,2026-12-23,400,420
 24,Bitter Gourd,2026-12-28,400,450
 24,Bitter Gourd,2026-12-29,400,450
+24,Bitter Gourd,2026-12-30,400,450
 25,Pumpkin - Malashian,2025-05-05,150,170
 25,Pumpkin - Malashian,2025-05-07,150,160
 25,Pumpkin - Malashian,2025-05-08,150,160
@@ -9711,6 +9729,7 @@ product_id,product_name,date,min_price,max_price
 25,Pumpkin - Malashian,2026-12-23,60,70
 25,Pumpkin - Malashian,2026-12-28,70,90
 25,Pumpkin - Malashian,2026-12-29,60,80
+25,Pumpkin - Malashian,2026-12-30,60,80
 26,Brinjal,2025-05-05,300,350
 26,Brinjal,2025-05-07,300,350
 26,Brinjal,2025-05-08,350,390
@@ -10251,6 +10270,7 @@ product_id,product_name,date,min_price,max_price
 26,Brinjal,2026-12-23,500,600
 26,Brinjal,2026-12-28,700,750
 26,Brinjal,2026-12-29,550,600
+26,Brinjal,2026-12-30,550,800
 27,Lime,2025-05-05,190,200
 27,Lime,2025-05-07,200,210
 27,Lime,2025-05-08,200,240
@@ -10791,6 +10811,7 @@ product_id,product_name,date,min_price,max_price
 27,Lime,2026-12-23,200,220
 27,Lime,2026-12-28,200,250
 27,Lime,2026-12-29,180,200
+27,Lime,2026-12-30,180,200
 28,Ginger,2025-05-05,1800,1850
 28,Ginger,2025-05-07,1650,1800
 28,Ginger,2025-05-08,1700,1800
@@ -11332,6 +11353,7 @@ product_id,product_name,date,min_price,max_price
 28,Ginger,2026-12-23,280,300
 28,Ginger,2026-12-28,300,350
 28,Ginger,2026-12-29,200,250
+28,Ginger,2026-12-30,320,350
 29,Turmeric,2025-05-07,200,220
 29,Turmeric,2025-05-08,230,240
 29,Turmeric,2025-05-14,210,220
@@ -11861,6 +11883,7 @@ product_id,product_name,date,min_price,max_price
 29,Turmeric,2026-12-22,300,350
 29,Turmeric,2026-12-28,200,220
 29,Turmeric,2026-12-29,250,300
+29,Turmeric,2026-12-30,200,220
 30,Jackfruit,2025-05-05,40,50
 30,Jackfruit,2025-05-07,40,75
 30,Jackfruit,2025-05-08,60,70
@@ -12391,6 +12414,7 @@ product_id,product_name,date,min_price,max_price
 30,Jackfruit,2026-12-23,80,100
 30,Jackfruit,2026-12-28,120,130
 30,Jackfruit,2026-12-29,80,100
+30,Jackfruit,2026-12-30,150,160
 31,Red Onion Import,2025-05-05,240,250
 31,Red Onion Import,2025-05-07,200,230
 31,Red Onion Import,2025-05-08,220,230
@@ -12775,6 +12799,7 @@ product_id,product_name,date,min_price,max_price
 31,Red Onion Import,2026-12-22,650,680
 31,Red Onion Import,2026-12-28,600,650
 31,Red Onion Import,2026-12-29,500,600
+31,Red Onion Import,2026-12-30,550,600
 32,Gotukola,2025-05-05,35,40
 32,Gotukola,2025-05-07,20,25
 32,Gotukola,2025-05-08,20,25
@@ -13308,6 +13333,7 @@ product_id,product_name,date,min_price,max_price
 32,Gotukola,2026-12-23,30,40
 32,Gotukola,2026-12-28,30,35
 32,Gotukola,2026-12-29,50,60
+32,Gotukola,2026-12-30,30,35
 33,Avacado,2025-05-05,190,200
 33,Avacado,2025-05-07,150,350
 33,Avacado,2025-05-08,250,300
@@ -14370,6 +14396,7 @@ product_id,product_name,date,min_price,max_price
 34,Guava,2026-12-23,200,250
 34,Guava,2026-12-28,350,360
 34,Guava,2026-12-29,350,360
+34,Guava,2026-12-30,300,310
 35,Watermelon,2025-05-05,60,80
 35,Watermelon,2025-05-07,40,80
 35,Watermelon,2025-05-08,70,80
@@ -14910,6 +14937,7 @@ product_id,product_name,date,min_price,max_price
 35,Watermelon,2026-12-22,50,80
 35,Watermelon,2026-12-28,80,100
 35,Watermelon,2026-12-29,50,100
+35,Watermelon,2026-12-30,80,100
 36,Papaya,2025-05-05,50,55
 36,Papaya,2025-05-07,70,75
 36,Papaya,2025-05-08,70,80
@@ -15450,6 +15478,7 @@ product_id,product_name,date,min_price,max_price
 36,Papaya,2026-12-23,60,80
 36,Papaya,2026-12-28,140,150
 36,Papaya,2026-12-29,350,360
+36,Papaya,2026-12-30,160,170
 37,Soursop,2025-05-05,130,150
 37,Soursop,2025-05-07,100,220
 37,Soursop,2025-05-08,200,250
@@ -15939,6 +15968,7 @@ product_id,product_name,date,min_price,max_price
 37,Soursop,2026-12-23,60,70
 37,Soursop,2026-12-28,50,60
 37,Soursop,2026-12-29,50,60
+37,Soursop,2026-12-30,60,70
 38,Pineapple,2025-05-05,120,250
 38,Pineapple,2025-05-07,250,260
 38,Pineapple,2025-05-08,280,300
@@ -16478,6 +16508,7 @@ product_id,product_name,date,min_price,max_price
 38,Pineapple,2026-12-22,120,200
 38,Pineapple,2026-12-28,240,250
 38,Pineapple,2026-12-29,240,250
+38,Pineapple,2026-12-30,260,320
 39,Woodapple,2025-07-04,600,650
 39,Woodapple,2025-07-12,350,400
 39,Woodapple,2025-07-14,300,350
@@ -16951,6 +16982,7 @@ product_id,product_name,date,min_price,max_price
 39,Woodapple,2026-12-23,80,120
 39,Woodapple,2026-12-28,150,160
 39,Woodapple,2026-12-29,150,160
+39,Woodapple,2026-12-30,150,160
 40,Banana - Ambun,2025-05-05,60,70
 40,Banana - Ambun,2025-05-07,150,210
 40,Banana - Ambun,2025-05-08,200,210
@@ -17492,6 +17524,7 @@ product_id,product_name,date,min_price,max_price
 40,Banana - Ambun,2026-12-23,280,300
 40,Banana - Ambun,2026-12-28,280,300
 40,Banana - Ambun,2026-12-29,250,260
+40,Banana - Ambun,2026-12-30,280,300
 41,Banana - Sini,2025-05-05,60,70
 41,Banana - Sini,2025-05-07,50,100
 41,Banana - Sini,2025-05-08,50,75
@@ -18033,6 +18066,7 @@ product_id,product_name,date,min_price,max_price
 41,Banana - Sini,2026-12-23,80,100
 41,Banana - Sini,2026-12-28,120,130
 41,Banana - Sini,2026-12-29,120,130
+41,Banana - Sini,2026-12-30,100,140
 42,Mango - Karatha Kolomban,2025-05-05,340,350
 42,Mango - Karatha Kolomban,2025-05-07,490,500
 42,Mango - Karatha Kolomban,2025-05-08,450,550
@@ -18541,6 +18575,7 @@ product_id,product_name,date,min_price,max_price
 42,Mango - Karatha Kolomban,2026-12-23,60,80
 42,Mango - Karatha Kolomban,2026-12-28,120,140
 42,Mango - Karatha Kolomban,2026-12-29,120,140
+42,Mango - Karatha Kolomban,2026-12-30,80,120
 43,Passion,2025-05-05,290,300
 43,Passion,2025-05-07,250,300
 43,Passion,2025-05-08,300,320
@@ -19081,6 +19116,7 @@ product_id,product_name,date,min_price,max_price
 43,Passion,2026-12-23,280,300
 43,Passion,2026-12-28,300,350
 43,Passion,2026-12-29,300,350
+43,Passion,2026-12-30,400,410
 44,Banana - Abul,2025-05-05,60,70
 44,Banana - Abul,2025-05-07,50,100
 44,Banana - Abul,2025-05-08,50,75
@@ -19622,6 +19658,7 @@ product_id,product_name,date,min_price,max_price
 44,Banana - Abul,2026-12-23,120,130
 44,Banana - Abul,2026-12-28,120,170
 44,Banana - Abul,2026-12-29,120,170
+44,Banana - Abul,2026-12-30,130,180
 45,Peanuts,2025-05-05,490,500
 45,Peanuts,2025-05-07,440,450
 45,Peanuts,2025-05-08,490,500
@@ -20152,6 +20189,7 @@ product_id,product_name,date,min_price,max_price
 45,Peanuts,2026-12-23,500,510
 45,Peanuts,2026-12-28,550,560
 45,Peanuts,2026-12-29,550,560
+45,Peanuts,2026-12-30,450,460
 46,Coconut,2025-05-05,150,160
 46,Coconut,2025-05-07,160,165
 46,Coconut,2025-05-08,150,160
@@ -20687,6 +20725,7 @@ product_id,product_name,date,min_price,max_price
 46,Coconut,2026-12-23,130,150
 46,Coconut,2026-12-28,140,150
 46,Coconut,2026-12-29,140,150
+46,Coconut,2026-12-30,130,135
 47,Garlic,2025-05-07,400,420
 47,Garlic,2025-05-08,440,450
 47,Garlic,2025-05-14,430,440
@@ -21222,6 +21261,7 @@ product_id,product_name,date,min_price,max_price
 47,Garlic,2026-12-23,340,350
 47,Garlic,2026-12-28,340,350
 47,Garlic,2026-12-29,330,340
+47,Garlic,2026-12-30,300,310
 48,Big Onion Lanka,2025-08-25,120,125
 48,Big Onion Lanka,2025-08-28,150,160
 48,Big Onion Lanka,2025-08-29,155,160
@@ -21921,6 +21961,7 @@ product_id,product_name,date,min_price,max_price
 49,Dry Chillies,2026-12-11,2400,2450
 49,Dry Chillies,2026-12-28,2550,2560
 49,Dry Chillies,2026-12-29,2500,2550
+49,Dry Chillies,2026-12-30,2550,2600
 51,Nnolkhol,2025-05-05,350,400
 51,Nnolkhol,2025-05-07,180,200
 51,Nnolkhol,2025-05-08,340,350
@@ -22447,6 +22488,7 @@ product_id,product_name,date,min_price,max_price
 51,Nnolkhol,2026-12-23,420,450
 51,Nnolkhol,2026-12-28,350,400
 51,Nnolkhol,2026-12-29,400,450
+51,Nnolkhol,2026-12-30,300,310
 52,Pumpkin - Big,2025-05-07,170,180
 52,Pumpkin - Big,2025-05-08,180,210
 52,Pumpkin - Big,2025-05-14,110,120
@@ -22661,6 +22703,7 @@ product_id,product_name,date,min_price,max_price
 52,Pumpkin - Big,2026-12-22,80,100
 52,Pumpkin - Big,2026-12-23,60,70
 52,Pumpkin - Big,2026-12-29,80,100
+52,Pumpkin - Big,2026-12-30,100,110
 53,Cooking Melon,2025-05-05,50,70
 53,Cooking Melon,2025-05-07,60,70
 53,Cooking Melon,2025-05-08,50,70
@@ -23201,6 +23244,7 @@ product_id,product_name,date,min_price,max_price
 53,Cooking Melon,2026-12-23,50,60
 53,Cooking Melon,2026-12-28,50,60
 53,Cooking Melon,2026-12-29,50,60
+53,Cooking Melon,2026-12-30,70,80
 54,Thumbakarawila,2025-05-05,690,700
 54,Thumbakarawila,2025-05-07,600,650
 54,Thumbakarawila,2025-05-08,400,450
@@ -23735,6 +23779,7 @@ product_id,product_name,date,min_price,max_price
 54,Thumbakarawila,2026-12-23,700,750
 54,Thumbakarawila,2026-12-28,750,800
 54,Thumbakarawila,2026-12-29,500,550
+54,Thumbakarawila,2026-12-30,700,750
 55,Butternut Squash,2025-05-05,200,250
 55,Butternut Squash,2025-05-07,230,240
 55,Butternut Squash,2025-05-08,230,250
@@ -24801,6 +24846,7 @@ product_id,product_name,date,min_price,max_price
 56,Thithbatu,2026-12-23,500,550
 56,Thithbatu,2026-12-28,400,450
 56,Thithbatu,2026-12-29,500,520
+56,Thithbatu,2026-12-30,600,650
 57,Thai Eggplant,2025-05-05,250,300
 57,Thai Eggplant,2025-05-07,200,250
 57,Thai Eggplant,2025-05-08,220,230
@@ -25338,6 +25384,7 @@ product_id,product_name,date,min_price,max_price
 57,Thai Eggplant,2026-12-23,500,550
 57,Thai Eggplant,2026-12-28,500,550
 57,Thai Eggplant,2026-12-29,380,400
+57,Thai Eggplant,2026-12-30,500,600
 58,Eggplant,2025-05-15,350,400
 58,Eggplant,2025-05-16,240,260
 58,Eggplant,2025-05-17,300,380
@@ -26214,6 +26261,7 @@ product_id,product_name,date,min_price,max_price
 59,Winged Bean,2026-12-23,400,450
 59,Winged Bean,2026-12-28,350,420
 59,Winged Bean,2026-12-29,450,500
+59,Winged Bean,2026-12-30,300,400
 60,Yard - Long Beans,2025-05-05,200,250
 60,Yard - Long Beans,2025-05-07,150,220
 60,Yard - Long Beans,2025-05-08,170,250
@@ -26753,6 +26801,7 @@ product_id,product_name,date,min_price,max_price
 60,Yard - Long Beans,2026-12-23,400,450
 60,Yard - Long Beans,2026-12-28,450,500
 60,Yard - Long Beans,2026-12-29,350,400
+60,Yard - Long Beans,2026-12-30,350,400
 62,Ash Plantain,2025-05-05,40,50
 62,Ash Plantain,2025-05-07,80,100
 62,Ash Plantain,2025-05-08,60,80
@@ -27293,6 +27342,7 @@ product_id,product_name,date,min_price,max_price
 62,Ash Plantain,2026-12-23,180,200
 62,Ash Plantain,2026-12-28,250,260
 62,Ash Plantain,2026-12-29,150,170
+62,Ash Plantain,2026-12-30,200,250
 63,Plantain Flower,2025-05-07,60,70
 63,Plantain Flower,2025-05-08,50,60
 63,Plantain Flower,2025-05-14,70,80
@@ -27831,6 +27881,7 @@ product_id,product_name,date,min_price,max_price
 63,Plantain Flower,2026-12-23,100,120
 63,Plantain Flower,2026-12-28,120,130
 63,Plantain Flower,2026-12-29,90,100
+63,Plantain Flower,2026-12-30,100,120
 64,Ambarella,2025-05-05,220,260
 64,Ambarella,2025-05-07,150,160
 64,Ambarella,2025-05-08,260,270
@@ -28367,6 +28418,7 @@ product_id,product_name,date,min_price,max_price
 64,Ambarella,2026-12-23,150,160
 64,Ambarella,2026-12-28,160,200
 64,Ambarella,2026-12-29,140,160
+64,Ambarella,2026-12-30,200,250
 65,Chaw - Chaw,2025-05-07,60,70
 65,Chaw - Chaw,2025-05-08,60,70
 65,Chaw - Chaw,2025-05-14,80,90
@@ -28884,6 +28936,7 @@ product_id,product_name,date,min_price,max_price
 65,Chaw - Chaw,2026-12-23,200,250
 65,Chaw - Chaw,2026-12-28,80,100
 65,Chaw - Chaw,2026-12-29,70,80
+65,Chaw - Chaw,2026-12-30,70,80
 66,Capsicum,2025-05-05,500,800
 66,Capsicum,2025-05-07,800,820
 66,Capsicum,2025-05-08,800,850
@@ -29425,6 +29478,7 @@ product_id,product_name,date,min_price,max_price
 66,Capsicum,2026-12-23,800,850
 66,Capsicum,2026-12-28,900,1000
 66,Capsicum,2026-12-29,850,1100
+66,Capsicum,2026-12-30,800,900
 67,Green Chili,2025-05-05,130,140
 67,Green Chili,2025-05-07,150,200
 67,Green Chili,2025-05-08,150,200
@@ -29966,6 +30020,7 @@ product_id,product_name,date,min_price,max_price
 67,Green Chili,2026-12-23,750,850
 67,Green Chili,2026-12-28,600,800
 67,Green Chili,2026-12-29,450,520
+67,Green Chili,2026-12-30,550,700
 68,Nai Miris,2025-05-05,400,800
 68,Nai Miris,2025-05-07,550,750
 68,Nai Miris,2025-05-08,600,700
@@ -30504,6 +30559,7 @@ product_id,product_name,date,min_price,max_price
 68,Nai Miris,2026-12-23,1200,1300
 68,Nai Miris,2026-12-28,1600,1800
 68,Nai Miris,2026-12-29,1000,1100
+68,Nai Miris,2026-12-30,1700,1800
 69,Red Onion- Lanka,2025-05-05,150,320
 69,Red Onion- Lanka,2025-05-07,150,300
 69,Red Onion- Lanka,2025-05-08,250,260
@@ -31540,6 +31596,7 @@ product_id,product_name,date,min_price,max_price
 70,Big Onion Import,2026-12-23,180,200
 70,Big Onion Import,2026-12-28,160,180
 70,Big Onion Import,2026-12-29,160,170
+70,Big Onion Import,2026-12-30,160,170
 71,Banana - Kolikuttu,2025-05-05,150,160
 71,Banana - Kolikuttu,2025-05-07,170,180
 71,Banana - Kolikuttu,2025-05-08,170,180
@@ -32077,6 +32134,7 @@ product_id,product_name,date,min_price,max_price
 71,Banana - Kolikuttu,2026-12-23,500,520
 71,Banana - Kolikuttu,2026-12-28,400,410
 71,Banana - Kolikuttu,2026-12-29,400,410
+71,Banana - Kolikuttu,2026-12-30,380,400
 72,Red Banana,2025-05-05,300,350
 72,Red Banana,2025-05-07,200,300
 72,Red Banana,2025-05-08,310,320
@@ -32616,6 +32674,7 @@ product_id,product_name,date,min_price,max_price
 72,Red Banana,2026-12-23,400,450
 72,Red Banana,2026-12-28,380,400
 72,Red Banana,2026-12-29,380,400
+72,Red Banana,2026-12-30,380,400
 73,Mango - Malu,2025-05-05,80,100
 73,Mango - Malu,2025-05-07,210,220
 73,Mango - Malu,2025-05-08,180,200
@@ -33150,6 +33209,7 @@ product_id,product_name,date,min_price,max_price
 73,Mango - Malu,2026-12-23,40,50
 73,Mango - Malu,2026-12-28,70,80
 73,Mango - Malu,2026-12-29,70,80
+73,Mango - Malu,2026-12-30,70,80
 74,Mango- TJC,2025-05-05,1300,1400
 74,Mango- TJC,2025-05-07,800,1800
 74,Mango- TJC,2025-05-16,650,700
@@ -33669,6 +33729,7 @@ product_id,product_name,date,min_price,max_price
 74,Mango- TJC,2026-12-23,200,220
 74,Mango- TJC,2026-12-28,220,250
 74,Mango- TJC,2026-12-29,220,250
+74,Mango- TJC,2026-12-30,200,250
 75,Mango- Other,2025-05-05,200,250
 75,Mango- Other,2025-05-07,230,260
 75,Mango- Other,2025-05-08,200,250
@@ -34205,6 +34266,7 @@ product_id,product_name,date,min_price,max_price
 75,Mango- Other,2026-12-23,40,50
 75,Mango- Other,2026-12-28,100,110
 75,Mango- Other,2026-12-29,100,110
+75,Mango- Other,2026-12-30,100,110
 76,Passion,2025-05-05,290,300
 76,Passion,2025-05-07,250,300
 76,Passion,2025-05-08,300,320
@@ -34745,6 +34807,7 @@ product_id,product_name,date,min_price,max_price
 76,Passion,2026-12-23,280,300
 76,Passion,2026-12-28,300,350
 76,Passion,2026-12-29,300,350
+76,Passion,2026-12-30,400,410
 77,Gooseberry,2025-05-07,350,500
 77,Gooseberry,2025-05-08,100,1500
 77,Gooseberry,2025-05-14,450,850
@@ -35274,6 +35337,7 @@ product_id,product_name,date,min_price,max_price
 77,Gooseberry,2026-12-23,300,350
 77,Gooseberry,2026-12-28,1000,1050
 77,Gooseberry,2026-12-29,1000,1050
+77,Gooseberry,2026-12-30,300,500
 78,Indian bael,2025-05-05,90,100
 78,Indian bael,2025-05-07,120,125
 78,Indian bael,2025-05-08,100,130
@@ -35774,6 +35838,7 @@ product_id,product_name,date,min_price,max_price
 78,Indian bael,2026-12-23,250,260
 78,Indian bael,2026-12-28,250,260
 78,Indian bael,2026-12-29,250,260
+78,Indian bael,2026-12-30,250,260
 79,King Coconut,2025-05-05,150,160
 79,King Coconut,2025-05-07,120,160
 79,King Coconut,2025-05-08,140,150
@@ -36312,6 +36377,7 @@ product_id,product_name,date,min_price,max_price
 79,King Coconut,2026-12-23,80,110
 79,King Coconut,2026-12-28,120,130
 79,King Coconut,2026-12-29,120,130
+79,King Coconut,2026-12-30,120,130
 80,Gram,2025-05-05,490,500
 80,Gram,2025-05-14,390,395
 80,Gram,2025-05-16,390,395
@@ -36767,6 +36833,7 @@ product_id,product_name,date,min_price,max_price
 80,Gram,2026-12-23,390,400
 80,Gram,2026-12-28,390,395
 80,Gram,2026-12-29,300,380
+80,Gram,2026-12-30,330,360
 81,Finger Millet,2025-05-05,340,350
 81,Finger Millet,2025-05-07,290,300
 81,Finger Millet,2025-05-08,270,280
@@ -37108,6 +37175,7 @@ product_id,product_name,date,min_price,max_price
 81,Finger Millet,2026-12-23,500,510
 81,Finger Millet,2026-12-28,500,510
 81,Finger Millet,2026-12-29,350,400
+81,Finger Millet,2026-12-30,350,400
 82,Cowpea,2025-05-05,640,650
 82,Cowpea,2025-05-07,390,400
 82,Cowpea,2025-05-08,390,400
@@ -37604,6 +37672,7 @@ product_id,product_name,date,min_price,max_price
 82,Cowpea,2026-12-23,500,510
 82,Cowpea,2026-12-28,550,560
 82,Cowpea,2026-12-29,550,560
+82,Cowpea,2026-12-30,550,600
 83,Green Gram,2025-05-05,640,650
 83,Green Gram,2025-05-07,490,500
 83,Green Gram,2025-05-08,490,500
@@ -38135,6 +38204,7 @@ product_id,product_name,date,min_price,max_price
 83,Green Gram,2026-12-23,450,550
 83,Green Gram,2026-12-28,550,560
 83,Green Gram,2026-12-29,550,600
+83,Green Gram,2026-12-30,550,600
 84,Sesame,2025-05-05,640,650
 84,Sesame,2025-05-07,450,600
 84,Sesame,2025-05-08,640,650
@@ -38669,6 +38739,7 @@ product_id,product_name,date,min_price,max_price
 84,Sesame,2026-12-23,500,510
 84,Sesame,2026-12-28,550,560
 84,Sesame,2026-12-29,500,550
+84,Sesame,2026-12-30,300,500
 85,Tamarind,2025-05-05,950,1000
 85,Tamarind,2025-05-07,950,1000
 85,Tamarind,2025-05-08,900,1000
@@ -39209,6 +39280,7 @@ product_id,product_name,date,min_price,max_price
 85,Tamarind,2026-12-23,450,460
 85,Tamarind,2026-12-28,500,510
 85,Tamarind,2026-12-29,500,600
+85,Tamarind,2026-12-30,400,450
 86,Soya Bean,2025-05-07,240,250
 86,Soya Bean,2025-05-08,270,280
 86,Soya Bean,2025-05-14,300,350
@@ -39656,6 +39728,7 @@ product_id,product_name,date,min_price,max_price
 86,Soya Bean,2026-12-23,450,460
 86,Soya Bean,2026-12-28,350,360
 86,Soya Bean,2026-12-29,350,360
+86,Soya Bean,2026-12-30,350,360
 87,Corns,2025-05-05,120,130
 87,Corns,2025-05-07,120,130
 87,Corns,2025-05-08,110,120
@@ -40177,6 +40250,7 @@ product_id,product_name,date,min_price,max_price
 87,Corns,2026-12-23,170,180
 87,Corns,2026-12-28,130,140
 87,Corns,2026-12-29,130,140
+87,Corns,2026-12-30,120,130
 89,Water Spinach,2025-05-05,35,40
 89,Water Spinach,2025-05-07,20,25
 89,Water Spinach,2025-05-08,20,25
@@ -40710,6 +40784,7 @@ product_id,product_name,date,min_price,max_price
 89,Water Spinach,2026-12-23,20,30
 89,Water Spinach,2026-12-28,30,35
 89,Water Spinach,2026-12-29,40,50
+89,Water Spinach,2026-12-30,30,35
 91,Athugowa,2025-05-05,250,300
 91,Athugowa,2025-05-08,140,200
 91,Athugowa,2025-05-15,280,290
@@ -41715,6 +41790,7 @@ product_id,product_name,date,min_price,max_price
 92,Curry Leaves,2026-12-23,80,100
 92,Curry Leaves,2026-12-28,100,110
 92,Curry Leaves,2026-12-29,80,100
+92,Curry Leaves,2026-12-30,80,100
 93,Lettuce,2025-05-05,490,500
 93,Lettuce,2025-05-15,540,550
 93,Lettuce,2025-05-16,450,500
@@ -42732,6 +42808,7 @@ product_id,product_name,date,min_price,max_price
 94,Mukunuwenna,2026-12-23,30,40
 94,Mukunuwenna,2026-12-28,30,35
 94,Mukunuwenna,2026-12-29,30,35
+94,Mukunuwenna,2026-12-30,30,35
 95,Onion Leaves,2025-05-05,300,320
 95,Onion Leaves,2025-05-08,350,420
 95,Onion Leaves,2025-05-29,500,550
@@ -43216,6 +43293,7 @@ product_id,product_name,date,min_price,max_price
 95,Onion Leaves,2026-12-23,250,300
 95,Onion Leaves,2026-12-28,350,400
 95,Onion Leaves,2026-12-29,350,400
+95,Onion Leaves,2026-12-30,300,350
 96,Wild -Baby Potato,2025-05-16,230,250
 96,Wild -Baby Potato,2025-05-18,130,350
 96,Wild -Baby Potato,2025-05-20,240,250
@@ -43413,6 +43491,7 @@ product_id,product_name,date,min_price,max_price
 96,Wild -Baby Potato,2026-12-22,230,240
 96,Wild -Baby Potato,2026-12-28,100,270
 96,Wild -Baby Potato,2026-12-29,280,290
+96,Wild -Baby Potato,2026-12-30,330,340
 97,Sweet Potato,2025-05-05,140,150
 97,Sweet Potato,2025-05-07,170,180
 97,Sweet Potato,2025-05-08,180,200
@@ -43945,6 +44024,7 @@ product_id,product_name,date,min_price,max_price
 97,Sweet Potato,2026-12-23,200,210
 97,Sweet Potato,2026-12-28,200,220
 97,Sweet Potato,2026-12-29,200,220
+97,Sweet Potato,2026-12-30,120,150
 98,Manioc,2025-05-05,70,90
 98,Manioc,2025-05-07,70,80
 98,Manioc,2025-05-08,60,70
@@ -44479,6 +44559,7 @@ product_id,product_name,date,min_price,max_price
 98,Manioc,2026-12-23,80,120
 98,Manioc,2026-12-28,75,100
 98,Manioc,2026-12-29,80,100
+98,Manioc,2026-12-30,80,90
 99,Kiriala,2025-05-05,250,300
 99,Kiriala,2025-05-07,200,220
 99,Kiriala,2025-05-08,220,240
@@ -45480,6 +45561,7 @@ product_id,product_name,date,min_price,max_price
 100,Kohila,2026-12-23,180,220
 100,Kohila,2026-12-28,80,120
 100,Kohila,2026-12-29,120,130
+100,Kohila,2026-12-30,120,130
 101,Lotus Roots,2025-05-31,390,400
 101,Lotus Roots,2025-06-03,550,600
 101,Lotus Roots,2025-06-07,540,550
