@@ -148,7 +148,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Nuwaraeliya Carrot",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -828,7 +828,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 900,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -857,7 +857,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Beans",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -1537,7 +1537,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 525,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -1566,7 +1566,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Leeks",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -2246,7 +2246,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 550,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -2275,7 +2275,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Cabbage",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -2955,7 +2955,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 215,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -2984,7 +2984,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Brinjal",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -3591,7 +3591,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 690,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -3620,7 +3620,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Lady's Fingers",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -4154,7 +4154,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 135,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -4183,7 +4183,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Tomato",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -4863,7 +4863,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 175,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -5381,7 +5381,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Big Onion Import",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -5915,7 +5915,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 150,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -5944,7 +5944,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Green Chili",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -6551,7 +6551,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 675,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -6580,7 +6580,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Lime",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -7114,7 +7114,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 165,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   },
@@ -7143,7 +7143,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
         "source": "official",
         "source_name": "Dambulla DEC",
         "product_name": "Gotukola",
-        "reported_at": "අද (ජනවාරි 1)",
+        "reported_at": "ජනවාරි 1",
         "reported_date": "2027-01-01",
         "history": [
           {
@@ -7239,7 +7239,7 @@ export const MOCK_VEGETABLES: Vegetable[] = [
       {
         "date": "2027-01-01",
         "price": 32,
-        "date_si": "අද (ජනවාරි 1)"
+        "date_si": "ජනවාරි 1"
       }
     ]
   }
